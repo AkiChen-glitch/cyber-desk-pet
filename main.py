@@ -2,14 +2,31 @@ import math
 import random
 import sys
 from pathlib import Path
+from time import monotonic
 
-from PySide6.QtCore import QPoint, QSettings, Qt, QTimer
-from PySide6.QtGui import QAction, QActionGroup, QPainter, QPixmap, QRegion, QTransform
-from PySide6.QtWidgets import QApplication, QLabel, QMenu
+from PySide6.QtCore import (
+    QEasingCurve, QParallelAnimationGroup, QPoint, QRect, QSequentialAnimationGroup,
+    QPropertyAnimation, QSettings, QSize, Qt, QTimer,
+)
+from PySide6.QtGui import QPainter, QPixmap, QRegion, QTransform
+from PySide6.QtUiTools import QUiLoader
+from PySide6.QtWidgets import (
+    QApplication, QDialog, QGraphicsOpacityEffect, QLabel, QPushButton,
+    QSlider, QVBoxLayout, QWidget,
+)
 
 
 def asset_path(filename: str) -> Path:
     return Path(__file__).resolve().parent / "assets" / filename
+
+
+def load_ui(filename, parent):
+    loader = QUiLoader()
+    path = asset_path(f"ui/{filename}")
+    try:
+        return loader.load(str(path), parent)
+    except RuntimeError as error:
+        raise RuntimeError(f"无法加载界面 {path}: {loader.errorString()}") from error
 
 
 # ===== 在这里编辑桌宠文字 =====
@@ -36,31 +53,202 @@ IDLE_MESSAGES = [
 ]
 
 
+class PetMenu(QWidget):
+    def __init__(self, pet):
+        super().__init__(pet, Qt.WindowType.Popup | Qt.WindowType.FramelessWindowHint
+                         | Qt.WindowType.WindowStaysOnTopHint)
+        self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
+        self.animation = QParallelAnimationGroup(self)
+        design = load_ui("pet_menu.ui", self)
+        self.setStyleSheet(design.styleSheet())
+        self.design_buttons = {}
+        for button in design.findChildren(QPushButton):
+            direction = button.geometry().center() - design.rect().center()
+            self.design_buttons[button.objectName()] = (button, math.atan2(direction.y(), direction.x()))
+            button.setParent(self)
+        design.deleteLater()
+        self.buttons = []
+
+    @staticmethod
+    def positions(character, screen, directions, radius):
+        usable = screen.adjusted(radius + 4, radius + 4, -radius - 4, -radius - 4)
+        center = character.center()
+        spacing = radius * 2 + 8
+        candidates = []
+        # Follow the character's outline, adding room when a screen edge cuts off an arc.
+        for gap in range(12, 253, 16):
+            half_width = character.width() / 2 + radius + gap
+            half_height = character.height() / 2 + radius + gap
+
+            def position(dx, dy):
+                point = center + QPoint(round(dx), round(dy))
+                outside_x = max(character.left() - point.x(), point.x() - character.right(), 0)
+                outside_y = max(character.top() - point.y(), point.y() - character.bottom(), 0)
+                if usable.contains(point) and math.hypot(outside_x, outside_y) >= radius + 8:
+                    return point
+                return None
+
+            preferred = []
+            for angle in directions:
+                dx, dy = math.cos(angle), math.sin(angle)
+                distance = 1 / max(abs(dx) / half_width, abs(dy) / half_height)
+                preferred.append(position(dx * distance, dy * distance))
+            if all(point is not None for point in preferred) and all(
+                math.hypot(first.x() - second.x(), first.y() - second.y()) >= spacing
+                for i, first in enumerate(preferred) for second in preferred[:i]
+            ):
+                return preferred
+
+            for i in range(72):
+                angle = math.tau * i / 72 - math.pi / 2
+                point = position(math.cos(angle) * half_width, math.sin(angle) * half_height)
+                if point is not None:
+                    candidates.append((point, i))
+
+            selected = []
+            remaining = candidates.copy()
+            while remaining and len(selected) < len(directions):
+                if not selected:
+                    closest = min(remaining, key=lambda item: (item[0] - center).manhattanLength())
+                else:
+                    def separation(item):
+                        return min(
+                            (item[0].x() - point.x()) ** 2 + (item[0].y() - point.y()) ** 2
+                            for point, _ in selected
+                        )
+                    closest = max(remaining, key=separation)
+                    if separation(closest) < spacing ** 2:
+                        break
+                selected.append(closest)
+                remaining.remove(closest)
+            if len(selected) == len(directions):
+                return [point for point, _ in sorted(selected, key=lambda item: item[1])]
+
+        # Tiny work areas can run out of space around the sprite. Keep every option reachable.
+        columns = max(1, screen.width() // spacing)
+        return [
+            screen.topLeft() + QPoint(radius + 4 + (i % columns) * spacing,
+                                      radius + 4 + (i // columns) * spacing)
+            for i in range(len(directions))
+        ]
+
+    def open_at(self, character, screen, options):
+        self.animation.stop()
+        self.animation.clear()
+        for button in self.buttons:
+            button.hide()
+            button.clicked.disconnect()
+        self.buttons.clear()
+        designs = [self.design_buttons[name] for name, _, _ in options]
+        radius = max(math.ceil(max(button.width(), button.height()) / 2) for button, _ in designs)
+        centers = self.positions(character, screen, [angle for _, angle in designs], radius)
+        origin = character.center()
+        bounds = QRect(origin, QSize(1, 1))
+        for center in centers:
+            bounds = bounds.united(QRect(center, QSize(1, 1)))
+        self.setGeometry(bounds.adjusted(-radius, -radius, radius, radius).intersected(screen))
+        for index, ((_, callback, active), (button, _), center) in enumerate(zip(options, designs, centers)):
+            offset = self.geometry().topLeft() + QPoint(button.width() // 2, button.height() // 2)
+            button.setProperty("selected", active)
+            button.style().unpolish(button)
+            button.style().polish(button)
+            button.clicked.connect(callback)
+            button.move(origin - offset)
+            fade = QGraphicsOpacityEffect(button)
+            fade.setOpacity(0)
+            button.setGraphicsEffect(fade)
+            button.show()
+            self.buttons.append(button)
+
+            motion = QParallelAnimationGroup()
+            for target, property_name, start, end in (
+                (button, b"pos", origin - offset, center - offset),
+                (fade, b"opacity", 0.0, 1.0),
+            ):
+                animation = QPropertyAnimation(target, property_name)
+                animation.setDuration(210)
+                animation.setStartValue(start)
+                animation.setEndValue(end)
+                animation.setEasingCurve(QEasingCurve.Type.OutCubic)
+                motion.addAnimation(animation)
+            sequence = QSequentialAnimationGroup()
+            sequence.addPause(index * 24)
+            sequence.addAnimation(motion)
+            self.animation.addAnimation(sequence)
+
+        self.show()
+        self.raise_()
+        self.setFocus()
+        self.animation.start()
+
+    def mousePressEvent(self, event):
+        self.hide()
+        event.accept()
+
+    def keyPressEvent(self, event):
+        if event.key() == Qt.Key.Key_Escape:
+            self.hide()
+            event.accept()
+        else:
+            super().keyPressEvent(event)
+
+
+class PetSettings(QDialog):
+    def __init__(self, pet):
+        super().__init__(pet, Qt.WindowType.Tool | Qt.WindowType.WindowStaysOnTopHint)
+        design = load_ui("pet_settings.ui", self)
+        design.setAttribute(Qt.WidgetAttribute.WA_StyledBackground)
+        self.setWindowTitle(design.windowTitle())
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(0, 0, 0, 0)
+        layout.addWidget(design)
+        self.size_slider = design.findChild(QSlider, "sizeSlider")
+        self.opacity_slider = design.findChild(QSlider, "opacitySlider")
+        for slider, value, limits, current, change in (
+            (self.size_slider, design.findChild(QLabel, "sizeValue"),
+             pet.SIZE_RANGE, pet.size_percent, pet.set_size_percent),
+            (self.opacity_slider, design.findChild(QLabel, "opacityValue"),
+             pet.OPACITY_RANGE, pet.opacity_percent, pet.set_opacity_percent),
+        ):
+            slider.setRange(*limits)
+            slider.setValue(current)
+            value.setText(f"{current}%")
+            slider.valueChanged.connect(change)
+            slider.valueChanged.connect(lambda percent, display=value: display.setText(f"{percent}%"))
+        design.findChild(QPushButton, "resetButton").clicked.connect(self.reset)
+
+    def reset(self):
+        self.size_slider.setValue(100)
+        self.opacity_slider.setValue(100)
+
+
 class DesktopPet(QLabel):
     PET_WIDTH = 280
     PET_HEIGHT = 245
     ORB_SIZE = 96
-    EXPRESSIONS = {
-        "neutral": "默认",
-        "happy": "开心",
-        "angry": "生气",
-        "sleepy": "困倦",
-    }
-    HAIRSTYLES = {"short": "原发型", "ponytail": "单侧小马尾"}
+    SIZE_RANGE = (50, 160)
+    OPACITY_RANGE = (25, 100)
+    TOOLTIP = "左键互动 · 拖动移动 · 双击切换形态 · 右键打开菜单"
+    EXPRESSIONS = ("neutral", "happy", "angry", "sleepy")
+    HAIRSTYLES = ("short", "ponytail")
 
     def __init__(self):
         super().__init__()
         self.settings = QSettings("CyberPet", "DesktopPet")
         self.settings.remove("headphones")
+        self.size_percent = self.saved_percent("size_percent", self.SIZE_RANGE)
+        self.opacity_percent = self.saved_percent("opacity_percent", self.OPACITY_RANGE)
+        self.radial_menu = None
+        self.appearance_dialog = None
+        self.animation_started = monotonic()
+        self.reaction_started = None
         self.drag_offset = QPoint()
         self.press_position = QPoint()
         self.mouse_pressed = False
         self.dragging = False
         self.suppress_release_interaction = False
         self.orb_mode = False
-        self.character_left = 0
-        self.character_right = self.PET_WIDTH
-        self.character_top = 0
+        self.character_bounds = QRect()
         self.message_bubble = QLabel()
         self.message_bubble.setWindowFlags(
             Qt.WindowType.Tool
@@ -84,7 +272,6 @@ class DesktopPet(QLabel):
         self.message_timer = QTimer(self)
         self.message_timer.setSingleShot(True)
         self.message_timer.timeout.connect(self.message_bubble.hide)
-        self.frame = 0
         self.direction = 1
         self.walk_enabled = False
         self.expression = self.settings.value("expression", "neutral", type=str)
@@ -127,7 +314,7 @@ class DesktopPet(QLabel):
         if self.orb_sprite.isNull():
             raise FileNotFoundError("缺少小球形态素材：pet_orb.png")
 
-        self.setFixedSize(self.PET_WIDTH, self.PET_HEIGHT)
+        self.setFixedSize(self.scaled_size())
         self.setWindowTitle("电脑桌宠")
         self.setWindowFlags(
             Qt.WindowType.FramelessWindowHint
@@ -135,7 +322,7 @@ class DesktopPet(QLabel):
             | Qt.WindowType.Tool
         )
         self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
-        self.setToolTip("左键单击互动 · 拖动移动 · 右键切换发型和表情")
+        self.setToolTip(self.TOOLTIP)
 
         saved_position = self.settings.value("position")
         if isinstance(saved_position, QPoint):
@@ -143,10 +330,11 @@ class DesktopPet(QLabel):
         else:
             screen = QApplication.primaryScreen().availableGeometry()
             self.move(screen.right() - self.width() - 30, screen.bottom() - self.height())
+        self.keep_on_screen()
 
         self.animation_timer = QTimer(self)
-        self.animation_timer.timeout.connect(self.animate)
-        self.animation_timer.start(80)
+        self.animation_timer.timeout.connect(self.update)
+        self.animation_timer.start(33)
         self.walk_timer = QTimer(self)
         self.walk_timer.timeout.connect(self.walk_step)
         self.walk_timer.start(35)
@@ -154,8 +342,36 @@ class DesktopPet(QLabel):
         self.thought_timer.timeout.connect(self.random_thought)
         self.thought_timer.start(20000)
 
-    def animate(self):
-        self.frame += 1
+    def saved_percent(self, key, limits):
+        try:
+            value = int(self.settings.value(key, 100))
+        except (TypeError, ValueError):
+            value = 100
+        return max(limits[0], min(value, limits[1]))
+
+    def scaled_size(self):
+        width, height = ((self.ORB_SIZE, self.ORB_SIZE) if self.orb_mode
+                         else (self.PET_WIDTH, self.PET_HEIGHT))
+        return QSize(round(width * self.size_percent / 100),
+                     round(height * self.size_percent / 100))
+
+    def resize_pet(self):
+        center_x = self.x() + self.width() // 2
+        bottom_y = self.y() + self.height()
+        self.setFixedSize(self.scaled_size())
+        self.move(center_x - self.width() // 2, bottom_y - self.height())
+        self.keep_on_screen()
+        self.save_position()
+        self.update()
+
+    def set_size_percent(self, percent):
+        self.size_percent = percent
+        self.settings.setValue("size_percent", percent)
+        self.resize_pet()
+
+    def set_opacity_percent(self, percent):
+        self.opacity_percent = percent
+        self.settings.setValue("opacity_percent", percent)
         self.update()
 
     @staticmethod
@@ -167,43 +383,45 @@ class DesktopPet(QLabel):
 
     def paintEvent(self, event):
         painter = QPainter(self)
-        painter.setRenderHint(QPainter.RenderHint.Antialiasing)
         painter.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
+        painter.setOpacity(self.opacity_percent / 100)
+        elapsed = monotonic() - self.animation_started
+        scale = self.size_percent / 100
         if self.orb_mode:
-            rendered = self.orb_sprite.scaled(
-                self.width() - 6,
-                self.height() - 6,
+            sprite = self.orb_sprite
+            pulse = 1 - 0.035 * (1 + math.sin(elapsed * 2.5))
+            size = sprite.size().scaled(
+                round(self.width() * pulse - 6 * scale),
+                round(self.height() * pulse - 6 * scale),
                 Qt.AspectRatioMode.KeepAspectRatio,
-                Qt.TransformationMode.SmoothTransformation,
             )
-            x = (self.width() - rendered.width()) / 2
-            y = (self.height() - rendered.height()) / 2
-            painter.drawPixmap(QPoint(int(x), int(y)), rendered)
-            self.character_left = int(x)
-            self.character_right = int(x + rendered.width())
-            self.character_top = int(y)
-            return
-
-        walking = self.walk_enabled and not self.dragging
-        bounce = 0 if walking else math.sin(self.frame * 0.35) * 2.5
-        if walking:
-            sprite = self.walk_sprites[self.hairstyle][(self.frame // 2) % 4]
-            if self.direction < 0:
-                sprite = sprite.transformed(QTransform.fromScale(-1, 1))
+            y = (self.height() - size.height()) // 2
         else:
-            sprite = self.sprites[(self.hairstyle, self.expression)]
+            walking = self.is_walking()
+            if walking:
+                sprite = self.walk_sprites[self.hairstyle][int(elapsed / 0.16) % 4]
+                if self.direction < 0:
+                    sprite = sprite.transformed(QTransform.fromScale(-1, 1))
+            else:
+                sprite = self.sprites[(self.hairstyle, self.expression)]
+            breathing = 0 if walking else math.sin(elapsed * 2.5) * 2 * scale
+            height = round(self.height() - 12 * scale + breathing)
+            size = QSize(round(sprite.width() * height / sprite.height()), height)
+            y = self.height() - size.height() - round(3 * scale)
 
-        # 固定可见角色高度并保持原始宽高比；发型变宽时不会把人物横向压缩。
-        rendered = sprite.scaledToHeight(
-            self.height() - 12,
-            Qt.TransformationMode.SmoothTransformation,
-        )
-        x = (self.width() - rendered.width()) / 2
-        y = self.height() - rendered.height() - 3 + bounce
-        painter.drawPixmap(QPoint(int(x), int(y)), rendered)
-        self.character_left = int(x)
-        self.character_right = int(x + rendered.width())
-        self.character_top = int(y)
+        if self.reaction_started is not None:
+            progress = (monotonic() - self.reaction_started) / 0.32
+            if progress < 1:
+                y -= round(math.sin(math.pi * progress) * 9 * scale)
+            else:
+                self.reaction_started = None
+        x = (self.width() - size.width()) // 2
+        target = QRect(QPoint(x, max(0, y)), size)
+        painter.drawPixmap(target, sprite)
+        bounds_changed = target != self.character_bounds
+        self.character_bounds = target
+        if bounds_changed and self.message_bubble.isVisible():
+            self.position_message_bubble()
 
     def set_expression(self, expression: str):
         if expression in self.EXPRESSIONS:
@@ -257,74 +475,97 @@ class DesktopPet(QLabel):
             event.accept()
 
     def toggle_orb_mode(self):
-        center_x = self.x() + self.width() // 2
-        bottom_y = self.y() + self.height()
         self.orb_mode = not self.orb_mode
-        if self.orb_mode:
-            self.setFixedSize(self.ORB_SIZE, self.ORB_SIZE)
-        else:
-            self.setFixedSize(self.PET_WIDTH, self.PET_HEIGHT)
-        self.move(center_x - self.width() // 2, bottom_y - self.height())
-        self.keep_on_screen()
-        self.save_position()
-        self.update()
+        self.resize_pet()
 
     def interact(self):
+        self.reaction_started = monotonic()
         expression, message = random.choice(CLICK_MESSAGES)
         self.set_expression(expression)
         self.show_message(message, CLICK_MESSAGE_DURATION)
 
     def contextMenuEvent(self, event):
-        menu = QMenu(self)
-        greet = menu.addAction("打个招呼")
-        hairstyle_menu = menu.addMenu("发型")
-        hairstyle_group = QActionGroup(hairstyle_menu)
-        hairstyle_group.setExclusive(True)
-        hairstyle_actions = {}
-        for name, label in self.HAIRSTYLES.items():
-            action = QAction(label, hairstyle_menu, checkable=True)
-            action.setChecked(name == self.hairstyle)
-            hairstyle_group.addAction(action)
-            hairstyle_menu.addAction(action)
-            hairstyle_actions[action] = name
+        self.show_menu()
+        event.accept()
 
-        expression_menu = menu.addMenu("表情")
-        expression_group = QActionGroup(expression_menu)
-        expression_group.setExclusive(True)
-        expression_actions = {}
-        for name, label in self.EXPRESSIONS.items():
-            action = QAction(label, expression_menu, checkable=True)
-            action.setChecked(name == self.expression)
-            expression_group.addAction(action)
-            expression_menu.addAction(action)
-            expression_actions[action] = name
+    def show_menu(self, section=None):
+        if self.radial_menu is None:
+            self.radial_menu = PetMenu(self)
 
-        walk = QAction("随机散步", menu, checkable=True)
-        walk.setChecked(self.walk_enabled)
-        menu.addAction(walk)
-        menu.addSeparator()
-        reset = menu.addAction("回到右下角")
-        quit_action = menu.addAction("退出")
+        def action(callback, *args):
+            def run():
+                self.radial_menu.hide()
+                callback(*args)
+            return run
 
-        chosen = menu.exec(event.globalPos())
-        if chosen == greet:
-            self.set_expression("happy")
-            self.show_message(MENU_GREETING)
-        elif chosen in hairstyle_actions:
-            self.set_hairstyle(hairstyle_actions[chosen])
-        elif chosen in expression_actions:
-            self.set_expression(expression_actions[chosen])
-        elif chosen == walk:
-            self.walk_enabled = walk.isChecked()
-        elif chosen == reset:
-            screen = self.screen().availableGeometry()
-            self.move(screen.right() - self.width() - 30, screen.bottom() - self.height())
-            self.save_position()
-        elif chosen == quit_action:
-            QApplication.quit()
+        if section == "hairstyle":
+            options = [
+                (f"{key}Button", action(self.set_hairstyle, key), key == self.hairstyle)
+                for key in self.HAIRSTYLES
+            ]
+            options.append(("hairstyleBackButton", lambda: self.show_menu(), False))
+        elif section == "expression":
+            options = [
+                (f"{key}Button", action(self.set_expression, key), key == self.expression)
+                for key in self.EXPRESSIONS
+            ]
+            options.append(("expressionBackButton", lambda: self.show_menu(), False))
+        else:
+            options = [
+                ("greetButton", action(self.greet), False),
+                ("hairstyleButton", lambda: self.show_menu("hairstyle"), False),
+                ("expressionButton", lambda: self.show_menu("expression"), False),
+                ("walkButton", action(self.toggle_walk), self.walk_enabled),
+                ("settingsButton", action(self.show_appearance_settings), False),
+                ("resetPositionButton", action(self.reset_position), False),
+                ("quitButton", action(self.close), False),
+            ]
+
+        bounds = self.character_bounds.intersected(self.rect())
+        character = bounds.translated(self.pos()) if bounds.isValid() else self.geometry()
+        self.radial_menu.open_at(character, self.screen().availableGeometry(), options)
+
+    def greet(self):
+        self.reaction_started = monotonic()
+        self.set_expression("happy")
+        self.show_message(MENU_GREETING)
+
+    def toggle_walk(self):
+        self.walk_enabled = not self.walk_enabled
+        self.update()
+
+    def reset_position(self):
+        screen = self.screen().availableGeometry()
+        self.move(screen.right() - self.width() - 30, screen.bottom() - self.height())
+        self.keep_on_screen()
+        self.save_position()
+
+    def show_appearance_settings(self):
+        if self.appearance_dialog is None:
+            self.appearance_dialog = PetSettings(self)
+        dialog = self.appearance_dialog
+        dialog.adjustSize()
+        screen = self.screen().availableGeometry()
+        x = self.x() - dialog.width() - 12
+        if x < screen.left():
+            x = self.x() + self.width() + 12
+        dialog.move(
+            max(screen.left(), min(x, screen.right() - dialog.width() - 8)),
+            max(screen.top() + 24, min(self.y(), screen.bottom() - dialog.height() - 8)),
+        )
+        dialog.show()
+        dialog.raise_()
+        dialog.activateWindow()
+
+    def is_walking(self):
+        return (
+            self.walk_enabled and not self.dragging and not self.mouse_pressed and not self.orb_mode
+            and not (self.radial_menu and self.radial_menu.isVisible())
+            and not (self.appearance_dialog and self.appearance_dialog.isVisible())
+        )
 
     def walk_step(self):
-        if not self.walk_enabled or self.dragging or self.orb_mode:
+        if not self.is_walking():
             return
         screen = self.screen().availableGeometry()
         next_x = self.x() + self.direction
@@ -348,7 +589,7 @@ class DesktopPet(QLabel):
         self.message_bubble.raise_()
         self.message_timer.start(duration)
         self.setToolTip(text)
-        QTimer.singleShot(duration, lambda: self.setToolTip("左键单击互动 · 拖动移动 · 右键切换发型和表情"))
+        QTimer.singleShot(duration, self, lambda: self.setToolTip(self.TOOLTIP))
 
     def position_message_bubble(self):
         if not self.message_bubble.text():
@@ -356,13 +597,13 @@ class DesktopPet(QLabel):
         screen = self.screen().availableGeometry()
         bubble_width = self.message_bubble.width()
         gap = -12
-        right_x = self.x() + self.character_right + gap
-        left_x = self.x() + self.character_left - bubble_width - gap
+        right_x = self.x() + self.character_bounds.right() + 1 + gap
+        left_x = self.x() + self.character_bounds.left() - bubble_width - gap
         bubble_x = right_x if right_x + bubble_width <= screen.right() else left_x
         bubble_x = max(screen.left() + 4, min(bubble_x, screen.right() - bubble_width - 4))
         bubble_y = max(
             screen.top() + 4,
-            min(self.y() + self.character_top + 24, screen.bottom() - self.message_bubble.height() - 4),
+            min(self.y() + self.character_bounds.top() + 24, screen.bottom() - self.message_bubble.height() - 4),
         )
         self.message_bubble.move(bubble_x, bubble_y)
 
@@ -381,6 +622,10 @@ class DesktopPet(QLabel):
         self.settings.setValue("position", self.pos())
 
     def closeEvent(self, event):
+        if self.radial_menu:
+            self.radial_menu.close()
+        if self.appearance_dialog:
+            self.appearance_dialog.close()
         self.message_bubble.close()
         self.save_position()
         super().closeEvent(event)

@@ -1,0 +1,75 @@
+165 WARNING: Assuming this is not an Anaconda environment or an additional venv/pipenv/... environment manager is being used on top, because the conda-meta folder F:\cyber\.venv\conda-meta does not exist.
+200 INFO: PyInstaller: 6.22.2, contrib hooks: 2026.6
+201 INFO: Python: 3.13.5 (conda)
+244 INFO: Platform: Windows-11-10.0.26200-SP0
+244 INFO: Python environment: F:\cyber\.venv
+251 INFO: Module search paths (PYTHONPATH):
+['F:\\cyber\\standalone_bugclicker',
+ 'F:\\aconda\\python313.zip',
+ 'F:\\aconda\\DLLs',
+ 'F:\\aconda\\Lib',
+ 'F:\\aconda',
+ 'F:\\cyber\\.venv',
+ 'F:\\cyber\\.venv\\Lib\\site-packages',
+ 'F:\\cyber\\standalone_bugclicker']
+122 WARNING: Assuming this is not an Anaconda environment or an additional venv/pipenv/... environment manager is being used on top, because the conda-meta folder F:\cyber\.venv\conda-meta does not exist.
+523 INFO: Appending 'datas' from .spec
+524 INFO: checking Analysis
+538 INFO: Building because F:\cyber\standalone_bugclicker\main.py changed
+538 INFO: Looking for Python shared library...
+538 INFO: Using Python shared library: F:\aconda\python313.dll
+538 INFO: Running Analysis Analysis-00.toc
+538 INFO: Target bytecode optimization level: 0
+538 INFO: Initializing module dependency graph...
+539 INFO: Initializing module graph hook caches...
+548 INFO: Analyzing modules for base_library.zip ...
+120 WARNING: Assuming this is not an Anaconda environment or an additional venv/pipenv/... environment manager is being used on top, because the conda-meta folder F:\cyber\.venv\conda-meta does not exist.
+147 WARNING: Assuming this is not an Anaconda environment or an additional venv/pipenv/... environment manager is being used on top, because the conda-meta folder F:\cyber\.venv\conda-meta does not exist.
+140 WARNING: Assuming this is not an Anaconda environment or an additional venv/pipenv/... environment manager is being used on top, because the conda-meta folder F:\cyber\.venv\conda-meta does not exist.
+1992 INFO: Processing standard module hook 'hook-encodings.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+113 WARNING: Assuming this is not an Anaconda environment or an additional venv/pipenv/... environment manager is being used on top, because the conda-meta folder F:\cyber\.venv\conda-meta does not exist.
+2396 INFO: Processing standard module hook 'hook-math.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3287 INFO: Processing standard module hook 'hook-pickle.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4496 INFO: Processing standard module hook 'hook-heapq.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4912 INFO: Caching module dependency graph...
+4942 INFO: Analyzing F:\cyber\standalone_bugclicker\main.py
+4963 INFO: Processing standard module hook 'hook-PySide6.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5114 INFO: Processing standard module hook 'hook-shiboken6.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5274 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7189 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10418 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+24436 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27122 INFO: Processing module hooks (post-graph stage)...
+27128 INFO: Performing binary vs. data reclassification (149 entries)
+27145 INFO: Looking for ctypes DLLs
+27148 INFO: Analyzing run-time hooks ...
+27149 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+27151 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+27153 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+27155 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'F:\\cyber\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27164 INFO: Creating base_library.zip...
+27179 INFO: Looking for dynamic libraries
+27320 INFO: Extra DLL search directories (AddDllDirectory): ['F:\\cyber\\.venv\\Lib\\site-packages\\shiboken6']
+27320 INFO: Extra DLL search directories (PATH): ['F:\\cyber\\.venv\\Lib\\site-packages\\PySide6']
+28204 INFO: Warnings written to F:\cyber\standalone_bugclicker\build\Cyber Aki Standalone\warn-Cyber Aki Standalone.txt
+28214 INFO: Graph cross-reference written to F:\cyber\standalone_bugclicker\build\Cyber Aki Standalone\xref-Cyber Aki Standalone.html
+28227 INFO: checking PYZ
+28228 INFO: Building because toc changed
+28228 INFO: Building PYZ (ZlibArchive) F:\cyber\standalone_bugclicker\build\Cyber Aki Standalone\PYZ-00.pyz
+28337 INFO: Building PYZ (ZlibArchive) F:\cyber\standalone_bugclicker\build\Cyber Aki Standalone\PYZ-00.pyz completed successfully.
+28343 INFO: checking PKG
+28356 INFO: Building because toc changed
+28356 INFO: Building PKG (CArchive) Cyber Aki Standalone.pkg
+37870 INFO: Building PKG (CArchive) Cyber Aki Standalone.pkg completed successfully.
+37873 INFO: Bootloader F:\cyber\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+37873 INFO: checking EXE
+37894 INFO: Building because toc changed
+37894 INFO: Building EXE from EXE-00.toc
+37899 INFO: Copying bootloader EXE to F:\cyber\standalone_bugclicker\dist\Cyber Aki Standalone.exe
+37901 INFO: Copying icon to EXE
+37903 INFO: Copying 0 resources to EXE
+37903 INFO: Embedding manifest in EXE
+37904 INFO: Appending PKG archive to EXE
+38139 INFO: Fixing EXE headers
+38315 INFO: Building EXE from EXE-00.toc completed successfully.
+38318 INFO: Build complete! The results are available in: F:\cyber\standalone_bugclicker\dist

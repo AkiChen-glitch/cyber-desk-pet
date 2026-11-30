@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PetSettingsDesign</class>
+ <widget class="QWidget" name="PetSettingsDesign">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>368</width><height>156</height></rect>
+  </property>
+  <property name="minimumSize"><size><width>320</width><height>0</height></size></property>
+  <property name="windowTitle"><string>桌宠设置</string></property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#PetSettingsDesign { background: #fff9fe; }
+QLabel { color: #442d52; }
+QLabel#sizeValue, QLabel#opacityValue { color: #784483; font-weight: 600; }
+QSlider::groove:horizontal { height: 5px; border-radius: 2px; background: #e9d8ec; }
+QSlider::sub-page:horizontal { border-radius: 2px; background: #b477c0; }
+QSlider::handle:horizontal {
+  width: 14px;
+  margin: -5px 0;
+  background: #fff6fc;
+  border: 2px solid #a367b0;
+  border-radius: 8px;
+}
+QSlider::handle:horizontal:hover, QSlider::handle:horizontal:focus { background: #f2dcf8; }
+QPushButton {
+  color: #442d52;
+  background: #f4e5f7;
+  border: 1px solid #dfbcdf;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+QPushButton:hover, QPushButton:focus { background: #efdbf4; border-color: #b476ca; }</string>
+  </property>
+  <layout class="QGridLayout" name="settingsLayout">
+   <property name="leftMargin"><number>18</number></property>
+   <property name="topMargin"><number>16</number></property>
+   <property name="rightMargin"><number>18</number></property>
+   <property name="bottomMargin"><number>16</number></property>
+   <property name="horizontalSpacing"><number>12</number></property>
+   <property name="verticalSpacing"><number>12</number></property>
+   <item row="0" column="0">
+    <widget class="QLabel" name="sizeLabel">
+     <property name="text"><string>大小</string></property>
+     <property name="buddy"><cstring>sizeSlider</cstring></property>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QSlider" name="sizeSlider">
+     <property name="accessibleName"><string>大小</string></property>
+     <property name="minimum"><number>50</number></property>
+     <property name="maximum"><number>160</number></property>
+     <property name="pageStep"><number>10</number></property>
+     <property name="value"><number>100</number></property>
+     <property name="orientation"><enum>Qt::Horizontal</enum></property>
+    </widget>
+   </item>
+   <item row="0" column="2">
+    <widget class="QLabel" name="sizeValue">
+     <property name="minimumSize"><size><width>44</width><height>0</height></size></property>
+     <property name="text"><string>100%</string></property>
+     <property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="opacityLabel">
+     <property name="text"><string>透明度</string></property>
+     <property name="buddy"><cstring>opacitySlider</cstring></property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QSlider" name="opacitySlider">
+     <property name="accessibleName"><string>透明度</string></property>
+     <property name="minimum"><number>25</number></property>
+     <property name="maximum"><number>100</number></property>
+     <property name="pageStep"><number>10</number></property>
+     <property name="value"><number>100</number></property>
+     <property name="orientation"><enum>Qt::Horizontal</enum></property>
+    </widget>
+   </item>
+   <item row="1" column="2">
+    <widget class="QLabel" name="opacityValue">
+     <property name="minimumSize"><size><width>44</width><height>0</height></size></property>
+     <property name="text"><string>100%</string></property>
+     <property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+    </widget>
+   </item>
+   <item row="2" column="0" colspan="3" alignment="Qt::AlignRight">
+    <widget class="QPushButton" name="resetButton">
+     <property name="text"><string>恢复默认</string></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
