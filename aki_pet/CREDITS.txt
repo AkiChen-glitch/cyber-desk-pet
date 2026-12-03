@@ -1,0 +1,6 @@
+aki桌宠 1.1.0
+Based on BUG Clicker 1.19.10 by BUG (https://x.com/BUGnDEV).
+Original package declares license: MIT. Original application authorship is retained.
+Aki customization: isolated portable data, Chinese control center, quick controls and shortcuts, single-character enforcement, editable hairstyles, walking integration, packaging.
+Electron and Chromium license notices are included with the runtime.
+Cyber-Aki artwork comes from the user-provided character folder; its character metadata permits editing and redistribution.

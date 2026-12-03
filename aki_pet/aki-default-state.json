@@ -1,0 +1,40 @@
+{
+  "pets": [
+    {
+      "id": "pet1",
+      "charId": "Cyber-Aki",
+      "size": 190,
+      "x": null,
+      "y": null,
+      "flip": false,
+      "lock": false,
+      "alwaysOnTop": true,
+      "clickThrough": true,
+      "mute": false,
+      "music": false,
+      "typing": false
+    }
+  ],
+  "nextId": 2,
+  "onboarded": true,
+  "vibeAck": true,
+  "launchAtLogin": false,
+  "prefs": {
+    "ui": {
+      "lang": "zhcn",
+      "theme": {
+        "mode": "dark",
+        "accent": "blue",
+        "custom": "#7FB2FF"
+      }
+    },
+    "update": {
+      "auto": false
+    }
+  },
+  "aki": {
+    "hairstyle": "short",
+    "walk": false,
+    "speed": 28
+  }
+}

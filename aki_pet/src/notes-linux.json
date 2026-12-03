@@ -1,0 +1,2072 @@
+[
+  {
+    "version": "1.0.5",
+    "base": "1.19.8",
+    "date": "2026-11-26",
+    "items": [
+      {
+        "t": "new",
+        "title": "캐릭터 묶음에서 몇 명씩 돌아가며 띄울 수 있습니다.",
+        "sub": [
+          "설정 → 캐릭터 → 돌아가며 띄우기에서 묶음에 넣을 캐릭터, 한 번에 띄울 수, 바꾸는 때(켤 때마다 · 1시간 · 6시간 · 하루)를 고릅니다.",
+          "함께 나오기로 짝을 정하면 한쪽이 나올 때 다른 쪽도 같이 나옵니다.",
+          "묶음에 없는 캐릭터는 그대로 둡니다."
+        ]
+      },
+      {
+        "t": "new",
+        "title": "쓰다듬을 때 대사를 넣을 수 있습니다.",
+        "sub": [
+          "대사 편집 → 쓰다듬을 때 대사에 씁니다. 대사 소리 · 스타일도 붙일 수 있습니다.",
+          "대사 사이 간격은 캐릭터 꾸미기 → 동작 → 쓰다듬기에서 정합니다. 보통은 8초입니다."
+        ]
+      },
+      {
+        "t": "new",
+        "title": "클릭 소리를 여러 개 넣어 무작위로 낼 수 있습니다.",
+        "sub": [
+          "캐릭터 꾸미기 → 소리 → 내 소리 파일 아래 \"＋ 소리 더하기\"로 5개까지 넣습니다.",
+          "누를 때마다 그중 하나가 납니다. 바로 앞과 같은 소리는 되도록 피합니다."
+        ]
+      },
+      {
+        "t": "new",
+        "title": "밝기 보정을 더했습니다.",
+        "sub": [
+          "설정 → 캐릭터에서 캐릭터 칸을 열면 있습니다. 어두운 색을 조금 밝히고, 탁해 보이지 않게 채도 · 대비를 맞춥니다.",
+          "사용자분이 보내 주신 시험판을 바탕으로 만들었습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "자리 고정된 캐릭터를 끌려고 하면 푸는 방법을 알려 줍니다.",
+        "sub": [
+          "안내가 뜬 뒤 캐릭터를 두 번 누르면 고정이 풀립니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "설정 → 캐릭터에 \"로그인할 때 같이 실행\"을 더했습니다.",
+        "sub": [
+          "예전에는 트레이 메뉴에만 있어 찾기 어려웠습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "머리를 몸 뒤에 둘 때 몸 그림자를 머리에도 드리울지 고를 수 있습니다.",
+        "sub": [
+          "캐릭터 꾸미기 → 파츠의 \"머리를 몸 뒤에 두기\" 아래 \"몸 그림자를 머리에도 드리우기\"를 끄면, 그림자가 머리에는 지지 않습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "귀 · 꼬리 · 날개에도 \"들 때만 보이기\"를 고를 수 있습니다.",
+        "sub": [
+          "동작 → 들어올리기 → 들어 올렸을 때 파츠에서 고릅니다. 평소에는 숨겨 두고 들어 올린 동안만 보입니다."
+        ],
+        "go": "lift"
+      },
+      {
+        "t": "improve",
+        "title": "\"끌 때 몸 크기\"를 정할 수 있습니다.",
+        "sub": [
+          "body2(끌 때 몸)가 몸보다 크거나 작게 보일 때 맞춥니다. 목 자리는 그대로 두고 크기만 바뀝니다.",
+          "body2를 몸에 딱 맞게 잘라 넣어 크게 보이면 그림 탭에서 알려 줍니다. body2는 몸과 같은 캔버스 크기로, 같은 자리에 그립니다."
+        ],
+        "go": "lift"
+      },
+      {
+        "t": "improve",
+        "title": "\"내려놓을 때 머리 출렁임\"을 정할 수 있습니다.",
+        "sub": [
+          "0이면 놓을 때 머리가 출렁이지 않습니다. 늘 왼쪽으로 기울던 쏠림도 고쳤습니다."
+        ],
+        "go": "lift"
+      },
+      {
+        "t": "improve",
+        "title": "들 때 그림자를 끄고, 위아래 자리를 옮길 수 있습니다.",
+        "sub": [
+          "바닥 그림자를 꺼 두면 들어 올린 동안에도 그림자가 나오지 않습니다."
+        ],
+        "go": "lift"
+      },
+      {
+        "t": "improve",
+        "title": "트레이 메뉴에 \"마우스 통과\"를 더했습니다.",
+        "sub": [
+          "설정 → 캐릭터 맨 위에 \"마우스 통과 끄기\" 버튼이 나옵니다. 트레이 메뉴에서도 끌 수 있습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "머리 위 인형에 \"이 파츠 빼기\" 버튼을 더했습니다.",
+        "sub": []
+      },
+      {
+        "t": "improve",
+        "title": "내보내는 파일에 \"내 비밀번호\"를 만들 수 있습니다.",
+        "sub": [
+          "예전 \"만든 사람 확인 코드\"의 이름을 바꿨습니다. 나만 확인할 수 있는 비밀번호를 만들어 두면, 나중에 이 파일을 다시 가져올 때 잠금 없이 내 캐릭터로 돌아옵니다.",
+          "비밀번호 없이 잠가서 내보내면 미리 알려 주고, \"비밀번호 만들기\" 버튼으로 바로 비밀번호 칸으로 갑니다. 이렇게 내보낸 파일은 내가 다시 가져와도 잠깁니다. 그래도 해결되지 않으면 X @BUGnDEV DM으로 문의할 수 있습니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "말풍선 글자 효과를 넣으면 가운데 맞춤이어도 글이 오른쪽으로 치우치던 문제를 고쳤습니다.",
+        "sub": [
+          "타자 · 한 자씩 번짐 · 물결 · 떨림에서 생겼습니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "들어 올리는 동안 가리기로 둔 파츠가 내려놓은 뒤 흔들리며 나타나던 문제를 고쳤습니다.",
+        "sub": [
+          "가려진 동안에는 끄는 움직임을 받지 않고, 다시 보일 때 제자리에서 시작합니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "누르거나 끈 뒤 캐릭터 둘레에 검은 상자가 남는 문제를 줄였습니다.",
+        "sub": [
+          "그래픽이 한 번 멈췄다 돌아오면 창의 일부만 다시 그려져 나머지가 검게 남는 경우가 있었습니다. 끈 뒤와 그래픽이 다시 켜질 때 창 전체를 다시 그립니다.",
+          "그래도 생기면 설정 → 정보 → 문제 해결에서 그래픽 가속을 끄면 나아집니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "简体中文에서 꾸미기 탭의 버튼 글이 두 줄로 쪼개지던 문제를 고쳤습니다.",
+        "sub": []
+      },
+      {
+        "t": "fix",
+        "title": "끌 때 몸(body2)을 넣으면 목 언저리에 또렷한 모양의 그림자가 떠 보이던 문제를 고쳤습니다.",
+        "sub": [
+          "목 그림자는 몸(body) 모양으로 그려서, 끄는 동안 body2 가 보일 때는 숨깁니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "다른 PC에서 캐릭터를 가져오면 머리 위 인형이 레이어 맨 앞으로 옮겨지던 문제를 고쳤습니다.",
+        "sub": [
+          "이제 내보낼 때의 레이어 순서 그대로 들어옵니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "들어 올렸을 때 옆으로 둔 꼬리가 반대쪽으로 뒤집히고, 긴 꼬리 끝이 잘리던 문제를 고쳤습니다.",
+        "sub": [
+          "이제 꼬리가 놓인 방향에서 바로 아래로 늘어집니다. 늘어진 동안 털 방향이 위아래로 뒤집히지 않습니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "특수 대사 · 알림 대사에 고른 말풍선 스타일이 적용되지 않던 문제를 고쳤습니다.",
+        "sub": [
+          "누르기 전 대사는 알림 상자에 그 스타일의 색 · 모서리 · 글꼴이 입혀집니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "꼬리를 끈 말풍선 스타일에도 꼬리가 붙던 문제를 고쳤습니다.",
+        "sub": []
+      },
+      {
+        "t": "fix",
+        "title": "알림 미리 보기에서 그룹 대사가 나오지 않던 문제를 고쳤습니다.",
+        "sub": [
+          "알림을 고치는 창의 \"미리 보기\"로 그 알림 그대로(그룹 · 메모 · 캐릭터) 미리 볼 수 있습니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "1초가 넘는 대사 소리가 다음 대사에 끊겨 들리지 않던 문제를 고쳤습니다.",
+        "sub": [
+          "다음 대사에 자기 소리가 있을 때만 소리를 바꿉니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "음악 감지가 직접 넣은 긴 클릭 소리를 박자로 잡던 문제를 고쳤습니다.",
+        "sub": []
+      }
+    ],
+    "body": "안녕하세요, BUG입니다.\n\n이번 업데이트 내용을 안내드립니다. Windows 1.19.8을 기준으로 했습니다.\n\n■ 캐릭터 묶음에서 몇 명씩 돌아가며 띄울 수 있습니다.\n\n* 설정 → 캐릭터 → 돌아가며 띄우기에서 묶음에 넣을 캐릭터, 한 번에 띄울 수, 바꾸는 때(켤 때마다 · 1시간 · 6시간 · 하루)를 고릅니다.\n* 함께 나오기로 짝을 정하면 한쪽이 나올 때 다른 쪽도 같이 나옵니다.\n* 묶음에 없는 캐릭터는 그대로 둡니다.\n\n■ 쓰다듬을 때 대사를 넣을 수 있습니다.\n\n* 대사 편집 → 쓰다듬을 때 대사에 씁니다. 대사 소리 · 스타일도 붙일 수 있습니다.\n* 대사 사이 간격은 캐릭터 꾸미기 → 동작 → 쓰다듬기에서 정합니다. 보통은 8초입니다.\n\n■ 클릭 소리를 여러 개 넣어 무작위로 낼 수 있습니다.\n\n* 캐릭터 꾸미기 → 소리 → 내 소리 파일 아래 \"＋ 소리 더하기\"로 5개까지 넣습니다.\n* 누를 때마다 그중 하나가 납니다. 바로 앞과 같은 소리는 되도록 피합니다.\n\n■ 밝기 보정을 더했습니다.\n\n* 설정 → 캐릭터에서 캐릭터 칸을 열면 있습니다. 어두운 색을 조금 밝히고, 탁해 보이지 않게 채도 · 대비를 맞춥니다.\n* 사용자분이 보내 주신 시험판을 바탕으로 만들었습니다.\n\n■ 자리 고정된 캐릭터를 끌려고 하면 푸는 방법을 알려 줍니다.\n\n* 안내가 뜬 뒤 캐릭터를 두 번 누르면 고정이 풀립니다.\n\n■ 설정 → 캐릭터에 \"로그인할 때 같이 실행\"을 더했습니다.\n\n* 예전에는 트레이 메뉴에만 있어 찾기 어려웠습니다.\n\n■ 머리를 몸 뒤에 둘 때 몸 그림자를 머리에도 드리울지 고를 수 있습니다.\n\n* 캐릭터 꾸미기 → 파츠의 \"머리를 몸 뒤에 두기\" 아래 \"몸 그림자를 머리에도 드리우기\"를 끄면, 그림자가 머리에는 지지 않습니다.\n\n■ 귀 · 꼬리 · 날개에도 \"들 때만 보이기\"를 고를 수 있습니다.\n\n* 동작 → 들어올리기 → 들어 올렸을 때 파츠에서 고릅니다. 평소에는 숨겨 두고 들어 올린 동안만 보입니다.\n\n■ \"끌 때 몸 크기\"를 정할 수 있습니다.\n\n* body2(끌 때 몸)가 몸보다 크거나 작게 보일 때 맞춥니다. 목 자리는 그대로 두고 크기만 바뀝니다.\n* body2를 몸에 딱 맞게 잘라 넣어 크게 보이면 그림 탭에서 알려 줍니다. body2는 몸과 같은 캔버스 크기로, 같은 자리에 그립니다.\n\n■ \"내려놓을 때 머리 출렁임\"을 정할 수 있습니다.\n\n* 0이면 놓을 때 머리가 출렁이지 않습니다. 늘 왼쪽으로 기울던 쏠림도 고쳤습니다.\n\n■ 들 때 그림자를 끄고, 위아래 자리를 옮길 수 있습니다.\n\n* 바닥 그림자를 꺼 두면 들어 올린 동안에도 그림자가 나오지 않습니다.\n\n■ 트레이 메뉴에 \"마우스 통과\"를 더했습니다.\n\n* 설정 → 캐릭터 맨 위에 \"마우스 통과 끄기\" 버튼이 나옵니다. 트레이 메뉴에서도 끌 수 있습니다.\n\n■ 머리 위 인형에 \"이 파츠 빼기\" 버튼을 더했습니다.\n\n■ 내보내는 파일에 \"내 비밀번호\"를 만들 수 있습니다.\n\n* 예전 \"만든 사람 확인 코드\"의 이름을 바꿨습니다. 나만 확인할 수 있는 비밀번호를 만들어 두면, 나중에 이 파일을 다시 가져올 때 잠금 없이 내 캐릭터로 돌아옵니다.\n* 비밀번호 없이 잠가서 내보내면 미리 알려 주고, \"비밀번호 만들기\" 버튼으로 바로 비밀번호 칸으로 갑니다. 이렇게 내보낸 파일은 내가 다시 가져와도 잠깁니다. 그래도 해결되지 않으면 X @BUGnDEV DM으로 문의할 수 있습니다.\n\n■ 말풍선 글자 효과를 넣으면 가운데 맞춤이어도 글이 오른쪽으로 치우치던 문제를 고쳤습니다.\n\n* 타자 · 한 자씩 번짐 · 물결 · 떨림에서 생겼습니다.\n\n■ 들어 올리는 동안 가리기로 둔 파츠가 내려놓은 뒤 흔들리며 나타나던 문제를 고쳤습니다.\n\n* 가려진 동안에는 끄는 움직임을 받지 않고, 다시 보일 때 제자리에서 시작합니다.\n\n■ 누르거나 끈 뒤 캐릭터 둘레에 검은 상자가 남는 문제를 줄였습니다.\n\n* 그래픽이 한 번 멈췄다 돌아오면 창의 일부만 다시 그려져 나머지가 검게 남는 경우가 있었습니다. 끈 뒤와 그래픽이 다시 켜질 때 창 전체를 다시 그립니다.\n* 그래도 생기면 설정 → 정보 → 문제 해결에서 그래픽 가속을 끄면 나아집니다.\n\n■ 简体中文에서 꾸미기 탭의 버튼 글이 두 줄로 쪼개지던 문제를 고쳤습니다.\n\n■ 끌 때 몸(body2)을 넣으면 목 언저리에 또렷한 모양의 그림자가 떠 보이던 문제를 고쳤습니다.\n\n* 목 그림자는 몸(body) 모양으로 그려서, 끄는 동안 body2 가 보일 때는 숨깁니다.\n\n■ 다른 PC에서 캐릭터를 가져오면 머리 위 인형이 레이어 맨 앞으로 옮겨지던 문제를 고쳤습니다.\n\n* 이제 내보낼 때의 레이어 순서 그대로 들어옵니다.\n\n■ 들어 올렸을 때 옆으로 둔 꼬리가 반대쪽으로 뒤집히고, 긴 꼬리 끝이 잘리던 문제를 고쳤습니다.\n\n* 이제 꼬리가 놓인 방향에서 바로 아래로 늘어집니다. 늘어진 동안 털 방향이 위아래로 뒤집히지 않습니다.\n\n■ 특수 대사 · 알림 대사에 고른 말풍선 스타일이 적용되지 않던 문제를 고쳤습니다.\n\n* 누르기 전 대사는 알림 상자에 그 스타일의 색 · 모서리 · 글꼴이 입혀집니다.\n\n■ 꼬리를 끈 말풍선 스타일에도 꼬리가 붙던 문제를 고쳤습니다.\n\n■ 알림 미리 보기에서 그룹 대사가 나오지 않던 문제를 고쳤습니다.\n\n* 알림을 고치는 창의 \"미리 보기\"로 그 알림 그대로(그룹 · 메모 · 캐릭터) 미리 볼 수 있습니다.\n\n■ 1초가 넘는 대사 소리가 다음 대사에 끊겨 들리지 않던 문제를 고쳤습니다.\n\n* 다음 대사에 자기 소리가 있을 때만 소리를 바꿉니다.\n\n■ 음악 감지가 직접 넣은 긴 클릭 소리를 박자로 잡던 문제를 고쳤습니다.\n\n패치에 있어 궁금하신 점은 BUG에게 문의 부탁드립니다.\n이용해주시는 모든 분들에게 감사드립니다.",
+    "en": {
+      "items": [
+        {
+          "t": "new",
+          "title": "You can now rotate a few characters at a time from a group.",
+          "sub": [
+            "In Settings → Characters → Rotate characters, choose the characters in the group, how many appear at once, and when to swap (each start · every hour · every 6 hours · every day).",
+            "Pair characters with Appear together, and when one appears, the other appears too.",
+            "Characters outside the group are left as they are."
+          ]
+        },
+        {
+          "t": "new",
+          "title": "You can now add lines for petting.",
+          "sub": [
+            "Write them in Line Editor → Petting lines. Line sounds and styles work too.",
+            "Set the gap between lines in Character Studio → Motion → Petting. The default is 8 seconds."
+          ]
+        },
+        {
+          "t": "new",
+          "title": "You can now add several click sounds and play them at random.",
+          "sub": [
+            "Add up to 5 with \"+ Add sound\" under My sound file in Character Studio → Sound.",
+            "Each press plays one of them, avoiding the same sound twice in a row where possible."
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Added a brightness boost.",
+          "sub": [
+            "Open a character's card in Settings → Characters. It lifts dark colors a little and adjusts saturation and contrast so they don't look dull.",
+            "Built on a prototype a user sent us."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "If you try to drag a character with a locked position, the app tells you how to unlock it.",
+          "sub": [
+            "After the message appears, press the character twice to unlock it."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "Added \"Start at login\" to Settings → Characters.",
+          "sub": [
+            "It used to be only in the tray menu and was hard to find."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "When the head is behind the body, you can choose whether the body's shadow falls on the head.",
+          "sub": [
+            "Turn off \"Cast the body shadow on the head too\" under \"Put head behind body\" in Character Studio → Parts, and the shadow no longer falls on the head."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "You can now choose \"Lifted only\" for ears, tails and wings too.",
+          "sub": [
+            "Pick it in Motion → Drag → Parts while lifted. The part stays hidden normally and shows only while lifted."
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "You can set \"Dragging body size\".",
+          "sub": [
+            "Use it when body2 (dragging body) looks bigger or smaller than body. The neck stays in place and only the size changes.",
+            "If body2 was cropped tightly and looks too big, the Images tab now tells you. Draw body2 on the same canvas size as body, in the same place."
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "You can set \"Head bob when dropped\".",
+          "sub": [
+            "At 0 the head doesn't bob when you let go. It also no longer always tilts to the left."
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "You can turn off the shadow while lifted and move it up or down.",
+          "sub": [
+            "If Floor shadow is off, no shadow appears while lifted either."
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "Added \"Mouse pass-through\" to the tray menu.",
+          "sub": [
+            "A \"Turn off mouse pass-through\" button appears at the top of Settings → Characters. You can also turn it off from the tray menu."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "Added a \"Remove this part\" button to the head-top doll.",
+          "sub": []
+        },
+        {
+          "t": "improve",
+          "title": "You can make \"My password\" for exported files.",
+          "sub": [
+            "This is the new name of \"Creator code\". If you make a password only you can check, importing the file again later brings it back as your own, unlocked character.",
+            "The app now warns you before exporting locked without a password, and \"Make a password\" takes you straight to the password box. This matters because such a file stays locked even when you import it yourself. If that still doesn't solve it, you can DM @BUGnDEV on X."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed bubble text shifting right with a text effect, even when centered.",
+          "sub": [
+            "It happened with Typing · Fade in · Wave · Shake."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed parts set to hide while lifted swinging when they reappear after you put the character down.",
+          "sub": [
+            "They no longer move while hidden and start from their resting place when shown again."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Reduced black boxes staying around the character after pressing or dragging it.",
+          "sub": [
+            "When graphics stopped and came back, only part of the window was redrawn and the rest stayed black. The whole window is now redrawn after dragging and when graphics restart.",
+            "If it still happens, turning off graphics acceleration in Settings → About → Troubleshooting helps."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed button labels in the Customize tab breaking into two lines in Simplified Chinese.",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "Fixed a sharp-edged shadow floating near the neck when a dragging body (body2) is used.",
+          "sub": [
+            "The neck shadow is shaped by body, so it is now hidden while body2 is shown."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed the head-top doll moving to the front of the layer order when a character is imported on another PC.",
+          "sub": [
+            "It now comes in with the same layer order as when it was exported."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed tails placed sideways flipping to the other side when lifted, and the tips of long tails being cut off.",
+          "sub": [
+            "Tails now hang straight down from the way they are placed. The fur side no longer flips while hanging."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed bubble styles chosen for special lines and reminder lines not being applied.",
+          "sub": [
+            "\"Before click\" lines show the style's colors, corners and font on the reminder box."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed bubbles showing a tail even with a style that has the tail turned off.",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "Fixed reminder preview not showing group lines.",
+          "sub": [
+            "\"Preview\" in the reminder edit window now shows that reminder as it is (group, memo, characters)."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed line sounds longer than one second being cut off by the next line.",
+          "sub": [
+            "The sound now changes only when the next line has its own sound."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed music detection picking up long custom click sounds as beats.",
+          "sub": []
+        }
+      ],
+      "body": "Hello, this is BUG.\n\nHere is what's new in this update. It is based on Windows 1.19.8.\n\n■ You can now rotate a few characters at a time from a group.\n\n* In Settings → Characters → Rotate characters, choose the characters in the group, how many appear at once, and when to swap (each start · every hour · every 6 hours · every day).\n* Pair characters with Appear together, and when one appears, the other appears too.\n* Characters outside the group are left as they are.\n\n■ You can now add lines for petting.\n\n* Write them in Line Editor → Petting lines. Line sounds and styles work too.\n* Set the gap between lines in Character Studio → Motion → Petting. The default is 8 seconds.\n\n■ You can now add several click sounds and play them at random.\n\n* Add up to 5 with \"+ Add sound\" under My sound file in Character Studio → Sound.\n* Each press plays one of them, avoiding the same sound twice in a row where possible.\n\n■ Added a brightness boost.\n\n* Open a character's card in Settings → Characters. It lifts dark colors a little and adjusts saturation and contrast so they don't look dull.\n* Built on a prototype a user sent us.\n\n■ If you try to drag a character with a locked position, the app tells you how to unlock it.\n\n* After the message appears, press the character twice to unlock it.\n\n■ Added \"Start at login\" to Settings → Characters.\n\n* It used to be only in the tray menu and was hard to find.\n\n■ When the head is behind the body, you can choose whether the body's shadow falls on the head.\n\n* Turn off \"Cast the body shadow on the head too\" under \"Put head behind body\" in Character Studio → Parts, and the shadow no longer falls on the head.\n\n■ You can now choose \"Lifted only\" for ears, tails and wings too.\n\n* Pick it in Motion → Drag → Parts while lifted. The part stays hidden normally and shows only while lifted.\n\n■ You can set \"Dragging body size\".\n\n* Use it when body2 (dragging body) looks bigger or smaller than body. The neck stays in place and only the size changes.\n* If body2 was cropped tightly and looks too big, the Images tab now tells you. Draw body2 on the same canvas size as body, in the same place.\n\n■ You can set \"Head bob when dropped\".\n\n* At 0 the head doesn't bob when you let go. It also no longer always tilts to the left.\n\n■ You can turn off the shadow while lifted and move it up or down.\n\n* If Floor shadow is off, no shadow appears while lifted either.\n\n■ Added \"Mouse pass-through\" to the tray menu.\n\n* A \"Turn off mouse pass-through\" button appears at the top of Settings → Characters. You can also turn it off from the tray menu.\n\n■ Added a \"Remove this part\" button to the head-top doll.\n\n■ You can make \"My password\" for exported files.\n\n* This is the new name of \"Creator code\". If you make a password only you can check, importing the file again later brings it back as your own, unlocked character.\n* The app now warns you before exporting locked without a password, and \"Make a password\" takes you straight to the password box. This matters because such a file stays locked even when you import it yourself. If that still doesn't solve it, you can DM @BUGnDEV on X.\n\n■ Fixed bubble text shifting right with a text effect, even when centered.\n\n* It happened with Typing · Fade in · Wave · Shake.\n\n■ Fixed parts set to hide while lifted swinging when they reappear after you put the character down.\n\n* They no longer move while hidden and start from their resting place when shown again.\n\n■ Reduced black boxes staying around the character after pressing or dragging it.\n\n* When graphics stopped and came back, only part of the window was redrawn and the rest stayed black. The whole window is now redrawn after dragging and when graphics restart.\n* If it still happens, turning off graphics acceleration in Settings → About → Troubleshooting helps.\n\n■ Fixed button labels in the Customize tab breaking into two lines in Simplified Chinese.\n\n■ Fixed a sharp-edged shadow floating near the neck when a dragging body (body2) is used.\n\n* The neck shadow is shaped by body, so it is now hidden while body2 is shown.\n\n■ Fixed the head-top doll moving to the front of the layer order when a character is imported on another PC.\n\n* It now comes in with the same layer order as when it was exported.\n\n■ Fixed tails placed sideways flipping to the other side when lifted, and the tips of long tails being cut off.\n\n* Tails now hang straight down from the way they are placed. The fur side no longer flips while hanging.\n\n■ Fixed bubble styles chosen for special lines and reminder lines not being applied.\n\n* \"Before click\" lines show the style's colors, corners and font on the reminder box.\n\n■ Fixed bubbles showing a tail even with a style that has the tail turned off.\n\n■ Fixed reminder preview not showing group lines.\n\n* \"Preview\" in the reminder edit window now shows that reminder as it is (group, memo, characters).\n\n■ Fixed line sounds longer than one second being cut off by the next line.\n\n* The sound now changes only when the next line has its own sound.\n\n■ Fixed music detection picking up long custom click sounds as beats.\n\nIf you have any questions about the update, please contact BUG.\nThank you to everyone using aki桌宠."
+    },
+    "ja": {
+      "items": [
+        {
+          "t": "new",
+          "title": "キャラクターのグループから数体ずつ入れ替えて出せるようになりました。",
+          "sub": [
+            "設定 → キャラクター → キャラクターのローテーションで、グループに入れるキャラクター、一度に出す数、入れ替えるタイミング（起動するたび・1時間・6時間・1日）を選びます。",
+            "「一緒に出る」でペアにすると、片方が出るときにもう片方も一緒に出ます。",
+            "グループにないキャラクターはそのままです。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "なでたときのセリフを入れられるようになりました。",
+          "sub": [
+            "セリフ編集 → なでたときのセリフに書きます。セリフの音・スタイルも付けられます。",
+            "セリフの間隔はキャラクター設定 → 動き → なでなでで決めます。標準は 8 秒です。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "クリック音を複数入れてランダムに鳴らせるようになりました。",
+          "sub": [
+            "キャラクター設定 → サウンド → 自分のサウンドファイルの下の「＋ サウンドを追加」で 5 個まで入れます。",
+            "押すたびにその中から 1 つ鳴ります。直前と同じ音はなるべく避けます。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "明るさ補正を追加しました。",
+          "sub": [
+            "設定 → キャラクターでキャラクターの欄を開くとあります。暗い色を少し明るくし、くすんで見えないように彩度・コントラストを整えます。",
+            "ユーザーの方が送ってくださった試作版をもとに作りました。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "位置を固定したキャラクターをドラッグしようとすると、解除の方法をお知らせします。",
+          "sub": [
+            "案内が出たあと、キャラクターを 2 回押すと固定が解除されます。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "設定 → キャラクターに「ログイン時に起動」を追加しました。",
+          "sub": [
+            "以前はトレイメニューにしかなく、見つけにくいものでした。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "頭を体の後ろに置くとき、体の影を頭にも落とすか選べるようになりました。",
+          "sub": [
+            "キャラクター設定 → パーツの「頭を体の後ろに」の下にある「体の影を頭にも落とす」をオフにすると、影が頭に落ちなくなります。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳・しっぽ・羽にも「持ち上げ時だけ」を選べます。",
+          "sub": [
+            "動き → ドラッグ → 持ち上げたときのパーツで選びます。普段は隠し、持ち上げている間だけ表示します。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "「ドラッグ中の体の大きさ」を決められます。",
+          "sub": [
+            "body2（ドラッグ中の体）が体より大きく・小さく見えるときに合わせます。首の位置はそのままで、大きさだけが変わります。",
+            "body2 を体にぴったり切り抜いて入れ、大きく見える場合は画像タブでお知らせします。body2 は体と同じキャンバスサイズで、同じ位置に描きます。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "「下ろしたときの頭の揺れ」を決められます。",
+          "sub": [
+            "0 なら離したときに頭が揺れません。いつも左に傾いていた偏りも直しました。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "持ち上げ中の影をオフにしたり、上下の位置を動かしたりできます。",
+          "sub": [
+            "足元の影をオフにしていれば、持ち上げている間も影は出ません。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "トレイメニューに「マウスを通す」を追加しました。",
+          "sub": [
+            "設定 → キャラクターのいちばん上に「マウスを通すをオフ」ボタンが出ます。トレイメニューからもオフにできます。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "頭の上の人形に「このパーツを外す」ボタンを追加しました。",
+          "sub": []
+        },
+        {
+          "t": "improve",
+          "title": "書き出すファイルに「自分のパスワード」を作れます。",
+          "sub": [
+            "以前の「作者確認コード」の名前を変えました。自分だけが確認できるパスワードを作っておけば、あとでこのファイルを取り込み直すとき、ロックなしで自分のキャラクターに戻ります。",
+            "パスワードなしでロックして書き出す前にお知らせし、「パスワードを作る」ボタンでパスワード欄にすぐ移動できます。こうして書き出したファイルは、自分で取り込み直してもロックされます。それでも解決しない場合は、X の @BUGnDEV に DM で問い合わせできます。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "吹き出しの文字効果を入れると、中央揃えでも文字が右に寄っていた問題を直しました。",
+          "sub": [
+            "タイプ・1 文字ずつにじむ・波・震えで起きていました。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "持ち上げている間「隠す」にしたパーツが、下ろしたあと揺れながら現れていた問題を直しました。",
+          "sub": [
+            "隠れている間はドラッグの動きを受けず、また見えるときは元の位置から始まります。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "押したりドラッグしたりしたあと、キャラクターの周りに黒い箱が残る問題を減らしました。",
+          "sub": [
+            "グラフィックが一度止まって戻ると、ウィンドウの一部だけが描き直され、残りが黒く残ることがありました。ドラッグ後とグラフィックの再起動時にウィンドウ全体を描き直します。",
+            "それでも起きる場合は、設定 → 情報 → トラブル対処でグラフィックアクセラレーションをオフにすると改善します。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "简体中文でカスタマイズタブのボタンの文字が 2 行に分かれていた問題を直しました。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "ドラッグ中の体（body2）を入れると、首のあたりにはっきりした形の影が浮いて見えていた問題を直しました。",
+          "sub": [
+            "首の影は体（body）の形で描くため、ドラッグ中に body2 が見えている間は隠します。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "別の PC でキャラクターを取り込むと、頭の上の人形がレイヤーのいちばん前に移っていた問題を直しました。",
+          "sub": [
+            "書き出したときのレイヤー順のまま取り込まれます。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "持ち上げたとき、横に置いたしっぽが反対側に裏返り、長いしっぽの先が切れていた問題を直しました。",
+          "sub": [
+            "しっぽは置かれた向きからまっすぐ下に垂れるようになりました。垂れている間に毛の向きが上下に裏返りません。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "特別なセリフ・お知らせのセリフに選んだ吹き出しスタイルが適用されなかった問題を直しました。",
+          "sub": [
+            "「押す前」のセリフは、お知らせの枠にそのスタイルの色・角・フォントが反映されます。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "しっぽをオフにした吹き出しスタイルにもしっぽが付いていた問題を直しました。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "お知らせのプレビューでグループのセリフが出なかった問題を直しました。",
+          "sub": [
+            "お知らせを編集する画面の「プレビュー」で、そのお知らせそのまま（グループ・メモ・キャラクター）を確認できます。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "1秒を超えるセリフの音が次のセリフで途切れて聞こえなかった問題を直しました。",
+          "sub": [
+            "次のセリフに自分の音があるときだけ音を切り替えます。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "音楽の検出が、自分で入れた長いクリック音をビートとして拾っていた問題を直しました。",
+          "sub": []
+        }
+      ],
+      "body": "こんにちは、BUGです。\n\n今回のアップデート内容をお知らせします。Windows 1.19.8 をもとにしています。\n\n■ キャラクターのグループから数体ずつ入れ替えて出せるようになりました。\n\n* 設定 → キャラクター → キャラクターのローテーションで、グループに入れるキャラクター、一度に出す数、入れ替えるタイミング（起動するたび・1時間・6時間・1日）を選びます。\n* 「一緒に出る」でペアにすると、片方が出るときにもう片方も一緒に出ます。\n* グループにないキャラクターはそのままです。\n\n■ なでたときのセリフを入れられるようになりました。\n\n* セリフ編集 → なでたときのセリフに書きます。セリフの音・スタイルも付けられます。\n* セリフの間隔はキャラクター設定 → 動き → なでなでで決めます。標準は 8 秒です。\n\n■ クリック音を複数入れてランダムに鳴らせるようになりました。\n\n* キャラクター設定 → サウンド → 自分のサウンドファイルの下の「＋ サウンドを追加」で 5 個まで入れます。\n* 押すたびにその中から 1 つ鳴ります。直前と同じ音はなるべく避けます。\n\n■ 明るさ補正を追加しました。\n\n* 設定 → キャラクターでキャラクターの欄を開くとあります。暗い色を少し明るくし、くすんで見えないように彩度・コントラストを整えます。\n* ユーザーの方が送ってくださった試作版をもとに作りました。\n\n■ 位置を固定したキャラクターをドラッグしようとすると、解除の方法をお知らせします。\n\n* 案内が出たあと、キャラクターを 2 回押すと固定が解除されます。\n\n■ 設定 → キャラクターに「ログイン時に起動」を追加しました。\n\n* 以前はトレイメニューにしかなく、見つけにくいものでした。\n\n■ 頭を体の後ろに置くとき、体の影を頭にも落とすか選べるようになりました。\n\n* キャラクター設定 → パーツの「頭を体の後ろに」の下にある「体の影を頭にも落とす」をオフにすると、影が頭に落ちなくなります。\n\n■ 耳・しっぽ・羽にも「持ち上げ時だけ」を選べます。\n\n* 動き → ドラッグ → 持ち上げたときのパーツで選びます。普段は隠し、持ち上げている間だけ表示します。\n\n■ 「ドラッグ中の体の大きさ」を決められます。\n\n* body2（ドラッグ中の体）が体より大きく・小さく見えるときに合わせます。首の位置はそのままで、大きさだけが変わります。\n* body2 を体にぴったり切り抜いて入れ、大きく見える場合は画像タブでお知らせします。body2 は体と同じキャンバスサイズで、同じ位置に描きます。\n\n■ 「下ろしたときの頭の揺れ」を決められます。\n\n* 0 なら離したときに頭が揺れません。いつも左に傾いていた偏りも直しました。\n\n■ 持ち上げ中の影をオフにしたり、上下の位置を動かしたりできます。\n\n* 足元の影をオフにしていれば、持ち上げている間も影は出ません。\n\n■ トレイメニューに「マウスを通す」を追加しました。\n\n* 設定 → キャラクターのいちばん上に「マウスを通すをオフ」ボタンが出ます。トレイメニューからもオフにできます。\n\n■ 頭の上の人形に「このパーツを外す」ボタンを追加しました。\n\n■ 書き出すファイルに「自分のパスワード」を作れます。\n\n* 以前の「作者確認コード」の名前を変えました。自分だけが確認できるパスワードを作っておけば、あとでこのファイルを取り込み直すとき、ロックなしで自分のキャラクターに戻ります。\n* パスワードなしでロックして書き出す前にお知らせし、「パスワードを作る」ボタンでパスワード欄にすぐ移動できます。こうして書き出したファイルは、自分で取り込み直してもロックされます。それでも解決しない場合は、X の @BUGnDEV に DM で問い合わせできます。\n\n■ 吹き出しの文字効果を入れると、中央揃えでも文字が右に寄っていた問題を直しました。\n\n* タイプ・1 文字ずつにじむ・波・震えで起きていました。\n\n■ 持ち上げている間「隠す」にしたパーツが、下ろしたあと揺れながら現れていた問題を直しました。\n\n* 隠れている間はドラッグの動きを受けず、また見えるときは元の位置から始まります。\n\n■ 押したりドラッグしたりしたあと、キャラクターの周りに黒い箱が残る問題を減らしました。\n\n* グラフィックが一度止まって戻ると、ウィンドウの一部だけが描き直され、残りが黒く残ることがありました。ドラッグ後とグラフィックの再起動時にウィンドウ全体を描き直します。\n* それでも起きる場合は、設定 → 情報 → トラブル対処でグラフィックアクセラレーションをオフにすると改善します。\n\n■ 简体中文でカスタマイズタブのボタンの文字が 2 行に分かれていた問題を直しました。\n\n■ ドラッグ中の体（body2）を入れると、首のあたりにはっきりした形の影が浮いて見えていた問題を直しました。\n\n* 首の影は体（body）の形で描くため、ドラッグ中に body2 が見えている間は隠します。\n\n■ 別の PC でキャラクターを取り込むと、頭の上の人形がレイヤーのいちばん前に移っていた問題を直しました。\n\n* 書き出したときのレイヤー順のまま取り込まれます。\n\n■ 持ち上げたとき、横に置いたしっぽが反対側に裏返り、長いしっぽの先が切れていた問題を直しました。\n\n* しっぽは置かれた向きからまっすぐ下に垂れるようになりました。垂れている間に毛の向きが上下に裏返りません。\n\n■ 特別なセリフ・お知らせのセリフに選んだ吹き出しスタイルが適用されなかった問題を直しました。\n\n* 「押す前」のセリフは、お知らせの枠にそのスタイルの色・角・フォントが反映されます。\n\n■ しっぽをオフにした吹き出しスタイルにもしっぽが付いていた問題を直しました。\n\n■ お知らせのプレビューでグループのセリフが出なかった問題を直しました。\n\n* お知らせを編集する画面の「プレビュー」で、そのお知らせそのまま（グループ・メモ・キャラクター）を確認できます。\n\n■ 1秒を超えるセリフの音が次のセリフで途切れて聞こえなかった問題を直しました。\n\n* 次のセリフに自分の音があるときだけ音を切り替えます。\n\n■ 音楽の検出が、自分で入れた長いクリック音をビートとして拾っていた問題を直しました。\n\nアップデートについてご不明な点は、BUGまでお問い合わせください。\nご利用いただいているすべての方に感謝いたします。"
+    },
+    "zh": {
+      "items": [
+        {
+          "t": "new",
+          "title": "可以從角色群組中每次輪流顯示幾個角色。",
+          "sub": [
+            "在 設定 → 角色 → 輪流顯示角色 中，選擇加入群組的角色、一次顯示數量與更換時機（每次啟動時・每 1 小時・每 6 小時・每天）。",
+            "用「一起出現」設定搭檔後，一方出現時另一方也會一起出現。",
+            "不在群組中的角色維持原樣。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "可以加入摸頭時的台詞。",
+          "sub": [
+            "寫在 台詞編輯 → 摸頭時台詞。也可以加上台詞音效與樣式。",
+            "台詞之間的間隔在 角色自定義 → 動作 → 摸摸 設定，預設為 8 秒。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "可以加入多個點擊音效並隨機播放。",
+          "sub": [
+            "在 角色自定義 → 音效 → 我的音效檔 下方用「＋ 加入音效」最多加入 5 個。",
+            "每次點擊會播放其中一個，並盡量避免與上一個相同。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "新增了亮度補正。",
+          "sub": [
+            "在 設定 → 角色 中打開角色欄位即可看到。會將暗色稍微調亮，並調整飽和度與對比，避免看起來灰濛。",
+            "以使用者寄來的試作版為基礎製作。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "嘗試拖曳已固定位置的角色時，會告訴你解除的方法。",
+          "sub": [
+            "提示出現後，點兩下角色即可解除固定。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "在 設定 → 角色 新增了「登入時一起啟動」。",
+          "sub": [
+            "以前只在系統匣選單中，不容易找到。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "把頭放在身體後面時，可以選擇身體陰影是否也落在頭上。",
+          "sub": [
+            "在 角色自定義 → 配件 的「把頭放到身體後面」下方關閉「身體陰影也落在頭上」，陰影就不會落在頭上。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳朵・尾巴・翅膀也能選擇「抬起時才顯示」。",
+          "sub": [
+            "在 動作 → 拖曳 → 抬起時的配件 中選擇。平時會隱藏，抬起時才顯示。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可以設定「拖曳時身體的大小」。",
+          "sub": [
+            "當 body2（拖曳時的身體）看起來比身體大或小時調整。頸部位置不變，只改變大小。",
+            "如果 body2 裁得剛好貼合身體而看起來太大，圖片分頁會提醒你。用與身體相同的畫布大小、在相同位置繪製 body2。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可以設定「放下時頭部晃動」。",
+          "sub": [
+            "設為 0 時，放開時頭部不會晃動。也修正了總是往左傾的偏移。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可以關閉抬起時的影子，並上下移動位置。",
+          "sub": [
+            "如果關閉了地面陰影，抬起時也不會出現影子。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "系統匣選單新增了「滑鼠穿透」。",
+          "sub": [
+            "設定 → 角色 最上方會出現「關閉滑鼠穿透」按鈕。也可以從系統匣選單關閉。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "頭頂玩偶新增了「移除這個配件」按鈕。",
+          "sub": []
+        },
+        {
+          "t": "improve",
+          "title": "匯出的檔案可以設定「我的密碼」。",
+          "sub": [
+            "這是原本「作者確認碼」的新名稱。設定只有自己能確認的密碼後，之後重新匯入這個檔案時，就會解除鎖定恢復成自己的角色。",
+            "沒有密碼就鎖定匯出時會先提醒你，按「設定密碼」可直接前往密碼欄。這樣匯出的檔案，即使自己重新匯入也會被鎖定。如果還是無法解決，可以在 X 上私訊 @BUGnDEV。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了加入對話框文字效果時，即使置中文字仍偏右的問題。",
+          "sub": [
+            "發生在打字・逐字暈開・波浪・顫抖。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起時設為隱藏的配件，放下後晃動著出現的問題。",
+          "sub": [
+            "隱藏期間不再受拖曳動作影響，重新出現時從原位開始。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "減少了點擊或拖曳後角色周圍留下黑色方框的問題。",
+          "sub": [
+            "圖形一度停止又恢復時，視窗只有一部分重新繪製，其餘部分會殘留黑色。現在拖曳後與圖形重新啟動時會重新繪製整個視窗。",
+            "如果仍然發生，在 設定 → 關於 → 疑難排解 關閉圖形加速會有改善。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了简体中文中自定義分頁的按鈕文字被拆成兩行的問題。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了放入拖曳時的身體（body2）後，頸部附近浮現輪廓清楚的影子的問題。",
+          "sub": [
+            "頸部陰影是以身體（body）的形狀繪製，因此拖曳時顯示 body2 期間會隱藏。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了在其他電腦匯入角色時，頭頂玩偶被移到圖層最前面的問題。",
+          "sub": [
+            "現在會照匯出時的圖層順序匯入。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起時，放在側邊的尾巴翻到另一邊，以及長尾巴末端被切掉的問題。",
+          "sub": [
+            "現在尾巴會從原本的方向直直往下垂。下垂時毛的方向不會上下翻轉。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了特殊台詞・提醒台詞選擇的對話框樣式沒有套用的問題。",
+          "sub": [
+            "「點擊前」台詞會在提醒框上套用該樣式的顏色・圓角・字型。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了關閉尾巴的對話框樣式仍然出現尾巴的問題。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了提醒預覽不會出現群組台詞的問題。",
+          "sub": [
+            "在編輯提醒的視窗中按「預覽」，可以照該提醒原樣（群組・備註・角色）預覽。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了超過 1 秒的台詞聲音被下一句台詞打斷而聽不到的問題。",
+          "sub": [
+            "只有下一句台詞有自己的聲音時才會切換聲音。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了音樂偵測把自己放入的較長點擊聲當成節拍的問題。",
+          "sub": []
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新內容。以 Windows 1.19.8 為基準。\n\n■ 可以從角色群組中每次輪流顯示幾個角色。\n\n* 在 設定 → 角色 → 輪流顯示角色 中，選擇加入群組的角色、一次顯示數量與更換時機（每次啟動時・每 1 小時・每 6 小時・每天）。\n* 用「一起出現」設定搭檔後，一方出現時另一方也會一起出現。\n* 不在群組中的角色維持原樣。\n\n■ 可以加入摸頭時的台詞。\n\n* 寫在 台詞編輯 → 摸頭時台詞。也可以加上台詞音效與樣式。\n* 台詞之間的間隔在 角色自定義 → 動作 → 摸摸 設定，預設為 8 秒。\n\n■ 可以加入多個點擊音效並隨機播放。\n\n* 在 角色自定義 → 音效 → 我的音效檔 下方用「＋ 加入音效」最多加入 5 個。\n* 每次點擊會播放其中一個，並盡量避免與上一個相同。\n\n■ 新增了亮度補正。\n\n* 在 設定 → 角色 中打開角色欄位即可看到。會將暗色稍微調亮，並調整飽和度與對比，避免看起來灰濛。\n* 以使用者寄來的試作版為基礎製作。\n\n■ 嘗試拖曳已固定位置的角色時，會告訴你解除的方法。\n\n* 提示出現後，點兩下角色即可解除固定。\n\n■ 在 設定 → 角色 新增了「登入時一起啟動」。\n\n* 以前只在系統匣選單中，不容易找到。\n\n■ 把頭放在身體後面時，可以選擇身體陰影是否也落在頭上。\n\n* 在 角色自定義 → 配件 的「把頭放到身體後面」下方關閉「身體陰影也落在頭上」，陰影就不會落在頭上。\n\n■ 耳朵・尾巴・翅膀也能選擇「抬起時才顯示」。\n\n* 在 動作 → 拖曳 → 抬起時的配件 中選擇。平時會隱藏，抬起時才顯示。\n\n■ 可以設定「拖曳時身體的大小」。\n\n* 當 body2（拖曳時的身體）看起來比身體大或小時調整。頸部位置不變，只改變大小。\n* 如果 body2 裁得剛好貼合身體而看起來太大，圖片分頁會提醒你。用與身體相同的畫布大小、在相同位置繪製 body2。\n\n■ 可以設定「放下時頭部晃動」。\n\n* 設為 0 時，放開時頭部不會晃動。也修正了總是往左傾的偏移。\n\n■ 可以關閉抬起時的影子，並上下移動位置。\n\n* 如果關閉了地面陰影，抬起時也不會出現影子。\n\n■ 系統匣選單新增了「滑鼠穿透」。\n\n* 設定 → 角色 最上方會出現「關閉滑鼠穿透」按鈕。也可以從系統匣選單關閉。\n\n■ 頭頂玩偶新增了「移除這個配件」按鈕。\n\n■ 匯出的檔案可以設定「我的密碼」。\n\n* 這是原本「作者確認碼」的新名稱。設定只有自己能確認的密碼後，之後重新匯入這個檔案時，就會解除鎖定恢復成自己的角色。\n* 沒有密碼就鎖定匯出時會先提醒你，按「設定密碼」可直接前往密碼欄。這樣匯出的檔案，即使自己重新匯入也會被鎖定。如果還是無法解決，可以在 X 上私訊 @BUGnDEV。\n\n■ 修正了加入對話框文字效果時，即使置中文字仍偏右的問題。\n\n* 發生在打字・逐字暈開・波浪・顫抖。\n\n■ 修正了抬起時設為隱藏的配件，放下後晃動著出現的問題。\n\n* 隱藏期間不再受拖曳動作影響，重新出現時從原位開始。\n\n■ 減少了點擊或拖曳後角色周圍留下黑色方框的問題。\n\n* 圖形一度停止又恢復時，視窗只有一部分重新繪製，其餘部分會殘留黑色。現在拖曳後與圖形重新啟動時會重新繪製整個視窗。\n* 如果仍然發生，在 設定 → 關於 → 疑難排解 關閉圖形加速會有改善。\n\n■ 修正了简体中文中自定義分頁的按鈕文字被拆成兩行的問題。\n\n■ 修正了放入拖曳時的身體（body2）後，頸部附近浮現輪廓清楚的影子的問題。\n\n* 頸部陰影是以身體（body）的形狀繪製，因此拖曳時顯示 body2 期間會隱藏。\n\n■ 修正了在其他電腦匯入角色時，頭頂玩偶被移到圖層最前面的問題。\n\n* 現在會照匯出時的圖層順序匯入。\n\n■ 修正了抬起時，放在側邊的尾巴翻到另一邊，以及長尾巴末端被切掉的問題。\n\n* 現在尾巴會從原本的方向直直往下垂。下垂時毛的方向不會上下翻轉。\n\n■ 修正了特殊台詞・提醒台詞選擇的對話框樣式沒有套用的問題。\n\n* 「點擊前」台詞會在提醒框上套用該樣式的顏色・圓角・字型。\n\n■ 修正了關閉尾巴的對話框樣式仍然出現尾巴的問題。\n\n■ 修正了提醒預覽不會出現群組台詞的問題。\n\n* 在編輯提醒的視窗中按「預覽」，可以照該提醒原樣（群組・備註・角色）預覽。\n\n■ 修正了超過 1 秒的台詞聲音被下一句台詞打斷而聽不到的問題。\n\n* 只有下一句台詞有自己的聲音時才會切換聲音。\n\n■ 修正了音樂偵測把自己放入的較長點擊聲當成節拍的問題。\n\n若對更新有任何疑問，請聯絡 BUG。\n感謝所有使用 aki桌宠 的各位。"
+    },
+    "zhcn": {
+      "items": [
+        {
+          "t": "new",
+          "title": "可以从角色群组中每次轮流显示几个角色。",
+          "sub": [
+            "在 设定 → 角色 → 轮流显示角色 中，选择加入群组的角色、一次显示数量与更换时机（每次启动时・每 1 小时・每 6 小时・每天）。",
+            "用「一起出现」设定搭文件后，一方出现时另一方也会一起出现。",
+            "不在群组中的角色维持原样。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "可以加入摸头时的台词。",
+          "sub": [
+            "写在 台词编辑 → 摸头时台词。也可以加上台词音效与样式。",
+            "台词之间的间隔在 角色自定义 → 动作 → 摸摸 设定，预设为 8 秒。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "可以加入多个点击音效并随机播放。",
+          "sub": [
+            "在 角色自定义 → 音效 → 我的音效文件 下方用「＋ 加入音效」最多加入 5 个。",
+            "每次点击会播放其中一个，并尽量避免与上一个相同。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "新增了亮度补正。",
+          "sub": [
+            "在 设定 → 角色 中打开角色栏位即可看到。会将暗色稍微调亮，并调整饱和度与对比，避免看起来灰蒙。",
+            "以使用者寄来的试作版为基础制作。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "尝试拖曳已固定位置的角色时，会告诉你解除的方法。",
+          "sub": [
+            "提示出现后，点两下角色即可解除固定。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "在 设定 → 角色 新增了「登入时一起启动」。",
+          "sub": [
+            "以前只在系统托盘选单中，不容易找到。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "把头放在身体后面时，可以选择身体阴影是否也落在头上。",
+          "sub": [
+            "在 角色自定义 → 配件 的「把头放到身体后面」下方关闭「身体阴影也落在头上」，阴影就不会落在头上。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳朵・尾巴・翅膀也能选择「抬起时才显示」。",
+          "sub": [
+            "在 动作 → 拖曳 → 抬起时的配件 中选择。平时会隐藏，抬起时才显示。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可以设定「拖曳时身体的大小」。",
+          "sub": [
+            "当 body2（拖曳时的身体）看起来比身体大或小时调整。颈部位置不变，只改变大小。",
+            "如果 body2 裁得刚好贴合身体而看起来太大，图片标签页会提醒你。用与身体相同的画布大小、在相同位置绘制 body2。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可以设定「放下时头部晃动」。",
+          "sub": [
+            "设为 0 时，放开时头部不会晃动。也修正了总是往左倾的偏移。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可以关闭抬起时的影子，并上下移动位置。",
+          "sub": [
+            "如果关闭了地面阴影，抬起时也不会出现影子。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "系统托盘选单新增了「鼠标穿透」。",
+          "sub": [
+            "设定 → 角色 最上方会出现「关闭鼠标穿透」按钮。也可以从系统托盘选单关闭。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "头顶玩偶新增了「移除这个配件」按钮。",
+          "sub": []
+        },
+        {
+          "t": "improve",
+          "title": "汇出的文件可以设定「我的密码」。",
+          "sub": [
+            "这是原本「作者确认码」的新名称。设定只有自己能确认的密码后，之后重新汇入这个文件时，就会解除锁定恢复成自己的角色。",
+            "没有密码就锁定汇出时会先提醒你，按「设定密码」可直接前往密码栏。这样汇出的文件，即使自己重新汇入也会被锁定。如果还是无法解决，可以在 X 上私讯 @BUGnDEV。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了加入对话框文字效果时，即使置中文字仍偏右的问题。",
+          "sub": [
+            "发生在打字・逐字晕开・波浪・颤抖。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起时设为隐藏的配件，放下后晃动著出现的问题。",
+          "sub": [
+            "隐藏期间不再受拖曳动作影响，重新出现时从原位开始。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "减少了点击或拖曳后角色周围留下黑色方框的问题。",
+          "sub": [
+            "图形一度停止又恢复时，视窗只有一部分重新绘制，其余部分会残留黑色。现在拖曳后与图形重新启动时会重新绘制整个视窗。",
+            "如果仍然发生，在 设定 → 关于 → 故障排除 关闭图形加速会有改善。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了简体中文中自定义标签页的按钮文字被拆成两行的问题。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了放入拖曳时的身体（body2）后，颈部附近浮现轮廓清楚的影子的问题。",
+          "sub": [
+            "颈部阴影是以身体（body）的形状绘制，因此拖曳时显示 body2 期间会隐藏。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了在其他电脑汇入角色时，头顶玩偶被移到图层最前面的问题。",
+          "sub": [
+            "现在会照汇出时的图层顺序汇入。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起时，放在侧边的尾巴翻到另一边，以及长尾巴末端被切掉的问题。",
+          "sub": [
+            "现在尾巴会从原本的方向直直往下垂。下垂时毛的方向不会上下翻转。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了特殊台词・提醒台词选择的对话框样式没有套用的问题。",
+          "sub": [
+            "「点击前」台词会在提醒框上套用该样式的颜色・圆角・字型。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了关闭尾巴的对话框样式仍然出现尾巴的问题。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了提醒预览不会出现群组台词的问题。",
+          "sub": [
+            "在编辑提醒的视窗中按「预览」，可以照该提醒原样（群组・备注・角色）预览。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了超过 1 秒的台词声音被下一句台词打断而听不到的问题。",
+          "sub": [
+            "只有下一句台词有自己的声音时才会切换声音。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了音乐检测把自己放入的较长点击声当成节拍的问题。",
+          "sub": []
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新内容。以 Windows 1.19.8 为基准。\n\n■ 可以从角色群组中每次轮流显示几个角色。\n\n* 在 设定 → 角色 → 轮流显示角色 中，选择加入群组的角色、一次显示数量与更换时机（每次启动时・每 1 小时・每 6 小时・每天）。\n* 用「一起出现」设定搭文件后，一方出现时另一方也会一起出现。\n* 不在群组中的角色维持原样。\n\n■ 可以加入摸头时的台词。\n\n* 写在 台词编辑 → 摸头时台词。也可以加上台词音效与样式。\n* 台词之间的间隔在 角色自定义 → 动作 → 摸摸 设定，预设为 8 秒。\n\n■ 可以加入多个点击音效并随机播放。\n\n* 在 角色自定义 → 音效 → 我的音效文件 下方用「＋ 加入音效」最多加入 5 个。\n* 每次点击会播放其中一个，并尽量避免与上一个相同。\n\n■ 新增了亮度补正。\n\n* 在 设定 → 角色 中打开角色栏位即可看到。会将暗色稍微调亮，并调整饱和度与对比，避免看起来灰蒙。\n* 以使用者寄来的试作版为基础制作。\n\n■ 尝试拖曳已固定位置的角色时，会告诉你解除的方法。\n\n* 提示出现后，点两下角色即可解除固定。\n\n■ 在 设定 → 角色 新增了「登入时一起启动」。\n\n* 以前只在系统托盘选单中，不容易找到。\n\n■ 把头放在身体后面时，可以选择身体阴影是否也落在头上。\n\n* 在 角色自定义 → 配件 的「把头放到身体后面」下方关闭「身体阴影也落在头上」，阴影就不会落在头上。\n\n■ 耳朵・尾巴・翅膀也能选择「抬起时才显示」。\n\n* 在 动作 → 拖曳 → 抬起时的配件 中选择。平时会隐藏，抬起时才显示。\n\n■ 可以设定「拖曳时身体的大小」。\n\n* 当 body2（拖曳时的身体）看起来比身体大或小时调整。颈部位置不变，只改变大小。\n* 如果 body2 裁得刚好贴合身体而看起来太大，图片标签页会提醒你。用与身体相同的画布大小、在相同位置绘制 body2。\n\n■ 可以设定「放下时头部晃动」。\n\n* 设为 0 时，放开时头部不会晃动。也修正了总是往左倾的偏移。\n\n■ 可以关闭抬起时的影子，并上下移动位置。\n\n* 如果关闭了地面阴影，抬起时也不会出现影子。\n\n■ 系统托盘选单新增了「鼠标穿透」。\n\n* 设定 → 角色 最上方会出现「关闭鼠标穿透」按钮。也可以从系统托盘选单关闭。\n\n■ 头顶玩偶新增了「移除这个配件」按钮。\n\n■ 汇出的文件可以设定「我的密码」。\n\n* 这是原本「作者确认码」的新名称。设定只有自己能确认的密码后，之后重新汇入这个文件时，就会解除锁定恢复成自己的角色。\n* 没有密码就锁定汇出时会先提醒你，按「设定密码」可直接前往密码栏。这样汇出的文件，即使自己重新汇入也会被锁定。如果还是无法解决，可以在 X 上私讯 @BUGnDEV。\n\n■ 修正了加入对话框文字效果时，即使置中文字仍偏右的问题。\n\n* 发生在打字・逐字晕开・波浪・颤抖。\n\n■ 修正了抬起时设为隐藏的配件，放下后晃动著出现的问题。\n\n* 隐藏期间不再受拖曳动作影响，重新出现时从原位开始。\n\n■ 减少了点击或拖曳后角色周围留下黑色方框的问题。\n\n* 图形一度停止又恢复时，视窗只有一部分重新绘制，其余部分会残留黑色。现在拖曳后与图形重新启动时会重新绘制整个视窗。\n* 如果仍然发生，在 设定 → 关于 → 故障排除 关闭图形加速会有改善。\n\n■ 修正了简体中文中自定义标签页的按钮文字被拆成两行的问题。\n\n■ 修正了放入拖曳时的身体（body2）后，颈部附近浮现轮廓清楚的影子的问题。\n\n* 颈部阴影是以身体（body）的形状绘制，因此拖曳时显示 body2 期间会隐藏。\n\n■ 修正了在其他电脑汇入角色时，头顶玩偶被移到图层最前面的问题。\n\n* 现在会照汇出时的图层顺序汇入。\n\n■ 修正了抬起时，放在侧边的尾巴翻到另一边，以及长尾巴末端被切掉的问题。\n\n* 现在尾巴会从原本的方向直直往下垂。下垂时毛的方向不会上下翻转。\n\n■ 修正了特殊台词・提醒台词选择的对话框样式没有套用的问题。\n\n* 「点击前」台词会在提醒框上套用该样式的颜色・圆角・字型。\n\n■ 修正了关闭尾巴的对话框样式仍然出现尾巴的问题。\n\n■ 修正了提醒预览不会出现群组台词的问题。\n\n* 在编辑提醒的视窗中按「预览」，可以照该提醒原样（群组・备注・角色）预览。\n\n■ 修正了超过 1 秒的台词声音被下一句台词打断而听不到的问题。\n\n* 只有下一句台词有自己的声音时才会切换声音。\n\n■ 修正了音乐检测把自己放入的较长点击声当成节拍的问题。\n\n若对更新有任何疑问，请联络 BUG。\n感谢所有使用 aki桌宠 的各位。"
+    }
+  },
+  {
+    "version": "1.0.3",
+    "base": "1.19.5",
+    "date": "2026-11-11",
+    "items": [
+      {
+        "t": "improve",
+        "title": "들어올리기에서 파츠 · 추가 그림마다 \"들 때만 보이기\"를 고를 수 있습니다.",
+        "sub": [
+          "평소에는 숨겨 두고 들어 올린 동안만 보입니다.",
+          "들 때 모양(긴 머리 · 포니테일 등)을 따로 그린 그림을 넣고, 평소 그림을 \"가리기\"로 두면 바꿔 끼울 수 있습니다."
+        ],
+        "go": "lift"
+      },
+      {
+        "t": "improve",
+        "title": "추가 그림(뒷머리 등)마다 \"몸 따라 흔들림\"을 정할 수 있습니다.",
+        "sub": [
+          "줄이면 들어 올렸을 때 목을 축으로 아래로 늘어집니다. 긴 뒷머리가 몸과 함께 크게 휘둘리지 않게 할 수 있습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "\"내려놓을 때 눌림\"을 정할 수 있습니다.",
+        "sub": [
+          "놓는 순간 털썩 눌리는 정도를 0 ~ 200 사이에서 고릅니다. 0이면 눌리지 않습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "끄는 동안 몸이 끄는 쪽의 반대로 기웁니다.",
+        "sub": [
+          "몸이 손을 뒤따라오는 것처럼 보이게 바꿨습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "설정 창이 마지막에 쓴 크기를 기억합니다.",
+        "sub": [
+          "처음 크기도 조금 넓혔습니다. 언어에 따라 버전 줄이 세로로 깨지던 것을 막습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "간체 중국어의 OBS 메뉴 이름을 실제 OBS와 같게(显示器采集 · 窗口采集) 고쳤습니다.",
+        "sub": []
+      },
+      {
+        "t": "fix",
+        "title": "내려 둔(최소화) 창이 다시 눌러도 올라오지 않던 문제를 고쳤습니다.",
+        "sub": []
+      },
+      {
+        "t": "fix",
+        "title": "들거나 내려놓을 때 몸 뒤에 둔 귀 · 파츠가 머리와 떨어져 보이던 문제를 고쳤습니다.",
+        "sub": []
+      },
+      {
+        "t": "fix",
+        "title": "\"새 대사만 더하기\"로 받은 캐릭터에서 더한 대사의 소리가 저장되지 않던 문제를 고쳤습니다.",
+        "sub": []
+      }
+    ],
+    "body": "안녕하세요, BUG입니다.\n\n이번 업데이트 내용을 안내드립니다. Windows 1.19.5을 기준으로 했습니다.\n\n■ 들어올리기에서 파츠 · 추가 그림마다 \"들 때만 보이기\"를 고를 수 있습니다.\n\n* 평소에는 숨겨 두고 들어 올린 동안만 보입니다.\n* 들 때 모양(긴 머리 · 포니테일 등)을 따로 그린 그림을 넣고, 평소 그림을 \"가리기\"로 두면 바꿔 끼울 수 있습니다.\n\n■ 추가 그림(뒷머리 등)마다 \"몸 따라 흔들림\"을 정할 수 있습니다.\n\n* 줄이면 들어 올렸을 때 목을 축으로 아래로 늘어집니다. 긴 뒷머리가 몸과 함께 크게 휘둘리지 않게 할 수 있습니다.\n\n■ \"내려놓을 때 눌림\"을 정할 수 있습니다.\n\n* 놓는 순간 털썩 눌리는 정도를 0 ~ 200 사이에서 고릅니다. 0이면 눌리지 않습니다.\n\n■ 끄는 동안 몸이 끄는 쪽의 반대로 기웁니다.\n\n* 몸이 손을 뒤따라오는 것처럼 보이게 바꿨습니다.\n\n■ 설정 창이 마지막에 쓴 크기를 기억합니다.\n\n* 처음 크기도 조금 넓혔습니다. 언어에 따라 버전 줄이 세로로 깨지던 것을 막습니다.\n\n■ 간체 중국어의 OBS 메뉴 이름을 실제 OBS와 같게(显示器采集 · 窗口采集) 고쳤습니다.\n\n■ 내려 둔(최소화) 창이 다시 눌러도 올라오지 않던 문제를 고쳤습니다.\n\n■ 들거나 내려놓을 때 몸 뒤에 둔 귀 · 파츠가 머리와 떨어져 보이던 문제를 고쳤습니다.\n\n■ \"새 대사만 더하기\"로 받은 캐릭터에서 더한 대사의 소리가 저장되지 않던 문제를 고쳤습니다.\n\n패치에 있어 궁금하신 점은 BUG에게 문의 부탁드립니다.\n이용해주시는 모든 분들에게 감사드립니다.",
+    "en": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "In Drag, you can choose \"Lifted only\" for each part and extra image.",
+          "sub": [
+            "It stays hidden normally and shows only while lifted.",
+            "Add a separately drawn lifted version (long hair, a ponytail…) and set the normal one to \"Hide\" to swap them."
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "You can set \"Follow body swing\" for each extra image (back hair, etc.).",
+          "sub": [
+            "Lower it and the image hangs down from the neck while lifted, so long back hair doesn't swing as hard as the body."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "You can set \"Squish when dropped\".",
+          "sub": [
+            "Choose how much it squishes when you let go, from 0 to 200. 0 means no squish."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "While dragged, the body now leans away from the direction you drag.",
+          "sub": [
+            "It looks like the body is trailing behind your hand."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "The Settings window remembers its last size.",
+          "sub": [
+            "It also opens a little wider at first, so the version line no longer breaks vertically in some languages."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "The OBS menu names in Simplified Chinese now match OBS itself (显示器采集 · 窗口采集).",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "Fixed minimized windows not coming back when opened again.",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "Fixed ears and parts placed behind the body separating from the head when lifting or dropping.",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "Fixed sounds on added lines not being saved for characters received as \"add new lines only\".",
+          "sub": []
+        }
+      ],
+      "body": "Hello, this is BUG.\n\nHere is what's new in this update. It is based on Windows 1.19.5.\n\n■ In Drag, you can choose \"Lifted only\" for each part and extra image.\n\n* It stays hidden normally and shows only while lifted.\n* Add a separately drawn lifted version (long hair, a ponytail…) and set the normal one to \"Hide\" to swap them.\n\n■ You can set \"Follow body swing\" for each extra image (back hair, etc.).\n\n* Lower it and the image hangs down from the neck while lifted, so long back hair doesn't swing as hard as the body.\n\n■ You can set \"Squish when dropped\".\n\n* Choose how much it squishes when you let go, from 0 to 200. 0 means no squish.\n\n■ While dragged, the body now leans away from the direction you drag.\n\n* It looks like the body is trailing behind your hand.\n\n■ The Settings window remembers its last size.\n\n* It also opens a little wider at first, so the version line no longer breaks vertically in some languages.\n\n■ The OBS menu names in Simplified Chinese now match OBS itself (显示器采集 · 窗口采集).\n\n■ Fixed minimized windows not coming back when opened again.\n\n■ Fixed ears and parts placed behind the body separating from the head when lifting or dropping.\n\n■ Fixed sounds on added lines not being saved for characters received as \"add new lines only\".\n\nIf you have any questions about the update, please contact BUG.\nThank you to everyone using aki桌宠."
+    },
+    "ja": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "持ち上げで、パーツ・追加画像ごとに「持ち上げ時だけ」を選べます。",
+          "sub": [
+            "普段は隠し、持ち上げている間だけ表示します。",
+            "持ち上げたときの形（長い髪・ポニーテールなど）を別に描いた画像を入れ、普段の画像を「隠す」にすると入れ替えられます。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "追加画像（後ろ髪など）ごとに「揺れの追従」を決められます。",
+          "sub": [
+            "下げると、持ち上げたときに首を軸に下へ垂れます。長い後ろ髪が体と一緒に大きく振り回されないようにできます。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "「下ろしたときのつぶれ」を決められます。",
+          "sub": [
+            "離した瞬間にぽすんとつぶれる強さを 0〜200 で選びます。0 ならつぶれません。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "ドラッグ中、体がドラッグする方向と反対に傾くようになりました。",
+          "sub": [
+            "体が手の後をついてくるように見えます。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "設定ウィンドウが最後に使った大きさを覚えます。",
+          "sub": [
+            "最初の大きさも少し広げました。言語によってバージョンの行が縦に崩れるのを防ぎます。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "簡体字中国語の OBS メニュー名を実際の OBS と同じ（显示器采集・窗口采集）にしました。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "最小化したウィンドウを開き直しても前に出てこない問題を直しました。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "持ち上げたり下ろしたりするとき、体の後ろに置いた耳・パーツが頭から離れて見える問題を直しました。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "「新しいセリフだけ追加」で受け取ったキャラクターで、追加したセリフの音が保存されない問題を直しました。",
+          "sub": []
+        }
+      ],
+      "body": "こんにちは、BUGです。\n\n今回のアップデート内容をお知らせします。Windows 1.19.5 をもとにしています。\n\n■ 持ち上げで、パーツ・追加画像ごとに「持ち上げ時だけ」を選べます。\n\n* 普段は隠し、持ち上げている間だけ表示します。\n* 持ち上げたときの形（長い髪・ポニーテールなど）を別に描いた画像を入れ、普段の画像を「隠す」にすると入れ替えられます。\n\n■ 追加画像（後ろ髪など）ごとに「揺れの追従」を決められます。\n\n* 下げると、持ち上げたときに首を軸に下へ垂れます。長い後ろ髪が体と一緒に大きく振り回されないようにできます。\n\n■ 「下ろしたときのつぶれ」を決められます。\n\n* 離した瞬間にぽすんとつぶれる強さを 0〜200 で選びます。0 ならつぶれません。\n\n■ ドラッグ中、体がドラッグする方向と反対に傾くようになりました。\n\n* 体が手の後をついてくるように見えます。\n\n■ 設定ウィンドウが最後に使った大きさを覚えます。\n\n* 最初の大きさも少し広げました。言語によってバージョンの行が縦に崩れるのを防ぎます。\n\n■ 簡体字中国語の OBS メニュー名を実際の OBS と同じ（显示器采集・窗口采集）にしました。\n\n■ 最小化したウィンドウを開き直しても前に出てこない問題を直しました。\n\n■ 持ち上げたり下ろしたりするとき、体の後ろに置いた耳・パーツが頭から離れて見える問題を直しました。\n\n■ 「新しいセリフだけ追加」で受け取ったキャラクターで、追加したセリフの音が保存されない問題を直しました。\n\nアップデートについてご不明な点は、BUGまでお問い合わせください。\nご利用いただいているすべての方に感謝いたします。"
+    },
+    "zh": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "拖曳中可為每個配件・追加圖片選擇「抬起時才顯示」。",
+          "sub": [
+            "平時會隱藏，抬起時才顯示。",
+            "另外放入抬起時的樣子（長髮・馬尾等），並把平時的圖設為「隱藏」，就能互相替換。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可為每張追加圖片（後髮等）設定「跟著身體搖晃」。",
+          "sub": [
+            "調低後，抬起時會以脖子為軸往下垂。能讓長後髮不會跟著身體大幅甩動。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "可以設定「放下時的壓扁」。",
+          "sub": [
+            "從 0 到 200 選擇放開瞬間被壓扁的程度。0 就不會壓扁。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "拖曳時，身體改為往拖曳方向的反方向傾斜。",
+          "sub": [
+            "看起來像身體跟在手後面。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "設定視窗會記住上次使用的大小。",
+          "sub": [
+            "一開始的寬度也稍微加大，避免某些語言的版本號變成直排。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "簡體中文的 OBS 選單名稱改成與 OBS 相同（显示器采集・窗口采集）。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了縮小的視窗再點一次也不會出現的問題。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起或放下時，放在身體後面的耳朵・配件看起來和頭分開的問題。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了以「只能新增台詞」收到的角色，新增台詞的聲音沒有被儲存的問題。",
+          "sub": []
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新內容。以 Windows 1.19.5 為基準。\n\n■ 拖曳中可為每個配件・追加圖片選擇「抬起時才顯示」。\n\n* 平時會隱藏，抬起時才顯示。\n* 另外放入抬起時的樣子（長髮・馬尾等），並把平時的圖設為「隱藏」，就能互相替換。\n\n■ 可為每張追加圖片（後髮等）設定「跟著身體搖晃」。\n\n* 調低後，抬起時會以脖子為軸往下垂。能讓長後髮不會跟著身體大幅甩動。\n\n■ 可以設定「放下時的壓扁」。\n\n* 從 0 到 200 選擇放開瞬間被壓扁的程度。0 就不會壓扁。\n\n■ 拖曳時，身體改為往拖曳方向的反方向傾斜。\n\n* 看起來像身體跟在手後面。\n\n■ 設定視窗會記住上次使用的大小。\n\n* 一開始的寬度也稍微加大，避免某些語言的版本號變成直排。\n\n■ 簡體中文的 OBS 選單名稱改成與 OBS 相同（显示器采集・窗口采集）。\n\n■ 修正了縮小的視窗再點一次也不會出現的問題。\n\n■ 修正了抬起或放下時，放在身體後面的耳朵・配件看起來和頭分開的問題。\n\n■ 修正了以「只能新增台詞」收到的角色，新增台詞的聲音沒有被儲存的問題。\n\n若對更新有任何疑問，請聯絡 BUG。\n感謝所有使用 aki桌宠 的各位。"
+    },
+    "zhcn": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "拖曳中可为每个配件・追加图片选择「抬起时才显示」。",
+          "sub": [
+            "平时会隐藏，抬起时才显示。",
+            "另外放入抬起时的样子（长发・马尾等），并把平时的图设为「隐藏」，就能互相替换。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "可为每张追加图片（后发等）设定「跟著身体摇晃」。",
+          "sub": [
+            "调低后，抬起时会以脖子为轴往下垂。能让长后发不会跟著身体大幅甩动。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "可以设定「放下时的压扁」。",
+          "sub": [
+            "从 0 到 200 选择放开瞬间被压扁的程度。0 就不会压扁。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "拖曳时，身体改为往拖曳方向的反方向倾斜。",
+          "sub": [
+            "看起来像身体跟在手后面。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "设定视窗会记住上次使用的大小。",
+          "sub": [
+            "一开始的宽度也稍微加大，避免某些语言的版本号变成直排。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "简体中文的 OBS 选单名称改成与 OBS 相同（显示器采集・窗口采集）。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了缩小的视窗再点一次也不会出现的问题。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起或放下时，放在身体后面的耳朵・配件看起来和头分开的问题。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了以「只能新增台词」收到的角色，新增台词的声音没有被储存的问题。",
+          "sub": []
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新内容。以 Windows 1.19.5 为基准。\n\n■ 拖曳中可为每个配件・追加图片选择「抬起时才显示」。\n\n* 平时会隐藏，抬起时才显示。\n* 另外放入抬起时的样子（长发・马尾等），并把平时的图设为「隐藏」，就能互相替换。\n\n■ 可为每张追加图片（后发等）设定「跟著身体摇晃」。\n\n* 调低后，抬起时会以脖子为轴往下垂。能让长后发不会跟著身体大幅甩动。\n\n■ 可以设定「放下时的压扁」。\n\n* 从 0 到 200 选择放开瞬间被压扁的程度。0 就不会压扁。\n\n■ 拖曳时，身体改为往拖曳方向的反方向倾斜。\n\n* 看起来像身体跟在手后面。\n\n■ 设定视窗会记住上次使用的大小。\n\n* 一开始的宽度也稍微加大，避免某些语言的版本号变成直排。\n\n■ 简体中文的 OBS 选单名称改成与 OBS 相同（显示器采集・窗口采集）。\n\n■ 修正了缩小的视窗再点一次也不会出现的问题。\n\n■ 修正了抬起或放下时，放在身体后面的耳朵・配件看起来和头分开的问题。\n\n■ 修正了以「只能新增台词」收到的角色，新增台词的声音没有被储存的问题。\n\n若对更新有任何疑问，请联络 BUG。\n感谢所有使用 aki桌宠 的各位。"
+    }
+  },
+  {
+    "version": "1.0.2",
+    "base": "1.19.4",
+    "date": "2026-11-10",
+    "items": [
+      {
+        "t": "improve",
+        "title": "들어올리기 미리 보기를 자동 또는 직접 흔들기로 고를 수 있습니다.",
+        "sub": [
+          "캐릭터 꾸미기 → 동작 → 들어올리기의 \"미리 보기\"에서 고릅니다.",
+          "직접 흔들기를 고르면 무대에서 캐릭터를 잡고 좌우로 끌어 볼 수 있습니다."
+        ],
+        "go": "lift"
+      },
+      {
+        "t": "improve",
+        "title": "끌 때 얼굴(head5)을 따로 넣을 수 있습니다.",
+        "sub": [
+          "그림 탭의 \"끌 때 얼굴\" 칸에 넣으면 들어 올리는 동안 그 얼굴로 바뀝니다. 없으면 지금처럼 head4로 바뀝니다.",
+          "파일 이름이나 PSD 그룹 이름을 head5로 하면 알아서 그 칸에 들어갑니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "귀에 \"축 늘어짐\"을 더했습니다.",
+        "sub": [
+          "들어 올리면 잡혀서 슬픈 것처럼 귀가 처지고, 거의 흔들리지 않습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "세부 수정에서 파츠마다 늘어짐 · 퍼덕이는 빠르기를 정할 수 있습니다.",
+        "sub": [
+          "귀 · 꼬리는 얼마나 처지는지, 날개는 얼마나 빨리 퍼덕이는지 정합니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "들어올리기 미리 보기에서 기본 몸과 끌 때 몸이 함께 보이던 문제를 고쳤습니다.",
+        "sub": []
+      },
+      {
+        "t": "fix",
+        "title": "들어 올린 채 잠시 멈추면 캐릭터가 마우스를 따라오지 않던 문제를 고쳤습니다.",
+        "sub": [
+          "빈 곳 클릭 통과를 켠 캐릭터에서 생겼습니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "내려놓은 뒤 고개가 기운 채로 남던 문제를 고쳤습니다.",
+        "sub": []
+      }
+    ],
+    "body": "안녕하세요, BUG입니다.\n\n이번 업데이트 내용을 안내드립니다. Windows 1.19.4을 기준으로 했습니다.\n\n■ 들어올리기 미리 보기를 자동 또는 직접 흔들기로 고를 수 있습니다.\n\n* 캐릭터 꾸미기 → 동작 → 들어올리기의 \"미리 보기\"에서 고릅니다.\n* 직접 흔들기를 고르면 무대에서 캐릭터를 잡고 좌우로 끌어 볼 수 있습니다.\n\n■ 끌 때 얼굴(head5)을 따로 넣을 수 있습니다.\n\n* 그림 탭의 \"끌 때 얼굴\" 칸에 넣으면 들어 올리는 동안 그 얼굴로 바뀝니다. 없으면 지금처럼 head4로 바뀝니다.\n* 파일 이름이나 PSD 그룹 이름을 head5로 하면 알아서 그 칸에 들어갑니다.\n\n■ 귀에 \"축 늘어짐\"을 더했습니다.\n\n* 들어 올리면 잡혀서 슬픈 것처럼 귀가 처지고, 거의 흔들리지 않습니다.\n\n■ 세부 수정에서 파츠마다 늘어짐 · 퍼덕이는 빠르기를 정할 수 있습니다.\n\n* 귀 · 꼬리는 얼마나 처지는지, 날개는 얼마나 빨리 퍼덕이는지 정합니다.\n\n■ 들어올리기 미리 보기에서 기본 몸과 끌 때 몸이 함께 보이던 문제를 고쳤습니다.\n\n■ 들어 올린 채 잠시 멈추면 캐릭터가 마우스를 따라오지 않던 문제를 고쳤습니다.\n\n* 빈 곳 클릭 통과를 켠 캐릭터에서 생겼습니다.\n\n■ 내려놓은 뒤 고개가 기운 채로 남던 문제를 고쳤습니다.\n\n패치에 있어 궁금하신 점은 BUG에게 문의 부탁드립니다.\n이용해주시는 모든 분들에게 감사드립니다.",
+    "en": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "You can choose to swing the lift preview automatically or by hand.",
+          "sub": [
+            "Choose it under \"Preview\" in Character Studio → Motion → Drag.",
+            "With \"Swing by hand\", grab the character on the stage and drag it side to side."
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "You can now add a separate dragging face (head5).",
+          "sub": [
+            "Put it in the \"Dragging face\" slot on the Images tab and the character switches to that face while lifted. Without it, it uses head4 as before.",
+            "Name the file or PSD group head5 and it goes into that slot automatically."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "Added \"Droop\" for ears.",
+          "sub": [
+            "When picked up, the ears hang down as if sad to be held, and barely swing."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "In Fine-tune, you can set droop and flapping speed for each part.",
+          "sub": [
+            "Set how far ears and tails droop, and how fast wings flap."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed the lift preview showing the normal body and the dragging body together.",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "Fixed the character not following the mouse after pausing while held.",
+          "sub": [
+            "It happened on characters with \"Click through empty space\" turned on."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed the head staying tilted after putting the character down.",
+          "sub": []
+        }
+      ],
+      "body": "Hello, this is BUG.\n\nHere is what's new in this update. It is based on Windows 1.19.4.\n\n■ You can choose to swing the lift preview automatically or by hand.\n\n* Choose it under \"Preview\" in Character Studio → Motion → Drag.\n* With \"Swing by hand\", grab the character on the stage and drag it side to side.\n\n■ You can now add a separate dragging face (head5).\n\n* Put it in the \"Dragging face\" slot on the Images tab and the character switches to that face while lifted. Without it, it uses head4 as before.\n* Name the file or PSD group head5 and it goes into that slot automatically.\n\n■ Added \"Droop\" for ears.\n\n* When picked up, the ears hang down as if sad to be held, and barely swing.\n\n■ In Fine-tune, you can set droop and flapping speed for each part.\n\n* Set how far ears and tails droop, and how fast wings flap.\n\n■ Fixed the lift preview showing the normal body and the dragging body together.\n\n■ Fixed the character not following the mouse after pausing while held.\n\n* It happened on characters with \"Click through empty space\" turned on.\n\n■ Fixed the head staying tilted after putting the character down.\n\nIf you have any questions about the update, please contact BUG.\nThank you to everyone using aki桌宠."
+    },
+    "ja": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "持ち上げのプレビューを、自動で揺らすか自分で揺らすか選べます。",
+          "sub": [
+            "キャラクター設定 → 動き → ドラッグの「プレビュー」で選びます。",
+            "「自分で揺らす」を選ぶと、ステージでキャラクターをつかんで左右に動かせます。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "ドラッグ中の顔（head5）を別に入れられるようになりました。",
+          "sub": [
+            "画像タブの「ドラッグ中の顔」欄に入れると、持ち上げている間はその顔に変わります。ない場合はこれまでどおり head4 に変わります。",
+            "ファイル名や PSD のグループ名を head5 にすると自動でその欄に入ります。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳に「しょんぼり」を追加しました。",
+          "sub": [
+            "持ち上げると、つかまれて悲しそうに耳が垂れ、ほとんど揺れません。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "細かく調整で、パーツごとに垂れ具合・羽ばたきの速さを決められます。",
+          "sub": [
+            "耳・しっぽがどれだけ垂れるか、羽がどれだけ速く羽ばたくかを決めます。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "持ち上げのプレビューで、普段の体とドラッグ中の体が一緒に見える問題を直しました。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "持ち上げたまま少し止まると、キャラクターがマウスについてこなくなる問題を直しました。",
+          "sub": [
+            "「空白部分はクリックを通す」をオンにしたキャラクターで起きていました。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "下ろしたあと、頭が傾いたまま残る問題を直しました。",
+          "sub": []
+        }
+      ],
+      "body": "こんにちは、BUGです。\n\n今回のアップデート内容をお知らせします。Windows 1.19.4 をもとにしています。\n\n■ 持ち上げのプレビューを、自動で揺らすか自分で揺らすか選べます。\n\n* キャラクター設定 → 動き → ドラッグの「プレビュー」で選びます。\n* 「自分で揺らす」を選ぶと、ステージでキャラクターをつかんで左右に動かせます。\n\n■ ドラッグ中の顔（head5）を別に入れられるようになりました。\n\n* 画像タブの「ドラッグ中の顔」欄に入れると、持ち上げている間はその顔に変わります。ない場合はこれまでどおり head4 に変わります。\n* ファイル名や PSD のグループ名を head5 にすると自動でその欄に入ります。\n\n■ 耳に「しょんぼり」を追加しました。\n\n* 持ち上げると、つかまれて悲しそうに耳が垂れ、ほとんど揺れません。\n\n■ 細かく調整で、パーツごとに垂れ具合・羽ばたきの速さを決められます。\n\n* 耳・しっぽがどれだけ垂れるか、羽がどれだけ速く羽ばたくかを決めます。\n\n■ 持ち上げのプレビューで、普段の体とドラッグ中の体が一緒に見える問題を直しました。\n\n■ 持ち上げたまま少し止まると、キャラクターがマウスについてこなくなる問題を直しました。\n\n* 「空白部分はクリックを通す」をオンにしたキャラクターで起きていました。\n\n■ 下ろしたあと、頭が傾いたまま残る問題を直しました。\n\nアップデートについてご不明な点は、BUGまでお問い合わせください。\nご利用いただいているすべての方に感謝いたします。"
+    },
+    "zh": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "抬起預覽可選擇自動搖晃或親手搖晃。",
+          "sub": [
+            "在角色自定義 → 動作 → 拖曳的「預覽」中選擇。",
+            "選擇親手搖晃時，可以在舞台上抓住角色左右拖動。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "現在可以另外放入拖曳時的臉（head5）。",
+          "sub": [
+            "放入圖片分頁的「拖曳時的臉」欄位後，抬起時就會換成那張臉。沒有時會和以前一樣換成 head4。",
+            "檔名或 PSD 群組名稱設為 head5 就會自動放入該欄。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳朵新增「垂下」。",
+          "sub": [
+            "抬起時耳朵會像被抓起來很難過一樣垂下，幾乎不搖晃。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "在精細調整中，可為每個配件設定垂下程度 · 拍動速度。",
+          "sub": [
+            "設定耳朵 · 尾巴垂下多少，翅膀拍得多快。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起預覽中平常的身體和拖曳時的身體同時出現的問題。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起後停一下，角色就不跟著滑鼠移動的問題。",
+          "sub": [
+            "發生在開啟「空白處點擊穿透」的角色。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了放下後頭部一直歪著的問題。",
+          "sub": []
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新內容。以 Windows 1.19.4 為基準。\n\n■ 抬起預覽可選擇自動搖晃或親手搖晃。\n\n* 在角色自定義 → 動作 → 拖曳的「預覽」中選擇。\n* 選擇親手搖晃時，可以在舞台上抓住角色左右拖動。\n\n■ 現在可以另外放入拖曳時的臉（head5）。\n\n* 放入圖片分頁的「拖曳時的臉」欄位後，抬起時就會換成那張臉。沒有時會和以前一樣換成 head4。\n* 檔名或 PSD 群組名稱設為 head5 就會自動放入該欄。\n\n■ 耳朵新增「垂下」。\n\n* 抬起時耳朵會像被抓起來很難過一樣垂下，幾乎不搖晃。\n\n■ 在精細調整中，可為每個配件設定垂下程度 · 拍動速度。\n\n* 設定耳朵 · 尾巴垂下多少，翅膀拍得多快。\n\n■ 修正了抬起預覽中平常的身體和拖曳時的身體同時出現的問題。\n\n■ 修正了抬起後停一下，角色就不跟著滑鼠移動的問題。\n\n* 發生在開啟「空白處點擊穿透」的角色。\n\n■ 修正了放下後頭部一直歪著的問題。\n\n若對更新有任何疑問，請聯絡 BUG。\n感謝所有使用 aki桌宠 的各位。"
+    },
+    "zhcn": {
+      "items": [
+        {
+          "t": "improve",
+          "title": "抬起预览可选择自动摇晃或亲手摇晃。",
+          "sub": [
+            "在角色自定义 → 动作 → 拖曳的「预览」中选择。",
+            "选择亲手摇晃时，可以在舞台上抓住角色左右拖动。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "improve",
+          "title": "现在可以另外放入拖曳时的脸（head5）。",
+          "sub": [
+            "放入图片分页的「拖曳时的脸」栏位后，抬起时就会换成那张脸。没有时会和以前一样换成 head4。",
+            "档名或 PSD 群组名称设为 head5 就会自动放入该栏。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳朵新增「垂下」。",
+          "sub": [
+            "抬起时耳朵会像被抓起来很难过一样垂下，几乎不摇晃。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "在精细调整中，可为每个配件设定垂下程度 · 拍动速度。",
+          "sub": [
+            "设定耳朵 · 尾巴垂下多少，翅膀拍得多快。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起预览中平常的身体和拖曳时的身体同时出现的问题。",
+          "sub": []
+        },
+        {
+          "t": "fix",
+          "title": "修正了抬起后停一下，角色就不跟著滑鼠移动的问题。",
+          "sub": [
+            "发生在开启「空白处点击穿透」的角色。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了放下后头部一直歪著的问题。",
+          "sub": []
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新内容。以 Windows 1.19.4 为基准。\n\n■ 抬起预览可选择自动摇晃或亲手摇晃。\n\n* 在角色自定义 → 动作 → 拖曳的「预览」中选择。\n* 选择亲手摇晃时，可以在舞台上抓住角色左右拖动。\n\n■ 现在可以另外放入拖曳时的脸（head5）。\n\n* 放入图片分页的「拖曳时的脸」栏位后，抬起时就会换成那张脸。没有时会和以前一样换成 head4。\n* 档名或 PSD 群组名称设为 head5 就会自动放入该栏。\n\n■ 耳朵新增「垂下」。\n\n* 抬起时耳朵会像被抓起来很难过一样垂下，几乎不摇晃。\n\n■ 在精细调整中，可为每个配件设定垂下程度 · 拍动速度。\n\n* 设定耳朵 · 尾巴垂下多少，翅膀拍得多快。\n\n■ 修正了抬起预览中平常的身体和拖曳时的身体同时出现的问题。\n\n■ 修正了抬起后停一下，角色就不跟著滑鼠移动的问题。\n\n* 发生在开启「空白处点击穿透」的角色。\n\n■ 修正了放下后头部一直歪著的问题。\n\n若对更新有任何疑问，请联络 BUG。\n感谢所有使用 aki桌宠 的各位。"
+    }
+  },
+  {
+    "version": "1.0.1",
+    "base": "1.19.3",
+    "date": "2026-11-10",
+    "items": [
+      {
+        "t": "new",
+        "title": "캐릭터를 들어 올리면 몸이 흔들립니다. (BETA)",
+        "sub": [
+          "캐릭터 꾸미기 → 동작 → 들어올리기에서 \"끌 때 몸 흔들기\"를 켜면 쓸 수 있습니다.",
+          "끄는 동안 head4(쓰다듬을 · 끌 때 얼굴)와 body2(끌 때 몸)로 바뀌고, 빨리 끌수록 많이 기웁니다. 흔들림은 0 ~ 200까지 고를 수 있습니다.",
+          "귀는 살짝 늘어지고, 꼬리는 아래로 늘어져 끄는 반대쪽으로 끌려가고, 날개는 천천히 퍼덕입니다. 내려놓으면 털썩 앉습니다.",
+          "파츠마다 그대로 · 고정 · 가리기와 흔들림 · 퍼덕임을 고를 수 있습니다. 발 · 옷처럼 몸에 붙어 있어야 하는 파츠는 \"고정\"을 고르세요.",
+          "무대 아래 \"들어올리기\" 버튼을 켜 두면 든 채로 미리 볼 수 있습니다."
+        ],
+        "go": "lift"
+      },
+      {
+        "t": "new",
+        "title": "기본 캐릭터에 눈 감은 얼굴 · 끌 때 얼굴 · 끌 때 몸이 들어 있습니다.",
+        "sub": [
+          "기본 캐릭터가 눈을 깜빡이고, 들어 올리면 끌 때 얼굴과 몸으로 바뀝니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "귀 · 날개 기울기를 ±180°까지 돌릴 수 있습니다.",
+        "sub": [
+          "핀을 축으로 그림과 뼈를 함께 돌립니다. 옆으로 눕거나 아래를 보는 귀도 만들 수 있습니다.",
+          "날개의 위아래 · 좌우 자리도 더 멀리 옮길 수 있습니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "특수 대사와 시간 알림이 정식 기능이 되었습니다.",
+        "sub": [
+          "특수 대사 · 알림 · 약 먹는 시간 · 물 먹는 시간의 BETA 표시를 뗐습니다. 할 일은 BETA 그대로입니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "파일 고르기 창이 마지막으로 연 폴더에서 열립니다.",
+        "sub": [
+          "캐릭터 그림 · 파츠 그림 · PSD, 클리커 · 파츠 · 대사 파일, 소리, 글꼴을 고를 때 종류마다 마지막 폴더를 기억합니다. 예전에는 늘 다운로드 폴더에서 열렸습니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "노래에 맞춰 까딱이다가 박자가 어긋나던 문제를 고쳤습니다.",
+        "sub": [
+          "음악을 틀어 둔 채 캐릭터를 여러 번 누르거나 대사 소리가 나면, 그 소리까지 박자로 배워 노래와 다른 빠르기로 까딱였습니다. 이제 클리커 자신의 소리는 박자 찾기에서 뺍니다."
+        ]
+      },
+      {
+        "t": "fix",
+        "title": "촬영 모드에서 찍는 동안 앱이 멈추던 문제를 줄였습니다.",
+        "sub": [
+          "메모리가 적은 PC에서는 장면을 덜 담아, 찍는 동안 \"응답하지 않음\"이 되지 않게 했습니다."
+        ]
+      }
+    ],
+    "body": "안녕하세요, BUG입니다.\n\n이번 업데이트 내용을 안내드립니다. Windows 1.19.3을 기준으로 했습니다.\n\n■ 캐릭터를 들어 올리면 몸이 흔들립니다. (BETA)\n\n* 캐릭터 꾸미기 → 동작 → 들어올리기에서 \"끌 때 몸 흔들기\"를 켜면 쓸 수 있습니다.\n* 끄는 동안 head4(쓰다듬을 · 끌 때 얼굴)와 body2(끌 때 몸)로 바뀌고, 빨리 끌수록 많이 기웁니다. 흔들림은 0 ~ 200까지 고를 수 있습니다.\n* 귀는 살짝 늘어지고, 꼬리는 아래로 늘어져 끄는 반대쪽으로 끌려가고, 날개는 천천히 퍼덕입니다. 내려놓으면 털썩 앉습니다.\n* 파츠마다 그대로 · 고정 · 가리기와 흔들림 · 퍼덕임을 고를 수 있습니다. 발 · 옷처럼 몸에 붙어 있어야 하는 파츠는 \"고정\"을 고르세요.\n* 무대 아래 \"들어올리기\" 버튼을 켜 두면 든 채로 미리 볼 수 있습니다.\n\n■ 기본 캐릭터에 눈 감은 얼굴 · 끌 때 얼굴 · 끌 때 몸이 들어 있습니다.\n\n* 기본 캐릭터가 눈을 깜빡이고, 들어 올리면 끌 때 얼굴과 몸으로 바뀝니다.\n\n■ 귀 · 날개 기울기를 ±180°까지 돌릴 수 있습니다.\n\n* 핀을 축으로 그림과 뼈를 함께 돌립니다. 옆으로 눕거나 아래를 보는 귀도 만들 수 있습니다.\n* 날개의 위아래 · 좌우 자리도 더 멀리 옮길 수 있습니다.\n\n■ 특수 대사와 시간 알림이 정식 기능이 되었습니다.\n\n* 특수 대사 · 알림 · 약 먹는 시간 · 물 먹는 시간의 BETA 표시를 뗐습니다. 할 일은 BETA 그대로입니다.\n\n■ 파일 고르기 창이 마지막으로 연 폴더에서 열립니다.\n\n* 캐릭터 그림 · 파츠 그림 · PSD, 클리커 · 파츠 · 대사 파일, 소리, 글꼴을 고를 때 종류마다 마지막 폴더를 기억합니다. 예전에는 늘 다운로드 폴더에서 열렸습니다.\n\n■ 노래에 맞춰 까딱이다가 박자가 어긋나던 문제를 고쳤습니다.\n\n* 음악을 틀어 둔 채 캐릭터를 여러 번 누르거나 대사 소리가 나면, 그 소리까지 박자로 배워 노래와 다른 빠르기로 까딱였습니다. 이제 클리커 자신의 소리는 박자 찾기에서 뺍니다.\n\n■ 촬영 모드에서 찍는 동안 앱이 멈추던 문제를 줄였습니다.\n\n* 메모리가 적은 PC에서는 장면을 덜 담아, 찍는 동안 \"응답하지 않음\"이 되지 않게 했습니다.\n\n패치에 있어 궁금하신 점은 BUG에게 문의 부탁드립니다.\n이용해주시는 모든 분들에게 감사드립니다.",
+    "en": {
+      "items": [
+        {
+          "t": "new",
+          "title": "You can swing your character when you pick it up. (BETA)",
+          "sub": [
+            "Turn on \"Swing body while dragged\" in Character Studio → Motion → Drag.",
+            "While dragging, it switches to head4 (petting · dragging face) and body2 (dragging body), and tilts more the faster you drag. Set the swing from 0 to 200.",
+            "Ears droop a little, tails hang down and trail opposite to the drag, and wings flap slowly. Let go and it plops down.",
+            "For each part, choose As is · Fixed · Hide and set its swing or flapping. Choose \"Fixed\" for parts that should stay on the body, like feet or clothes.",
+            "Turn on the \"Drag\" button under the stage to preview it held."
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "new",
+          "title": "The default character now has a closed-eyes face, a dragging face and a dragging body.",
+          "sub": [
+            "The default character blinks, and switches to its dragging face and body when picked up."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "Ear and wing tilt now turns up to ±180°.",
+          "sub": [
+            "The image and bones rotate together around the pin, so ears can lie sideways or point down.",
+            "Wings can also be moved further up · down and left · right."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "Special lines and time reminders are now regular features.",
+          "sub": [
+            "The BETA tag is off for special lines, reminders, medicine time and water time. To-do stays BETA."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "The file picker now opens in the last folder you used.",
+          "sub": [
+            "It remembers the last folder separately for character and part images · PSD, clicker · part · line files, sounds and fonts. Before, it always opened in Downloads."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Fixed head bobbing drifting off the music's beat.",
+          "sub": [
+            "With music playing, clicking the character repeatedly or playing a line sound made it learn those sounds as beats and bob at a different tempo. The clicker's own sounds are now left out of beat detection."
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "Reduced freezes while recording in capture mode.",
+          "sub": [
+            "On PCs with little memory it keeps fewer frames, so the app doesn't stop responding while recording."
+          ]
+        }
+      ],
+      "body": "Hello, this is BUG.\n\nHere is what's new in this update. It is based on Windows 1.19.3.\n\n■ You can swing your character when you pick it up. (BETA)\n\n* Turn on \"Swing body while dragged\" in Character Studio → Motion → Drag.\n* While dragging, it switches to head4 (petting · dragging face) and body2 (dragging body), and tilts more the faster you drag. Set the swing from 0 to 200.\n* Ears droop a little, tails hang down and trail opposite to the drag, and wings flap slowly. Let go and it plops down.\n* For each part, choose As is · Fixed · Hide and set its swing or flapping. Choose \"Fixed\" for parts that should stay on the body, like feet or clothes.\n* Turn on the \"Drag\" button under the stage to preview it held.\n\n■ The default character now has a closed-eyes face, a dragging face and a dragging body.\n\n* The default character blinks, and switches to its dragging face and body when picked up.\n\n■ Ear and wing tilt now turns up to ±180°.\n\n* The image and bones rotate together around the pin, so ears can lie sideways or point down.\n* Wings can also be moved further up · down and left · right.\n\n■ Special lines and time reminders are now regular features.\n\n* The BETA tag is off for special lines, reminders, medicine time and water time. To-do stays BETA.\n\n■ The file picker now opens in the last folder you used.\n\n* It remembers the last folder separately for character and part images · PSD, clicker · part · line files, sounds and fonts. Before, it always opened in Downloads.\n\n■ Fixed head bobbing drifting off the music's beat.\n\n* With music playing, clicking the character repeatedly or playing a line sound made it learn those sounds as beats and bob at a different tempo. The clicker's own sounds are now left out of beat detection.\n\n■ Reduced freezes while recording in capture mode.\n\n* On PCs with little memory it keeps fewer frames, so the app doesn't stop responding while recording.\n\nIf you have any questions about the update, please contact BUG.\nThank you to everyone using aki桌宠."
+    },
+    "ja": {
+      "items": [
+        {
+          "t": "new",
+          "title": "キャラクターを持ち上げると体が揺れます。（BETA）",
+          "sub": [
+            "キャラクター設定 → 動き → ドラッグで「ドラッグ中に体を揺らす」をオンにすると使えます。",
+            "ドラッグ中は head4（なでなで・ドラッグ中の顔）と body2（ドラッグ中の体）に変わり、速く動かすほど大きく傾きます。揺れは 0〜200 で選べます。",
+            "耳は少し垂れ、しっぽは下に垂れてドラッグと反対側に引っぱられ、羽はゆっくり羽ばたきます。離すとぽすんと座ります。",
+            "パーツごとに そのまま・固定・隠す と揺れ・羽ばたきを選べます。足・服のように体に付いたままのパーツは「固定」を選んでください。",
+            "ステージ下の「ドラッグ」ボタンをオンにすると、持ち上げたままプレビューできます。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "new",
+          "title": "基本キャラクターに目を閉じた顔・ドラッグ中の顔・ドラッグ中の体が入りました。",
+          "sub": [
+            "基本キャラクターがまばたきし、持ち上げるとドラッグ中の顔と体に変わります。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳・羽の傾きを ±180° まで回せます。",
+          "sub": [
+            "ピンを軸に画像と骨を一緒に回します。横に寝た耳や下を向いた耳も作れます。",
+            "羽の上下・左右の位置もより遠くまで動かせます。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "特別なセリフと時間のお知らせが正式機能になりました。",
+          "sub": [
+            "特別なセリフ・お知らせ・お薬の時間・水分補給の時間の BETA 表示を外しました。やることは BETA のままです。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "ファイル選択画面が最後に開いたフォルダーで開きます。",
+          "sub": [
+            "キャラクター画像・パーツ画像・PSD、クリッカー・パーツ・セリフファイル、音、フォントを選ぶとき、種類ごとに最後のフォルダーを覚えます。以前は常にダウンロードフォルダーで開いていました。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "音楽に合わせてうなずくうちにリズムがずれる問題を直しました。",
+          "sub": [
+            "音楽を流したままキャラクターを何度も押したりセリフの音が鳴ったりすると、その音までリズムとして覚えてしまい、曲と違う速さでうなずいていました。クリッカー自身の音はリズム検出から外すようにしました。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "撮影モードで撮影中にアプリが止まる問題を減らしました。",
+          "sub": [
+            "メモリが少ない PC ではコマ数を減らし、撮影中に「応答なし」にならないようにしました。"
+          ]
+        }
+      ],
+      "body": "こんにちは、BUGです。\n\n今回のアップデート内容をお知らせします。Windows 1.19.3 をもとにしています。\n\n■ キャラクターを持ち上げると体が揺れます。（BETA）\n\n* キャラクター設定 → 動き → ドラッグで「ドラッグ中に体を揺らす」をオンにすると使えます。\n* ドラッグ中は head4（なでなで・ドラッグ中の顔）と body2（ドラッグ中の体）に変わり、速く動かすほど大きく傾きます。揺れは 0〜200 で選べます。\n* 耳は少し垂れ、しっぽは下に垂れてドラッグと反対側に引っぱられ、羽はゆっくり羽ばたきます。離すとぽすんと座ります。\n* パーツごとに そのまま・固定・隠す と揺れ・羽ばたきを選べます。足・服のように体に付いたままのパーツは「固定」を選んでください。\n* ステージ下の「ドラッグ」ボタンをオンにすると、持ち上げたままプレビューできます。\n\n■ 基本キャラクターに目を閉じた顔・ドラッグ中の顔・ドラッグ中の体が入りました。\n\n* 基本キャラクターがまばたきし、持ち上げるとドラッグ中の顔と体に変わります。\n\n■ 耳・羽の傾きを ±180° まで回せます。\n\n* ピンを軸に画像と骨を一緒に回します。横に寝た耳や下を向いた耳も作れます。\n* 羽の上下・左右の位置もより遠くまで動かせます。\n\n■ 特別なセリフと時間のお知らせが正式機能になりました。\n\n* 特別なセリフ・お知らせ・お薬の時間・水分補給の時間の BETA 表示を外しました。やることは BETA のままです。\n\n■ ファイル選択画面が最後に開いたフォルダーで開きます。\n\n* キャラクター画像・パーツ画像・PSD、クリッカー・パーツ・セリフファイル、音、フォントを選ぶとき、種類ごとに最後のフォルダーを覚えます。以前は常にダウンロードフォルダーで開いていました。\n\n■ 音楽に合わせてうなずくうちにリズムがずれる問題を直しました。\n\n* 音楽を流したままキャラクターを何度も押したりセリフの音が鳴ったりすると、その音までリズムとして覚えてしまい、曲と違う速さでうなずいていました。クリッカー自身の音はリズム検出から外すようにしました。\n\n■ 撮影モードで撮影中にアプリが止まる問題を減らしました。\n\n* メモリが少ない PC ではコマ数を減らし、撮影中に「応答なし」にならないようにしました。\n\nアップデートについてご不明な点は、BUGまでお問い合わせください。\nご利用いただいているすべての方に感謝いたします。"
+    },
+    "zh": {
+      "items": [
+        {
+          "t": "new",
+          "title": "抬起角色時身體會搖晃。（BETA）",
+          "sub": [
+            "在角色自定義 → 動作 → 拖曳開啟「拖曳時搖晃身體」即可使用。",
+            "拖曳時會換成 head4（摸摸 · 拖曳時的臉）和 body2（拖曳時的身體），拖得越快傾斜越多。搖晃可設定 0 ~ 200。",
+            "耳朵會稍微垂下，尾巴往下垂並被拖向拖曳的反方向，翅膀會慢慢拍動。放開後會一屁股坐下。",
+            "每個配件都能選擇 維持 · 固定 · 隱藏，並設定搖晃 · 拍動。像腳 · 衣服這類要貼在身上的配件請選「固定」。",
+            "開啟舞台下方的「拖曳」按鈕，就能在抬起狀態下預覽。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "new",
+          "title": "預設角色加入了閉眼的臉 · 拖曳時的臉 · 拖曳時的身體。",
+          "sub": [
+            "預設角色會眨眼，抬起時會換成拖曳時的臉和身體。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳朵 · 翅膀的傾斜可轉到 ±180°。",
+          "sub": [
+            "以圖釘為軸，把圖片和骨架一起旋轉。也能做出橫躺或朝下的耳朵。",
+            "翅膀的上下 · 左右位置也能移得更遠。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "特殊台詞和定時提醒成為正式功能。",
+          "sub": [
+            "拿掉了特殊台詞 · 提醒 · 吃藥時間 · 喝水時間的 BETA 標示。待辦事項仍是 BETA。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "選擇檔案視窗會從上次開啟的資料夾打開。",
+          "sub": [
+            "選擇角色圖片 · 配件圖片 · PSD、點擊器 · 配件 · 台詞檔案、聲音、字型時，會依種類記住上次的資料夾。以前總是從下載資料夾打開。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了跟著音樂點頭時節拍逐漸跑掉的問題。",
+          "sub": [
+            "播放音樂時連續點擊角色或播放台詞聲音，會把這些聲音也當成節拍學進去，用和歌曲不同的速度點頭。現在會把點擊器自己的聲音排除在節拍偵測之外。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "減少了拍攝模式錄製時程式停住的情況。",
+          "sub": [
+            "記憶體較少的電腦會少存一些畫面，錄製時不會變成「沒有回應」。"
+          ]
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新內容。以 Windows 1.19.3 為基準。\n\n■ 抬起角色時身體會搖晃。（BETA）\n\n* 在角色自定義 → 動作 → 拖曳開啟「拖曳時搖晃身體」即可使用。\n* 拖曳時會換成 head4（摸摸 · 拖曳時的臉）和 body2（拖曳時的身體），拖得越快傾斜越多。搖晃可設定 0 ~ 200。\n* 耳朵會稍微垂下，尾巴往下垂並被拖向拖曳的反方向，翅膀會慢慢拍動。放開後會一屁股坐下。\n* 每個配件都能選擇 維持 · 固定 · 隱藏，並設定搖晃 · 拍動。像腳 · 衣服這類要貼在身上的配件請選「固定」。\n* 開啟舞台下方的「拖曳」按鈕，就能在抬起狀態下預覽。\n\n■ 預設角色加入了閉眼的臉 · 拖曳時的臉 · 拖曳時的身體。\n\n* 預設角色會眨眼，抬起時會換成拖曳時的臉和身體。\n\n■ 耳朵 · 翅膀的傾斜可轉到 ±180°。\n\n* 以圖釘為軸，把圖片和骨架一起旋轉。也能做出橫躺或朝下的耳朵。\n* 翅膀的上下 · 左右位置也能移得更遠。\n\n■ 特殊台詞和定時提醒成為正式功能。\n\n* 拿掉了特殊台詞 · 提醒 · 吃藥時間 · 喝水時間的 BETA 標示。待辦事項仍是 BETA。\n\n■ 選擇檔案視窗會從上次開啟的資料夾打開。\n\n* 選擇角色圖片 · 配件圖片 · PSD、點擊器 · 配件 · 台詞檔案、聲音、字型時，會依種類記住上次的資料夾。以前總是從下載資料夾打開。\n\n■ 修正了跟著音樂點頭時節拍逐漸跑掉的問題。\n\n* 播放音樂時連續點擊角色或播放台詞聲音，會把這些聲音也當成節拍學進去，用和歌曲不同的速度點頭。現在會把點擊器自己的聲音排除在節拍偵測之外。\n\n■ 減少了拍攝模式錄製時程式停住的情況。\n\n* 記憶體較少的電腦會少存一些畫面，錄製時不會變成「沒有回應」。\n\n若對更新有任何疑問，請聯絡 BUG。\n感謝所有使用 aki桌宠 的各位。"
+    },
+    "zhcn": {
+      "items": [
+        {
+          "t": "new",
+          "title": "抬起角色时身体会摇晃。（BETA）",
+          "sub": [
+            "在角色自定义 → 动作 → 拖曳开启「拖曳时摇晃身体」即可使用。",
+            "拖曳时会换成 head4（摸摸 · 拖曳时的脸）和 body2（拖曳时的身体），拖得越快倾斜越多。摇晃可设定 0 ~ 200。",
+            "耳朵会稍微垂下，尾巴往下垂并被拖向拖曳的反方向，翅膀会慢慢拍动。放开后会一屁股坐下。",
+            "每个配件都能选择 维持 · 固定 · 隐藏，并设定摇晃 · 拍动。像脚 · 衣服这类要贴在身上的配件请选「固定」。",
+            "开启舞台下方的「拖曳」按钮，就能在抬起状态下预览。"
+          ],
+          "go": "lift"
+        },
+        {
+          "t": "new",
+          "title": "预设角色加入了闭眼的脸 · 拖曳时的脸 · 拖曳时的身体。",
+          "sub": [
+            "预设角色会眨眼，抬起时会换成拖曳时的脸和身体。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "耳朵 · 翅膀的倾斜可转到 ±180°。",
+          "sub": [
+            "以图钉为轴，把图片和骨架一起旋转。也能做出横躺或朝下的耳朵。",
+            "翅膀的上下 · 左右位置也能移得更远。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "特殊台词和定时提醒成为正式功能。",
+          "sub": [
+            "拿掉了特殊台词 · 提醒 · 吃药时间 · 喝水时间的 BETA 标示。待办事项仍是 BETA。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "选择档案视窗会从上次开启的资料夹打开。",
+          "sub": [
+            "选择角色图片 · 配件图片 · PSD、点击器 · 配件 · 台词档案、声音、字型时，会依种类记住上次的资料夹。以前总是从下载资料夹打开。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "修正了跟著音乐点头时节拍逐渐跑掉的问题。",
+          "sub": [
+            "播放音乐时连续点击角色或播放台词声音，会把这些声音也当成节拍学进去，用和歌曲不同的速度点头。现在会把点击器自己的声音排除在节拍侦测之外。"
+          ]
+        },
+        {
+          "t": "fix",
+          "title": "减少了拍摄模式录制时程式停住的情况。",
+          "sub": [
+            "记忆体较少的电脑会少存一些画面，录制时不会变成「没有回应」。"
+          ]
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n以下是本次更新内容。以 Windows 1.19.3 为基准。\n\n■ 抬起角色时身体会摇晃。（BETA）\n\n* 在角色自定义 → 动作 → 拖曳开启「拖曳时摇晃身体」即可使用。\n* 拖曳时会换成 head4（摸摸 · 拖曳时的脸）和 body2（拖曳时的身体），拖得越快倾斜越多。摇晃可设定 0 ~ 200。\n* 耳朵会稍微垂下，尾巴往下垂并被拖向拖曳的反方向，翅膀会慢慢拍动。放开后会一屁股坐下。\n* 每个配件都能选择 维持 · 固定 · 隐藏，并设定摇晃 · 拍动。像脚 · 衣服这类要贴在身上的配件请选「固定」。\n* 开启舞台下方的「拖曳」按钮，就能在抬起状态下预览。\n\n■ 预设角色加入了闭眼的脸 · 拖曳时的脸 · 拖曳时的身体。\n\n* 预设角色会眨眼，抬起时会换成拖曳时的脸和身体。\n\n■ 耳朵 · 翅膀的倾斜可转到 ±180°。\n\n* 以图钉为轴，把图片和骨架一起旋转。也能做出横躺或朝下的耳朵。\n* 翅膀的上下 · 左右位置也能移得更远。\n\n■ 特殊台词和定时提醒成为正式功能。\n\n* 拿掉了特殊台词 · 提醒 · 吃药时间 · 喝水时间的 BETA 标示。待办事项仍是 BETA。\n\n■ 选择档案视窗会从上次开启的资料夹打开。\n\n* 选择角色图片 · 配件图片 · PSD、点击器 · 配件 · 台词档案、声音、字型时，会依种类记住上次的资料夹。以前总是从下载资料夹打开。\n\n■ 修正了跟著音乐点头时节拍逐渐跑掉的问题。\n\n* 播放音乐时连续点击角色或播放台词声音，会把这些声音也当成节拍学进去，用和歌曲不同的速度点头。现在会把点击器自己的声音排除在节拍侦测之外。\n\n■ 减少了拍摄模式录制时程式停住的情况。\n\n* 记忆体较少的电脑会少存一些画面，录制时不会变成「没有回应」。\n\n若对更新有任何疑问，请联络 BUG。\n感谢所有使用 aki桌宠 的各位。"
+    }
+  },
+  {
+    "version": "1.0.0",
+    "base": "1.19.2",
+    "date": "2026-11-06",
+    "items": [
+      {
+        "t": "new",
+        "title": "aki桌宠 리눅스판(beta)이 시작되었습니다.",
+        "sub": [
+          "Windows 1.19.2와 같은 기능을 담았습니다. 캐릭터 꾸미기 · 대사 · 파츠 · 말풍선 · 알림 · 주고받기를 그대로 쓸 수 있습니다.",
+          "beta 판이라 부족하거나 작동하지 않을 수 있습니다. 문제가 있으면 설정 → 정보 → 문제 해결 → \"문제 보고 파일 만들기\"로 파일을 만들어 보내 주세요."
+        ]
+      },
+      {
+        "t": "new",
+        "title": "처음 켤 때 한 번만 실행을 허용해 주세요.",
+        "sub": [
+          "받은 파일을 오른쪽 클릭 → 속성에서 \"프로그램으로 실행 허용\"을 켜 주세요.",
+          "그래도 켜지지 않으면 설정 → 정보 → 자주 묻는 질문의 리눅스 항목을 봐 주세요."
+        ]
+      },
+      {
+        "t": "new",
+        "title": "리눅스 설치 · 실행 관련 문의는 답변이 늦어질 수 있습니다.",
+        "sub": [
+          "리눅스판의 설치 · 실행 안내는 BUG도 잘 알지 못해, 웹에서 찾아 정리한 내용입니다.",
+          "컴퓨터마다 환경이 달라 문제를 확인하는 데 시간이 걸릴 수 있습니다. 양해 부탁드립니다."
+        ]
+      },
+      {
+        "t": "new",
+        "title": "리눅스에서 달라진 점",
+        "sub": [
+          "음악 감지는 스피커 · 이어폰에서 나는 소리를 그대로 받습니다.",
+          "타자 감지는 아직 쓸 수 없습니다. 안전하게 할 방법을 찾을 때까지 꺼 둡니다.",
+          "일부 화면에서는 캐릭터가 제대로 움직이도록 호환 모드로 켜집니다."
+        ]
+      },
+      {
+        "t": "improve",
+        "title": "자주 묻는 질문에 리눅스 항목을 더했습니다.",
+        "sub": [
+          "켜지지 않을 때 · 캐릭터 둘레가 검게 보일 때 · 음악 감지 · 타자 감지 · 저장 위치 등을 담았습니다."
+        ]
+      }
+    ],
+    "body": "안녕하세요, BUG입니다.\n\n리눅스판을 처음 내놓습니다. Windows 1.19.2를 기준으로 만들었습니다.\n\n■ aki桌宠 리눅스판(beta)이 시작되었습니다.\n\n* Windows 1.19.2와 같은 기능을 담았습니다. 캐릭터 꾸미기 · 대사 · 파츠 · 말풍선 · 알림 · 주고받기를 그대로 쓸 수 있습니다.\n* beta 판이라 부족하거나 작동하지 않을 수 있습니다. 문제가 있으면 설정 → 정보 → 문제 해결 → \"문제 보고 파일 만들기\"로 파일을 만들어 보내 주세요.\n\n■ 처음 켤 때 한 번만 실행을 허용해 주세요.\n\n* 받은 파일을 오른쪽 클릭 → 속성에서 \"프로그램으로 실행 허용\"을 켜 주세요.\n* 그래도 켜지지 않으면 설정 → 정보 → 자주 묻는 질문의 리눅스 항목을 봐 주세요.\n\n■ 리눅스 설치 · 실행 관련 문의는 답변이 늦어질 수 있습니다.\n\n* 리눅스판의 설치 · 실행 안내는 BUG도 잘 알지 못해, 웹에서 찾아 정리한 내용입니다.\n* 컴퓨터마다 환경이 달라 문제를 확인하는 데 시간이 걸릴 수 있습니다. 양해 부탁드립니다.\n\n■ 리눅스에서 달라진 점\n\n* 음악 감지는 스피커 · 이어폰에서 나는 소리를 그대로 받습니다.\n* 타자 감지는 아직 쓸 수 없습니다. 안전하게 할 방법을 찾을 때까지 꺼 둡니다.\n* 일부 화면에서는 캐릭터가 제대로 움직이도록 호환 모드로 켜집니다.\n\n■ 자주 묻는 질문에 리눅스 항목을 더했습니다.\n\n* 켜지지 않을 때 · 캐릭터 둘레가 검게 보일 때 · 음악 감지 · 타자 감지 · 저장 위치 등을 담았습니다.\n\n패치에 있어 궁금하신 점은 BUG에게 문의 부탁드립니다.\n이용해주시는 모든 분들에게 감사드립니다.",
+    "en": {
+      "items": [
+        {
+          "t": "new",
+          "title": "aki桌宠 for Linux (beta) has started.",
+          "sub": [
+            "It has the same features as Windows 1.19.2. Character editing, lines, parts, speech bubbles, reminders and sharing all work as before.",
+            "As a beta, some things may be missing or may not work. If something goes wrong, make a file with Settings → About → Troubleshooting → \"Make a problem report file\" and send it."
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Allow the app to run once when you first open it.",
+          "sub": [
+            "Right-click the downloaded file → Properties, and turn on \"Allow executing file as program\".",
+            "If it still won't start, see the Linux entries in Settings → About → FAQ."
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Replies to Linux install and launch questions may be slow.",
+          "sub": [
+            "BUG is not very familiar with Linux either, so the install and launch guide was put together from the web.",
+            "Every computer is set up differently, so checking a problem may take some time. Thank you for your patience."
+          ]
+        },
+        {
+          "t": "new",
+          "title": "What is different on Linux",
+          "sub": [
+            "Music detection picks up the sound from your speakers or earphones as it is.",
+            "Typing detection isn't available yet. It stays off until a safe way is found.",
+            "On some screens, the app starts in a compatibility mode so characters move properly."
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "Added Linux entries to the FAQ.",
+          "sub": [
+            "Covers when it won't start, a black box around the character, music detection, typing detection, where data is saved and more."
+          ]
+        }
+      ],
+      "body": "Hello, this is BUG.\n\nHere is the first Linux version. It is based on Windows 1.19.2.\n\n■ aki桌宠 for Linux (beta) has started.\n\n* It has the same features as Windows 1.19.2. Character editing, lines, parts, speech bubbles, reminders and sharing all work as before.\n* As a beta, some things may be missing or may not work. If something goes wrong, make a file with Settings → About → Troubleshooting → \"Make a problem report file\" and send it.\n\n■ Allow the app to run once when you first open it.\n\n* Right-click the downloaded file → Properties, and turn on \"Allow executing file as program\".\n* If it still won't start, see the Linux entries in Settings → About → FAQ.\n\n■ Replies to Linux install and launch questions may be slow.\n\n* BUG is not very familiar with Linux either, so the install and launch guide was put together from the web.\n* Every computer is set up differently, so checking a problem may take some time. Thank you for your patience.\n\n■ What is different on Linux\n\n* Music detection picks up the sound from your speakers or earphones as it is.\n* Typing detection isn't available yet. It stays off until a safe way is found.\n* On some screens, the app starts in a compatibility mode so characters move properly.\n\n■ Added Linux entries to the FAQ.\n\n* Covers when it won't start, a black box around the character, music detection, typing detection, where data is saved and more.\n\nIf you have any questions about the update, please contact BUG.\nThank you to everyone using aki桌宠."
+    },
+    "ja": {
+      "items": [
+        {
+          "t": "new",
+          "title": "aki桌宠 の Linux版（beta）が始まりました。",
+          "sub": [
+            "Windows 1.19.2 と同じ機能が入っています。キャラクター編集・セリフ・パーツ・吹き出し・リマインダー・共有がそのまま使えます。",
+            "ベータ版なので、不十分だったり動作しなかったりすることがあります。問題があれば、設定 → 情報 → トラブル対処 →「問題報告ファイルを作る」でファイルを作って送ってください。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "初めて起動するときに一度だけ実行を許可してください。",
+          "sub": [
+            "ダウンロードしたファイルを右クリック → プロパティで「プログラムとして実行可能」をオンにしてください。",
+            "それでも起動しない場合は、設定 → 情報 → よくある質問の Linux の項目をご覧ください。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Linux のインストール・起動に関するお問い合わせは、お返事が遅れることがあります。",
+          "sub": [
+            "Linux版のインストール・起動の案内は、BUG もくわしくないため、ウェブで調べてまとめた内容です。",
+            "パソコンごとに環境が違うため、問題の確認に時間がかかることがあります。ご了承ください。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Linux で変わったところ",
+          "sub": [
+            "音楽の検出は、スピーカー・イヤホンから出る音をそのまま受け取ります。",
+            "タイピングの検出はまだ使えません。安全な方法が見つかるまでオフにしておきます。",
+            "一部の画面では、キャラクターが正しく動くように互換モードで起動します。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "よくある質問に Linux の項目を追加しました。",
+          "sub": [
+            "起動しないとき・キャラクターのまわりが黒く見えるとき・音楽の検出・タイピングの検出・保存場所などをまとめました。"
+          ]
+        }
+      ],
+      "body": "こんにちは、BUGです。\n\nLinux版をはじめて公開します。Windows 1.19.2 をもとに作りました。\n\n■ aki桌宠 の Linux版（beta）が始まりました。\n\n* Windows 1.19.2 と同じ機能が入っています。キャラクター編集・セリフ・パーツ・吹き出し・リマインダー・共有がそのまま使えます。\n* ベータ版なので、不十分だったり動作しなかったりすることがあります。問題があれば、設定 → 情報 → トラブル対処 →「問題報告ファイルを作る」でファイルを作って送ってください。\n\n■ 初めて起動するときに一度だけ実行を許可してください。\n\n* ダウンロードしたファイルを右クリック → プロパティで「プログラムとして実行可能」をオンにしてください。\n* それでも起動しない場合は、設定 → 情報 → よくある質問の Linux の項目をご覧ください。\n\n■ Linux のインストール・起動に関するお問い合わせは、お返事が遅れることがあります。\n\n* Linux版のインストール・起動の案内は、BUG もくわしくないため、ウェブで調べてまとめた内容です。\n* パソコンごとに環境が違うため、問題の確認に時間がかかることがあります。ご了承ください。\n\n■ Linux で変わったところ\n\n* 音楽の検出は、スピーカー・イヤホンから出る音をそのまま受け取ります。\n* タイピングの検出はまだ使えません。安全な方法が見つかるまでオフにしておきます。\n* 一部の画面では、キャラクターが正しく動くように互換モードで起動します。\n\n■ よくある質問に Linux の項目を追加しました。\n\n* 起動しないとき・キャラクターのまわりが黒く見えるとき・音楽の検出・タイピングの検出・保存場所などをまとめました。\n\nアップデートについてご不明な点は、BUGまでお問い合わせください。\nご利用いただいているすべての方に感謝いたします。"
+    },
+    "zh": {
+      "items": [
+        {
+          "t": "new",
+          "title": "aki桌宠 Linux 版（beta）開始了。",
+          "sub": [
+            "具備與 Windows 1.19.2 相同的功能。角色自訂 · 台詞 · 配件 · 對話框 · 提醒 · 分享都能照常使用。",
+            "由於是 beta 版，可能有不足之處或無法運作。若有問題，請從 設定 → 資訊 → 問題排解 →「建立問題回報檔案」建立檔案並傳給我們。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "第一次啟動時，請先允許執行一次。",
+          "sub": [
+            "在下載的檔案上按右鍵 → 內容，開啟「允許以程式執行」。",
+            "若仍無法啟動，請參考 設定 → 資訊 → 常見問題 中的 Linux 項目。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Linux 安裝 · 啟動相關的詢問，回覆可能會較慢。",
+          "sub": [
+            "Linux 版的安裝 · 啟動說明，BUG 也不太熟悉，是從網路上查詢整理的內容。",
+            "每台電腦的環境不同，確認問題可能需要一些時間。敬請見諒。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Linux 上不同的地方",
+          "sub": [
+            "音樂偵測會直接接收喇叭 · 耳機發出的聲音。",
+            "打字偵測目前還無法使用。在找到安全的方法之前會先關閉。",
+            "在部分畫面上，為了讓角色正常移動，會以相容模式啟動。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "在常見問題中新增了 Linux 項目。",
+          "sub": [
+            "整理了無法啟動時 · 角色周圍出現黑框時 · 音樂偵測 · 打字偵測 · 儲存位置等內容。"
+          ]
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n首次推出 Linux 版。以 Windows 1.19.2 為基準製作。\n\n■ aki桌宠 Linux 版（beta）開始了。\n\n* 具備與 Windows 1.19.2 相同的功能。角色自訂 · 台詞 · 配件 · 對話框 · 提醒 · 分享都能照常使用。\n* 由於是 beta 版，可能有不足之處或無法運作。若有問題，請從 設定 → 資訊 → 問題排解 →「建立問題回報檔案」建立檔案並傳給我們。\n\n■ 第一次啟動時，請先允許執行一次。\n\n* 在下載的檔案上按右鍵 → 內容，開啟「允許以程式執行」。\n* 若仍無法啟動，請參考 設定 → 資訊 → 常見問題 中的 Linux 項目。\n\n■ Linux 安裝 · 啟動相關的詢問，回覆可能會較慢。\n\n* Linux 版的安裝 · 啟動說明，BUG 也不太熟悉，是從網路上查詢整理的內容。\n* 每台電腦的環境不同，確認問題可能需要一些時間。敬請見諒。\n\n■ Linux 上不同的地方\n\n* 音樂偵測會直接接收喇叭 · 耳機發出的聲音。\n* 打字偵測目前還無法使用。在找到安全的方法之前會先關閉。\n* 在部分畫面上，為了讓角色正常移動，會以相容模式啟動。\n\n■ 在常見問題中新增了 Linux 項目。\n\n* 整理了無法啟動時 · 角色周圍出現黑框時 · 音樂偵測 · 打字偵測 · 儲存位置等內容。\n\n若對更新有任何疑問，請聯絡 BUG。\n感謝所有使用 aki桌宠 的各位。"
+    },
+    "zhcn": {
+      "items": [
+        {
+          "t": "new",
+          "title": "aki桌宠 Linux 版（beta）开始了。",
+          "sub": [
+            "具备与 Windows 1.19.2 相同的功能。角色自订 · 台词 · 配件 · 对话框 · 提醒 · 分享都能照常使用。",
+            "由于是 beta 版，可能有不足之处或无法运作。若有问题，请从 设置 → 信息 → 问题排解 →「创建问题回报文件」创建文件并传给我们。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "第一次启动时，请先允许运行一次。",
+          "sub": [
+            "在下载的文件上按右键 → 内容，打开「允许以程序运行」。",
+            "若仍无法启动，请参考 设置 → 信息 → 常见问题 中的 Linux 项目。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Linux 安装 · 启动相关的询问，回复可能会较慢。",
+          "sub": [
+            "Linux 版的安装 · 启动说明，BUG 也不太熟悉，是从网络上查找整理的内容。",
+            "每台电脑的环境不同，确认问题可能需要一些时间。敬请见谅。"
+          ]
+        },
+        {
+          "t": "new",
+          "title": "Linux 上不同的地方",
+          "sub": [
+            "音乐侦测会直接接收喇叭 · 耳机发出的声音。",
+            "打字侦测目前还无法使用。在找到安全的方法之前会先关闭。",
+            "在部分画面上，为了让角色正常移动，会以兼容模式启动。"
+          ]
+        },
+        {
+          "t": "improve",
+          "title": "在常见问题中添加了 Linux 项目。",
+          "sub": [
+            "整理了无法启动时 · 角色周围出现黑框时 · 音乐侦测 · 打字侦测 · 保存位置等内容。"
+          ]
+        }
+      ],
+      "body": "您好，我是 BUG。\n\n首次推出 Linux 版。以 Windows 1.19.2 为基准制作。\n\n■ aki桌宠 Linux 版（beta）开始了。\n\n* 具备与 Windows 1.19.2 相同的功能。角色自订 · 台词 · 配件 · 对话框 · 提醒 · 分享都能照常使用。\n* 由于是 beta 版，可能有不足之处或无法运作。若有问题，请从 设置 → 信息 → 问题排解 →「创建问题回报文件」创建文件并传给我们。\n\n■ 第一次启动时，请先允许运行一次。\n\n* 在下载的文件上按右键 → 内容，打开「允许以程序运行」。\n* 若仍无法启动，请参考 设置 → 信息 → 常见问题 中的 Linux 项目。\n\n■ Linux 安装 · 启动相关的询问，回复可能会较慢。\n\n* Linux 版的安装 · 启动说明，BUG 也不太熟悉，是从网络上查找整理的内容。\n* 每台电脑的环境不同，确认问题可能需要一些时间。敬请见谅。\n\n■ Linux 上不同的地方\n\n* 音乐侦测会直接接收喇叭 · 耳机发出的声音。\n* 打字侦测目前还无法使用。在找到安全的方法之前会先关闭。\n* 在部分画面上，为了让角色正常移动，会以兼容模式启动。\n\n■ 在常见问题中添加了 Linux 项目。\n\n* 整理了无法启动时 · 角色周围出现黑框时 · 音乐侦测 · 打字侦测 · 保存位置等内容。\n\n若对更新有任何疑问，请联系 BUG。\n感谢所有使用 aki桌宠 的各位。"
+    }
+  }
+]

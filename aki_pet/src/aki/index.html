@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'"><title>aki桌宠 · 控制中心</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+ <header><div class="identity"><span class="mark">a.</span><div><h1>aki桌宠</h1><p>一点陪伴，随时在场。</p></div></div><span class="badge">Aki 单角色版 1.1</span></header>
+ <section class="hero"><div><span class="eyebrow">YOUR DESKTOP COMPANION</span><h2>今天也陪你一起。</h2><p id="pet-status">正在连接 Aki…</p><div class="hero-actions"><button class="primary" data-action="gather">找回 Aki</button><button data-action="character">编辑 Aki</button></div></div><div class="portrait" aria-hidden="true"><img class="body" src="../../assets/characters/Cyber-Aki/body.png"><img class="head" src="../../assets/characters/Cyber-Aki/head1.png"></div></section>
+ <section class="appearance-row"><span>发型</span><button id="hair-short" data-hairstyle="short" aria-pressed="true">原短发</button><button id="hair-ponytail" data-hairstyle="ponytail" aria-pressed="false">单侧小马尾</button><button id="walk" data-action="walk" aria-pressed="false">散步：关闭</button><small>两种发型都可以编辑</small></section>
+ <section class="size-row"><label for="walk-speed">散步速度 <output id="walk-speed-value">52</output></label><span class="speed-hint">慢</span><input id="walk-speed" type="range" min="16" max="100" value="52"><span class="speed-hint">快</span></section>
+ <div class="section-title"><h3>互动与声音</h3><span>更改会自动保存</span></div>
+ <section class="toggles"><button class="toggle" id="music" data-action="music" aria-pressed="false"><span class="icon">♫</span><strong>音乐响应</strong><small>跟随系统声音律动</small><i></i></button><button class="toggle" id="typing" data-action="typing" aria-pressed="false"><span class="icon">⌨</span><strong>键盘响应</strong><small>打字时一起动起来</small><i></i></button><button class="toggle" id="mute" data-action="mute" aria-pressed="false"><span class="icon">♪</span><strong>桌宠静音</strong><small>安静陪伴，保留动画</small><i></i></button></section>
+ <section class="size-row"><label for="size">角色大小 <output id="size-value">190 px</output></label><input id="size" type="range" min="80" max="500" step="10" value="190"><button id="ghost" data-action="ghost" aria-pressed="false">鼠标穿透：关闭</button></section>
+ <div class="section-title"><h3>日常陪伴</h3><span>点击设置时间、频率和提示音</span></div>
+ <section class="reminders"><button data-action="water"><b>◉</b>喝水提醒<span>给自己补一点水 ↗</span></button><button data-action="alarm"><b>◷</b>闹钟计时<span>把重要的事记下来 ↗</span></button><button data-action="pill"><b>✚</b>用药提醒<span>按自己的安排设置 ↗</span></button><button data-action="todo"><b>☷</b>待办清单<span>一件一件慢慢完成 ↗</span></button></section>
+ <div class="section-title"><h3>创作与管理</h3></div>
+ <section class="tools"><button data-action="character">角色编辑</button><button data-action="parts">配件与骨骼</button><button data-action="lines">台词与气泡</button><button data-action="capture">截图 / GIF 录制</button><button data-action="export">导出角色</button><button data-action="settings">全部设置</button></section>
+ <footer><div><button class="text" data-action="folder">打开数据目录</button><button class="text" data-action="guide">使用指南</button><p id="shortcut">Ctrl + Alt + A 打开此窗口 · Ctrl + Alt + P 切换穿透</p></div><span>关掉面板，陪伴继续。</span></footer>
+ <p class="credits">基于 BUG Clicker 1.19.10 · 原作者 BUG · Aki 定制</p>
+</main><div id="toast" role="status" aria-live="polite"></div><script src="renderer.js"></script></body></html>

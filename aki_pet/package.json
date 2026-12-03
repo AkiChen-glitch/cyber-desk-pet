@@ -1,0 +1,9 @@
+{
+  "name": "aki-desktop-pet",
+  "productName": "aki桌宠",
+  "version": "1.19.10",
+  "description": "aki桌宠完整独立版 · 基于 BUG Clicker 1.19.10",
+  "main": "boot.js",
+  "author": "BUG (original); Aki (customization)",
+  "license": "MIT"
+}
