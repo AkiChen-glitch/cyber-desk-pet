@@ -4,3 +4,5 @@ Original package declares license: MIT. Original application authorship is retai
 Aki customization: isolated portable data, Chinese control center, quick controls and shortcuts, single-character enforcement, editable hairstyles, walking integration, packaging.
 Electron and Chromium license notices are included with the runtime.
 Cyber-Aki artwork comes from the user-provided character folder; its character metadata permits editing and redistribution.
+
+2026-12-03 UI revision: Aki workspace HTML/CSS, navigation, editing forms, reminder/task UI, capture panel, notices and splash were independently implemented for this customization. Existing animation, file and reminder core modules retain original attribution.

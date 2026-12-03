@@ -1,0 +1,19 @@
+{
+  "version": "1.2.0",
+  "exe": "aki桌宠.exe",
+  "bytes": 178485772,
+  "sha256": "D1B0FCC1B33410864C1437DB649D3601EBAEAB1AA34148F7D21AA2DA71593E88",
+  "runtime": "独立缓存运行，未依赖源码目录",
+  "checks": [
+    {
+      "total": 32,
+      "name": "工作台与彻底退出",
+      "passed": 32
+    },
+    {
+      "total": 1,
+      "name": "退出后后台进程结束",
+      "passed": 1
+    }
+  ]
+}

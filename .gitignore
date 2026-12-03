@@ -8,3 +8,6 @@ __pycache__/
 # Local distribution archive
 dist.rar
 work/
+
+# Local packaged executable
+/aki桌宠.exe

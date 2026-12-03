@@ -2,6 +2,7 @@
 const fs=require('fs'),path=require('path');
 const ID='Cyber-Aki',slots=['body','body2','head1','head2','head3','head4','head5'];
 function install({store,chars,pushPet,pets}){
+ const repair=require('./layer-repair').install({store,chars});
  const profiles=path.join(path.dirname(chars.dir),'Aki造型');
  function save(style){
    const dir=path.join(profiles,style);fs.mkdirSync(dir,{recursive:true});const c=chars.read(ID),map={};
@@ -16,9 +17,9 @@ function install({store,chars,pushPet,pets}){
    if(!fs.existsSync(path.join(dir,'images.json')))dir=path.join(__dirname,'../../assets/aki-styles',style);
    const map=JSON.parse(fs.readFileSync(path.join(dir,'images.json'),'utf8')),patch={};
    for(const slot of slots){const name=map[slot];patch[slot]=name?'aki-'+style+'-'+slot+path.extname(name):'';if(name)fs.copyFileSync(path.join(dir,name),path.join(chars.dirOf(ID),patch[slot]));}
-   chars.write(ID,patch);chars.refresh();store.data.aki.hairstyle=style;store.save(true);
+   chars.write(ID,patch);chars.refresh();store.data.aki.hairstyle=style;require('./layer-repair').install({store,chars});store.save(true);
    for(const p of store.list())pushPet(p.id);
  }
- return {set,save};
+ return {set,save,repair};
 }
 module.exports={install};

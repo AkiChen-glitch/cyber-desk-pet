@@ -1,0 +1,212 @@
+{
+  "pets": [
+    {
+      "charId": "Cyber-Aki",
+      "x": 988,
+      "y": 313,
+      "size": 120,
+      "flip": true,
+      "lock": false,
+      "alwaysOnTop": true,
+      "clickThrough": true,
+      "mute": false,
+      "music": false,
+      "typing": true,
+      "keyBg": "",
+      "boost": 0,
+      "boostAuto": false,
+      "id": "pet1",
+      "anchor": {
+        "display": 3490115298,
+        "fx": 0.7896895137668424,
+        "fy": 0.6494845360824743
+      },
+      "lift": 0
+    }
+  ],
+  "nextId": 2,
+  "launchAtLogin": false,
+  "onboarded": true,
+  "vibeAck": true,
+  "prefs": {
+    "react": {
+      "sense": 8,
+      "keyEvery": 1,
+      "beatOffset": 80,
+      "sound": "music",
+      "device": "",
+      "deviceLabel": "",
+      "gain": 0
+    },
+    "ui": {
+      "bubbleTheme": "dark",
+      "bubbleFont": 14,
+      "lang": "zhcn",
+      "faqSeen": false,
+      "order": "manual",
+      "cvNoticeSeen": false,
+      "capBarPos": null,
+      "capDir": "",
+      "keyBgSeen": false,
+      "noticeSeen": "",
+      "theme": {
+        "mode": "dark",
+        "accent": "blue",
+        "custom": "#7FB2FF"
+      },
+      "confirmQuit": false,
+      "dcompAsked": false,
+      "typingNoticeSeen": true,
+      "lite": false,
+      "menuStyle": "native",
+      "newVer": "1.19.10",
+      "newTabs": [
+        "settings:about"
+      ],
+      "restIdle": true,
+      "restMin": 5,
+      "reduceMotion": false,
+      "lastDirs": {},
+      "motionOs": true,
+      "ghost": false,
+      "oldExeSeen": "",
+      "setWin": {
+        "w": 520,
+        "h": 762
+      }
+    },
+    "update": {
+      "auto": false
+    },
+    "rotate": {
+      "on": false,
+      "pool": [],
+      "count": 1,
+      "every": "day",
+      "pairs": {},
+      "slot": "",
+      "shown": [
+        "Cyber-Aki"
+      ]
+    }
+  },
+  "remind": {
+    "groups": [],
+    "alarms": [],
+    "pill": {
+      "on": false,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "08:00"
+      ],
+      "memo": "",
+      "target": "all",
+      "chars": [],
+      "track": true,
+      "taken": {
+        "date": "",
+        "times": []
+      }
+    },
+    "sound": {
+      "alarm": {
+        "on": false,
+        "type": "chime",
+        "vol": 0.6
+      },
+      "pill": {
+        "on": false,
+        "type": "chime",
+        "vol": 0.6
+      },
+      "water": {
+        "on": false,
+        "type": "chime",
+        "vol": 0.6
+      },
+      "todo": {
+        "on": false,
+        "type": "chime",
+        "vol": 0.6
+      }
+    },
+    "todo": {
+      "items": [],
+      "on": false,
+      "every": 60,
+      "from": "09:00",
+      "to": "22:00",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "all",
+      "chars": [],
+      "cheer": true
+    },
+    "water": {
+      "on": false,
+      "every": 60,
+      "from": "09:00",
+      "to": "22:00",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "all",
+      "chars": []
+    }
+  },
+  "charPet": {
+    "Cyber-Aki": {
+      "size": 110,
+      "flip": true,
+      "lock": false,
+      "alwaysOnTop": true,
+      "clickThrough": true,
+      "mute": false,
+      "music": true,
+      "typing": true,
+      "keyBg": "",
+      "boost": 0,
+      "boostAuto": false
+    }
+  },
+  "aki": {
+    "hairstyle": "short",
+    "walk": false,
+    "speed": 49,
+    "gaitVersion": 2,
+    "layerJoints": {
+      "short": {
+        "x": 50.8751,
+        "y": 53.2223,
+        "cut": 425.78
+      },
+      "ponytail": {
+        "x": 53.8584,
+        "y": 50.6562,
+        "cut": 405.25
+      }
+    },
+    "layerVersion": 4
+  }
+}

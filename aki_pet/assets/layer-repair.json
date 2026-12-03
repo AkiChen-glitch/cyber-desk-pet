@@ -1,0 +1,208 @@
+{
+  "version": 4,
+  "styles": {
+    "short": {
+      "images": {
+        "body": "body.png",
+        "body2": "body2.png",
+        "head1": "head1.png",
+        "head2": "head2.png",
+        "head3": "head3.png",
+        "head4": "head4.png",
+        "head5": ""
+      },
+      "legacy": {
+        "body": [
+          "ce7d5def6e4783d55918b579f2fa45bd2b9802cb95536b452f91ed84b95d770c",
+          "11f15a54821a56503351a5791766a7a63d0e988226535a3f60b481d9f5942260"
+        ],
+        "body2": [
+          "ce7d5def6e4783d55918b579f2fa45bd2b9802cb95536b452f91ed84b95d770c",
+          "11f15a54821a56503351a5791766a7a63d0e988226535a3f60b481d9f5942260"
+        ],
+        "head1": [
+          "8a96e62e80aee6f4dc702286f4351e26ef4a99e4304f0a317fa636b77d19ff31",
+          "700f5822b55dd1e9b31c12ceb7cf11f44b932397809f47c78ec1286dd02dc791"
+        ],
+        "head2": [
+          "242325ab491a24b1805554816344d542fa2e49393ffe5d560b333e88be444964",
+          "4cb0717e4b8a8ccb60ce20e500df3b89de4ab1a03bdc09d1c0cda626c6781536"
+        ],
+        "head3": [
+          "0fd436be2a0af5b3861dde2dd584ee153be77d99ebfa73b6d2a9349b6d5c95c0",
+          "f76dacd8ce2e060a6a06265095e4a68e72407402f4fbe14fe2ee4b1a47a8638b"
+        ],
+        "head4": [
+          "8c30f4c217086c35eeea80e6737efbb9d24fd0a881a761927a16a31435c23d79",
+          "8dfa9ccec9c27bfc39479124e4ade141df67ac5f65a0aaf15f6c10aeef562c3e"
+        ],
+        "head5": []
+      },
+      "hashes": {
+        "body": "63458cf3c5989c6bae2d1d5f4a10d79d1f5489341cb7268050a1269d77f543ae",
+        "body2": "63458cf3c5989c6bae2d1d5f4a10d79d1f5489341cb7268050a1269d77f543ae",
+        "head1": "4ea698f64e20fa1882dc32609965bf1d39cf8b07d1af1d171e40390025c55ce2",
+        "head2": "128f07547b0d302c8e92862683696182ba90887af034648ee6613abc43d2b410",
+        "head3": "96163755d2c87c6eed04d4c21120bffb399574445422b74e8680d2c7471f1984",
+        "head4": "df444b5a83c82161127a99c915fe6d8bba2b19c62f177d473de0ca7e65e19a48"
+      },
+      "joint": {
+        "x": 50.8751,
+        "y": 53.2223,
+        "cut": 425.78
+      },
+      "registration": {
+        "height": 760,
+        "baseline": 790,
+        "sourceBounds": {
+          "x": 183,
+          "y": 117,
+          "right": 590,
+          "bottom": 695,
+          "height": 578
+        },
+        "scale": 1.314878892733564,
+        "dx": -108.20069204152247,
+        "dy": -123.84083044982697
+      },
+      "visibleBounds": {
+        "x": 132,
+        "y": 30,
+        "right": 668,
+        "bottom": 790,
+        "height": 760
+      }
+    },
+    "ponytail": {
+      "images": {
+        "body": "body.png",
+        "body2": "body2.png",
+        "head1": "head1.png",
+        "head2": "head2.png",
+        "head3": "head3.png",
+        "head4": "head4.png",
+        "head5": ""
+      },
+      "legacy": {
+        "body": [
+          "8aaa1cb95aa6544b86445e5c2adfcceae67c2eaa351ca4a0dfd2f11669150558",
+          "bbbb9d438e266dc662149e259f4fdcb707b35b1eeaa0af1bb1816e2342afbfd6"
+        ],
+        "body2": [
+          "8aaa1cb95aa6544b86445e5c2adfcceae67c2eaa351ca4a0dfd2f11669150558",
+          "bbbb9d438e266dc662149e259f4fdcb707b35b1eeaa0af1bb1816e2342afbfd6"
+        ],
+        "head1": [
+          "10b75225032cb179c61478f52c19dec391ca12c9f1698a092adb8152ccd330af",
+          "069597719dea4964c522f3e60e29750e9549be2ad2f01962e15dd50b7d91d3ca"
+        ],
+        "head2": [
+          "a1b36d55504acb8285c1aef4a840088d40ca85a227c321683e3f2efa83404dd0",
+          "dd66dc318d1d988d2c5edfcee9a281be3b622b1b39c5b06a3bd6b8d94fc94dad",
+          "139dd1a537945b3bc1405109e332f1a39d2bc62351011df3ff93d2a46d72bd2c"
+        ],
+        "head3": [
+          "6f0452cabef594858aba7a73ed081c80ce9bdc135add5a27c83f110fbe6ec6b4",
+          "8bf185dace322f363fcf249b28b9936f0bc8f634885b1e02c57a95ca9f2643a7",
+          "4287dfe029c2ab2f39a12cc3f546d46a0e1f6437644961db5bbd6a412f134d21"
+        ],
+        "head4": [
+          "a1b36d55504acb8285c1aef4a840088d40ca85a227c321683e3f2efa83404dd0",
+          "dd66dc318d1d988d2c5edfcee9a281be3b622b1b39c5b06a3bd6b8d94fc94dad",
+          "139dd1a537945b3bc1405109e332f1a39d2bc62351011df3ff93d2a46d72bd2c"
+        ],
+        "head5": []
+      },
+      "hashes": {
+        "body": "e67927904f232f55f7960e4d27bb38ff019512121b79c94b41760c54bfab0102",
+        "body2": "e67927904f232f55f7960e4d27bb38ff019512121b79c94b41760c54bfab0102",
+        "head1": "a90ba7dddf0418ec4584dcdb015c899ee38c163e9f8b3da67c0fe236d0552a2d",
+        "head2": "c90aab28535ab0b1d782a696f20c732fe18a7248370825c402acb225f04ce404",
+        "head3": "f36c046df5899cd5bf80b5cf3c46bfbcc72c0d6a019d8039074b86bd7a240e07",
+        "head4": "c90aab28535ab0b1d782a696f20c732fe18a7248370825c402acb225f04ce404"
+      },
+      "joint": {
+        "x": 53.8584,
+        "y": 50.6562,
+        "cut": 405.25
+      },
+      "registration": {
+        "height": 760,
+        "baseline": 790,
+        "sourceBounds": {
+          "x": 122,
+          "y": 0,
+          "right": 677,
+          "bottom": 800,
+          "height": 800
+        },
+        "scale": 0.95,
+        "dx": 20.475000000000023,
+        "dy": 30.0
+      },
+      "visibleBounds": {
+        "x": 137,
+        "y": 30,
+        "right": 664,
+        "bottom": 790,
+        "height": 760
+      },
+      "expressionRegistration": {
+        "reference": "head1",
+        "silhouette": {
+          "x": 137,
+          "y": 30,
+          "w": 527,
+          "h": 406
+        },
+        "frames": {
+          "head2": {
+            "before": {
+              "x": 164,
+              "y": 66,
+              "w": 473,
+              "h": 366
+            },
+            "after": {
+              "x": 138,
+              "y": 29,
+              "w": 525,
+              "h": 408
+            },
+            "scale": 1.111727261174459
+          },
+          "head3": {
+            "before": {
+              "x": 168,
+              "y": 66,
+              "w": 471,
+              "h": 366
+            },
+            "after": {
+              "x": 139,
+              "y": 29,
+              "w": 524,
+              "h": 408
+            },
+            "scale": 1.1140927917580314
+          },
+          "head4": {
+            "before": {
+              "x": 164,
+              "y": 66,
+              "w": 473,
+              "h": 366
+            },
+            "after": {
+              "x": 138,
+              "y": 29,
+              "w": 525,
+              "h": 408
+            },
+            "scale": 1.111727261174459
+          }
+        }
+      }
+    }
+  }
+}

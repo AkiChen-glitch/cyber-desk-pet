@@ -1,1 +1,9 @@
-{"head1": "head1.png", "body": "body.png", "body2": "body2.png", "head2": "head2.png", "head3": "head3.png", "head4": "head4.png", "head5": ""}
+{
+  "body": "body.png",
+  "body2": "body2.png",
+  "head1": "head1.png",
+  "head2": "head2.png",
+  "head3": "head3.png",
+  "head4": "head4.png",
+  "head5": ""
+}
