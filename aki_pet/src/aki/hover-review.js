@@ -20,11 +20,11 @@ function start({api,action}){
     check(style+' petting keeps head size',Math.abs(hover.width-normal.width)<=1.5&&Math.abs(hover.height-normal.height)<=1.5,{normal,hover});
     check(style+' hover applies no scale transform',Math.abs(hover.scaleX-1)<.0001&&Math.abs(hover.scaleY-1)<.0001,hover);
     fs.writeFileSync(path.join(out,style+'-hover.png'),(await n.win.webContents.capturePage(crop)).toPNG());
-    await js("patRest(true);document.body.classList.add('blink')");const blink=await js('hoverMetrics()');
+    await js("FX.leave();patRest(true);document.body.classList.add('blink')");await wait(160);const blink=await js('hoverMetrics()');
     check(style+' blink keeps head size',blink.image==='h3'&&Math.abs(blink.width-normal.width)<=1.5&&Math.abs(blink.height-normal.height)<=1.5,{normal,blink});
-    await js("document.body.classList.remove('blink');pose(true)");const press=await js('hoverMetrics()');
+    await js("document.body.classList.remove('blink');pose(true)");await wait(160);const press=await js('hoverMetrics()');
     check(style+' click expression is registered',press.image==='h2'&&Math.abs(press.width-normal.width)<=1.5,{normal,press});
-    await js("pose(false);elStack.dispatchEvent(new PointerEvent('pointerleave',{pointerType:'mouse'}));patRest(true);document.body.classList.remove('blink')");
+    await js("pose(false);elStack.dispatchEvent(new PointerEvent('pointerleave',{pointerType:'mouse'}));patRest(true);document.body.classList.remove('blink')");await wait(160);
     check(style+' leaving restores neutral expression',(await js('hoverMetrics()')).image==='h1');
    }
   }catch(error){results.push({name:'error',ok:false,data:error.stack});}

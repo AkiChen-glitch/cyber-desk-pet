@@ -12,7 +12,7 @@ async function record(ms,label){
    ctx.fillStyle='#edf0f5';ctx.fillRect(0,0,760,270);ctx.fillStyle='#536175';ctx.font='14px Microsoft YaHei';ctx.fillText(label,22,25);
    ctx.strokeStyle='#a8b4c8';ctx.beginPath();ctx.moveTo(15,235);ctx.lineTo(745,235);ctx.stroke();
    const x=Math.max(25,Math.min(540,100+window.screenX-base));ctx.drawImage(source,x,45,190,190);
-   if(shot<6&&elapsed>=shot*ms/6){sc.drawImage(source,shot*160,28,160,220);shot++;}
+   if(shot<6&&elapsed>=shot*ms/6){sc.drawImage(source,shot*160,50,160,160);shot++;}
    requestAnimationFrame(draw);
  }
  draw();recorder.start();await new Promise(r=>setTimeout(r,ms));
@@ -25,6 +25,7 @@ function start({api,action,walking}){
  setTimeout(async()=>{
   const {fs,path,pets,store,screen,placeWin,app}=api,out=process.env.AKI_TEST_OUTPUT||app.getPath('userData');fs.mkdirSync(out,{recursive:true});
   try{
+   if(process.argv.includes('--aki-pink-motion-review'))await action('outfit','pink');
    const p=store.list()[0],n=pets.get(p.id),g=n.geom,area=screen.getDisplayMatching(n.win.getBounds()).workArea;
    for(const style of ['short','ponytail']){
     if(store.data.aki.walk){await action('walk');await wait(500);}

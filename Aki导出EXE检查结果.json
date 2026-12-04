@@ -1,19 +1,44 @@
 {
-  "version": "1.2.0",
-  "exe": "aki桌宠.exe",
-  "bytes": 178485772,
-  "sha256": "D1B0FCC1B33410864C1437DB649D3601EBAEAB1AA34148F7D21AA2DA71593E88",
-  "runtime": "独立缓存运行，未依赖源码目录",
+  "version": "1.3.0",
+  "builtAt": "2026-12-04 17:02:35",
+  "exe": "F:\\cyber\\aki桌宠.exe",
+  "bytes": 186664085,
+  "sha256": "1e76bdfe0b126a10e5dcbac53a702e50cfab5ac6641bf42965a604572f25f565",
+  "backup": "F:\\cyber\\work\\release-1.3.0-delivery\\旧版本备份",
+  "sourceFilesVerified": 214,
+  "sourceDifferences": 0,
   "checks": [
     {
-      "total": 32,
       "name": "工作台与彻底退出",
+      "total": 32,
       "passed": 32
     },
     {
-      "total": 1,
-      "name": "退出后后台进程结束",
-      "passed": 1
+      "name": "配件位置旋转缩放镜像与自动保存",
+      "total": 23,
+      "passed": 23
+    },
+    {
+      "name": "系统音乐采集与原有动作",
+      "total": 10,
+      "passed": 10
+    },
+    {
+      "name": "粉色服装散步与换发型",
+      "total": 19,
+      "passed": 19
+    },
+    {
+      "name": "行走透明度与头身接缝",
+      "total": 53,
+      "passed": 53
     }
-  ]
+  ],
+  "checksPassed": 137,
+  "currentSaveSource": "F:\\cyber\\work\\release-1.3.0-delivery\\当前配置快照",
+  "saveFilesVerified": 58,
+  "previousSavePreserved": true,
+  "normalLaunchVerified": true,
+  "runningProcessId": 38744,
+  "developerRuntimeClosed": true
 }

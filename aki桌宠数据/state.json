@@ -2,24 +2,24 @@
   "pets": [
     {
       "charId": "Cyber-Aki",
-      "x": 988,
-      "y": 313,
-      "size": 120,
+      "x": 1108,
+      "y": 212,
+      "size": 170,
       "flip": true,
       "lock": false,
       "alwaysOnTop": true,
       "clickThrough": true,
       "mute": false,
-      "music": false,
+      "music": true,
       "typing": true,
       "keyBg": "",
       "boost": 0,
       "boostAuto": false,
       "id": "pet1",
       "anchor": {
-        "display": 3490115298,
-        "fx": 0.7896895137668424,
-        "fy": 0.6494845360824743
+        "display": 554250608,
+        "fx": 0.8746338605741066,
+        "fy": 0.6016869728209935
       },
       "lift": 0
     }
@@ -66,7 +66,9 @@
       "restIdle": true,
       "restMin": 5,
       "reduceMotion": false,
-      "lastDirs": {},
+      "lastDirs": {
+        "img": "F:\\cyber"
+      },
       "motionOs": true,
       "ghost": false,
       "oldExeSeen": "",
@@ -203,10 +205,11 @@
       },
       "ponytail": {
         "x": 53.8584,
-        "y": 50.6562,
-        "cut": 405.25
+        "y": 54.0187,
+        "cut": 432.15
       }
     },
-    "layerVersion": 4
+    "layerVersion": 5,
+    "outfit": "original"
   }
 }

@@ -12,7 +12,7 @@ async function inspect(frameSets){
   check('opaque colour stays opaque at blend '+side,pixel[3]===255&&pixel.slice(0,3).every((v,i)=>Math.abs(v-[30,70,120][i])<=1),{legacyAlpha,pixel});
  }
  const images=await Promise.all(Object.entries(frameSets).map(async([style,urls])=>[style,await Promise.all(urls.map(url=>new Promise((r,j)=>{const im=new Image();im.onload=()=>r(im);im.onerror=j;im.src=url;})))]));
- const sheet=document.createElement('canvas');sheet.width=880;sheet.height=480;const sheetCtx=sheet.getContext('2d');sheetCtx.fillStyle='#f4f4f4';sheetCtx.fillRect(0,0,880,480);
+ const sheet=document.createElement('canvas');sheet.width=880;sheet.height=images.length*240;const sheetCtx=sheet.getContext('2d');sheetCtx.fillStyle='#f4f4f4';sheetCtx.fillRect(0,0,sheet.width,sheet.height);
  for(const [row,[style,frames]] of images.entries()){
   const destination=make(800),renderer=AkiWalkComposite.create(destination),references=frames.map(image=>{const c=make(800);c.getContext('2d').drawImage(image,0,0);return c.getContext('2d').getImageData(0,0,800,800).data;});
   for(let i=0;i<4;i++){
@@ -20,7 +20,7 @@ async function inspect(frameSets){
    for(let n=0;n<actual.length;n+=4){if(Math.abs(actual[n+3]-references[i][n+3])>1)alphaDifference++;if(references[i][n+3]>=64&&[0,1,2].some(k=>Math.abs(actual[n+k]-references[i][n+k])>1))difference++;}
    check(style+' intact pose '+i+' preserves source colour and alpha',difference===0&&alphaDifference===0,{difference,alphaDifference});
    sheetCtx.drawImage(destination,i*220,row*240,220,220);
-   sheetCtx.fillStyle='#4d4e65';sheetCtx.font='12px Microsoft YaHei';sheetCtx.fillText((style==='short'?'短发':'单马尾')+' · 步态 '+(i+1),i*220+10,row*240+235);
+   sheetCtx.fillStyle='#4d4e65';sheetCtx.font='12px Microsoft YaHei';sheetCtx.fillText((style.startsWith('short')?'短发':'单马尾')+(style.endsWith('-pink')?' · 粉装':' · 黑装')+' · 步态 '+(i+1),i*220+10,row*240+235);
    renderer.draw({images:frames,phase:(i+.94)/4,side:1,drawFront:()=>{}});const blend=destination.getContext('2d').getImageData(0,0,800,800).data;let checked=0,faded=0;
    for(let y=380;y<510;y++)for(let x=300;x<550;x++){const offset=(y*800+x)*4+3,a=references[i][offset],b=references[(i+1)%4][offset];if(a>=250&&b>=250){checked++;if(blend[offset]<Math.min(a,b)-1)faded++;}}
    check(style+' neck preserves source opacity between poses '+i,checked>500&&faded===0,{checked,faded});

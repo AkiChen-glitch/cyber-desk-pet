@@ -1,0 +1,118 @@
+{
+  "short": [
+    {
+      "source": {
+        "top": 13,
+        "bottom": 595,
+        "cx": 313.0
+      },
+      "registered": {
+        "top": 30,
+        "bottom": 789,
+        "cx": 401.0
+      },
+      "scale": 1.3058419243986255,
+      "sha256": "a7a4ca46de41fbadd86f7104f25584ada6d201cf2f8134cc9d367afad8e4d2fd"
+    },
+    {
+      "source": {
+        "top": 13,
+        "bottom": 595,
+        "cx": 313.5
+      },
+      "registered": {
+        "top": 30,
+        "bottom": 790,
+        "cx": 400.5
+      },
+      "scale": 1.3058419243986255,
+      "sha256": "f1d90675d2774024f27237d52d152ce07f1bcc1958fc831f91f33eaf2b3b9f8f"
+    },
+    {
+      "source": {
+        "top": 14,
+        "bottom": 595,
+        "cx": 314.0
+      },
+      "registered": {
+        "top": 29,
+        "bottom": 790,
+        "cx": 400.0
+      },
+      "scale": 1.3080895008605853,
+      "sha256": "4364fb52b263ab2138500c063be87e9e6cca6ebe6d0e241c304daf1ff3750969"
+    },
+    {
+      "source": {
+        "top": 14,
+        "bottom": 595,
+        "cx": 314.0
+      },
+      "registered": {
+        "top": 29,
+        "bottom": 790,
+        "cx": 400.0
+      },
+      "scale": 1.3080895008605853,
+      "sha256": "26a04cc2e71f2b961b3719a65defb2d7637b0bee68bfc06310419594af4ff9c1"
+    }
+  ],
+  "ponytail": [
+    {
+      "source": {
+        "top": 8,
+        "bottom": 606,
+        "cx": 311.0
+      },
+      "registered": {
+        "top": 30,
+        "bottom": 790,
+        "cx": 401.0
+      },
+      "scale": 1.2709030100334449,
+      "sha256": "12d09501c565da59cb67de84062705049700b3034061d92d6db6df5e3f11a25a"
+    },
+    {
+      "source": {
+        "top": 8,
+        "bottom": 604,
+        "cx": 316.0
+      },
+      "registered": {
+        "top": 30,
+        "bottom": 790,
+        "cx": 399.5
+      },
+      "scale": 1.2751677852348993,
+      "sha256": "580ba1581369279c339e89efe730b3b79723cd3f0b42905e195a0ab10db749ca"
+    },
+    {
+      "source": {
+        "top": 9,
+        "bottom": 605,
+        "cx": 311.0
+      },
+      "registered": {
+        "top": 29,
+        "bottom": 790,
+        "cx": 400.0
+      },
+      "scale": 1.2751677852348993,
+      "sha256": "89548b2bdb945e57ba42379a8cedfafc270f63c8c54a11896cf006089bab51a6"
+    },
+    {
+      "source": {
+        "top": 9,
+        "bottom": 604,
+        "cx": 314.0
+      },
+      "registered": {
+        "top": 30,
+        "bottom": 791,
+        "cx": 400.5
+      },
+      "scale": 1.2773109243697478,
+      "sha256": "562545657622e6a53aee57645468b15f573789f6de46a1df0bfcd6a87bf39d7b"
+    }
+  ]
+}

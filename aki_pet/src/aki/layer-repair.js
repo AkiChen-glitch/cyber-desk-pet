@@ -17,6 +17,23 @@ function install({store,chars}){
    for(const slot of slots){const target=path.join(dir,mapping[slot]);if(hash(target)===entry.hashes[slot])continue;backup(target,path.join(kind,style,path.basename(target)));const staged=target+'.aki-layer-tmp';fs.copyFileSync(path.join(root,'aki-styles',style,entry.images[slot]),staged);fs.renameSync(staged,target);updated++;}
    report.push({style,kind,status:updated?'repaired':'current',updated});return true;
  }
+ // Outfit caches also contain original body layers. Upgrade only known bundled
+ // art, so switching clothes cannot restore the old neck position.
+ for(const style of Object.keys(manifest.styles))for(const outfit of ['original','pink']){
+   const dir=path.join(path.dirname(chars.dir),'Aki服装',style,outfit),mappingFile=path.join(dir,'images.json');
+   if(!fs.existsSync(mappingFile))continue;
+   const mapping=JSON.parse(fs.readFileSync(mappingFile,'utf8'));
+   for(const slot of ['body','body2']){
+     if(!mapping[slot])continue;const target=path.join(dir,mapping[slot]);if(!fs.existsSync(target))continue;
+     const entry=manifest.styles[style],pink=manifest.outfitBodyMigrations?.[style]?.pink;
+     const legacy=outfit==='original'?entry.legacy[slot]:pink?.legacy;
+     const expected=outfit==='original'?entry.hashes[slot]:pink?.hash;
+     if(!legacy||hash(target)===expected||!legacy.includes(hash(target)))continue;
+     backup(target,path.join('outfit-cache',style,outfit,mapping[slot]));
+     const source=outfit==='original'?path.join(root,'aki-styles',style,entry.images[slot]):path.join(root,'aki-outfits/pink',style+'.png');
+     const staged=target+'.aki-layer-tmp';fs.copyFileSync(source,staged);fs.renameSync(staged,target);
+   }
+ }
  const configFile=path.join(chars.dirOf('Cyber-Aki'),'character.json'),config=JSON.parse(fs.readFileSync(configFile,'utf8'));
  for(const style of ['short','ponytail']){
    const dir=path.join(profileRoot,style),mappingFile=path.join(dir,'images.json');

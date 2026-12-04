@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "styles": {
     "short": {
       "images": {
@@ -86,45 +86,54 @@
       "legacy": {
         "body": [
           "8aaa1cb95aa6544b86445e5c2adfcceae67c2eaa351ca4a0dfd2f11669150558",
-          "bbbb9d438e266dc662149e259f4fdcb707b35b1eeaa0af1bb1816e2342afbfd6"
+          "bbbb9d438e266dc662149e259f4fdcb707b35b1eeaa0af1bb1816e2342afbfd6",
+          "e67927904f232f55f7960e4d27bb38ff019512121b79c94b41760c54bfab0102"
         ],
         "body2": [
           "8aaa1cb95aa6544b86445e5c2adfcceae67c2eaa351ca4a0dfd2f11669150558",
-          "bbbb9d438e266dc662149e259f4fdcb707b35b1eeaa0af1bb1816e2342afbfd6"
+          "bbbb9d438e266dc662149e259f4fdcb707b35b1eeaa0af1bb1816e2342afbfd6",
+          "e67927904f232f55f7960e4d27bb38ff019512121b79c94b41760c54bfab0102"
         ],
         "head1": [
           "10b75225032cb179c61478f52c19dec391ca12c9f1698a092adb8152ccd330af",
-          "069597719dea4964c522f3e60e29750e9549be2ad2f01962e15dd50b7d91d3ca"
+          "069597719dea4964c522f3e60e29750e9549be2ad2f01962e15dd50b7d91d3ca",
+          "a90ba7dddf0418ec4584dcdb015c899ee38c163e9f8b3da67c0fe236d0552a2d"
         ],
         "head2": [
           "a1b36d55504acb8285c1aef4a840088d40ca85a227c321683e3f2efa83404dd0",
           "dd66dc318d1d988d2c5edfcee9a281be3b622b1b39c5b06a3bd6b8d94fc94dad",
-          "139dd1a537945b3bc1405109e332f1a39d2bc62351011df3ff93d2a46d72bd2c"
+          "139dd1a537945b3bc1405109e332f1a39d2bc62351011df3ff93d2a46d72bd2c",
+          "c90aab28535ab0b1d782a696f20c732fe18a7248370825c402acb225f04ce404",
+          "fd0e9bb92a6d2a9219cf249eadbf2547bdc06b6f07ed3a1342bf393ebd4ed2b0"
         ],
         "head3": [
           "6f0452cabef594858aba7a73ed081c80ce9bdc135add5a27c83f110fbe6ec6b4",
           "8bf185dace322f363fcf249b28b9936f0bc8f634885b1e02c57a95ca9f2643a7",
-          "4287dfe029c2ab2f39a12cc3f546d46a0e1f6437644961db5bbd6a412f134d21"
+          "4287dfe029c2ab2f39a12cc3f546d46a0e1f6437644961db5bbd6a412f134d21",
+          "f36c046df5899cd5bf80b5cf3c46bfbcc72c0d6a019d8039074b86bd7a240e07",
+          "0620c5bc45271389f2133ebc159eaabc0f0b495e23c8707ca1abac914a7435e9"
         ],
         "head4": [
           "a1b36d55504acb8285c1aef4a840088d40ca85a227c321683e3f2efa83404dd0",
           "dd66dc318d1d988d2c5edfcee9a281be3b622b1b39c5b06a3bd6b8d94fc94dad",
-          "139dd1a537945b3bc1405109e332f1a39d2bc62351011df3ff93d2a46d72bd2c"
+          "139dd1a537945b3bc1405109e332f1a39d2bc62351011df3ff93d2a46d72bd2c",
+          "c90aab28535ab0b1d782a696f20c732fe18a7248370825c402acb225f04ce404",
+          "fd0e9bb92a6d2a9219cf249eadbf2547bdc06b6f07ed3a1342bf393ebd4ed2b0"
         ],
         "head5": []
       },
       "hashes": {
-        "body": "e67927904f232f55f7960e4d27bb38ff019512121b79c94b41760c54bfab0102",
-        "body2": "e67927904f232f55f7960e4d27bb38ff019512121b79c94b41760c54bfab0102",
-        "head1": "a90ba7dddf0418ec4584dcdb015c899ee38c163e9f8b3da67c0fe236d0552a2d",
-        "head2": "c90aab28535ab0b1d782a696f20c732fe18a7248370825c402acb225f04ce404",
-        "head3": "f36c046df5899cd5bf80b5cf3c46bfbcc72c0d6a019d8039074b86bd7a240e07",
-        "head4": "c90aab28535ab0b1d782a696f20c732fe18a7248370825c402acb225f04ce404"
+        "body": "df96cbc5e2e2e1e8be5bff5478cb83dbb530cedf1305ceeb98c9a00765c7517b",
+        "body2": "df96cbc5e2e2e1e8be5bff5478cb83dbb530cedf1305ceeb98c9a00765c7517b",
+        "head1": "0b776f4eaca513acf3025969e4267edae34e03732ae834a7b9cf7c2eaab442eb",
+        "head2": "d355dee4d9fc293074ae4a1e45921d4258ac8afb0eed8a607f30af89497a4e98",
+        "head3": "27268560f6739ec39d4bb5de9d3f69dff1b372207150b363d9a3f83a80d6dd5e",
+        "head4": "d355dee4d9fc293074ae4a1e45921d4258ac8afb0eed8a607f30af89497a4e98"
       },
       "joint": {
         "x": 53.8584,
-        "y": 50.6562,
-        "cut": 405.25
+        "y": 54.0187,
+        "cut": 432.15
       },
       "registration": {
         "height": 760,
@@ -141,67 +150,85 @@
         "dy": 30.0
       },
       "visibleBounds": {
-        "x": 137,
+        "x": 116,
         "y": 30,
-        "right": 664,
+        "right": 681,
         "bottom": 790,
         "height": 760
       },
       "expressionRegistration": {
         "reference": "head1",
         "silhouette": {
-          "x": 137,
+          "x": 116,
           "y": 30,
-          "w": 527,
-          "h": 406
+          "w": 565,
+          "h": 436
         },
         "frames": {
           "head2": {
             "before": {
-              "x": 164,
-              "y": 66,
-              "w": 473,
-              "h": 366
-            },
-            "after": {
               "x": 138,
               "y": 29,
               "w": 525,
               "h": 408
             },
-            "scale": 1.111727261174459
+            "after": {
+              "x": 115,
+              "y": 30,
+              "w": 566,
+              "h": 435
+            }
           },
           "head3": {
             "before": {
-              "x": 168,
-              "y": 66,
-              "w": 471,
-              "h": 366
-            },
-            "after": {
               "x": 139,
               "y": 29,
               "w": 524,
               "h": 408
             },
-            "scale": 1.1140927917580314
+            "after": {
+              "x": 115,
+              "y": 30,
+              "w": 566,
+              "h": 436
+            }
           },
           "head4": {
             "before": {
-              "x": 164,
-              "y": 66,
-              "w": 473,
-              "h": 366
-            },
-            "after": {
               "x": 138,
               "y": 29,
               "w": 525,
               "h": 408
             },
-            "scale": 1.111727261174459
+            "after": {
+              "x": 115,
+              "y": 30,
+              "w": 566,
+              "h": 435
+            }
           }
         }
+      },
+      "headSizeRegistration": {
+        "reference": "short/head1.png",
+        "scale": 1.07168458781362,
+        "anchor": [
+          430.8672,
+          30
+        ],
+        "bodyScaleY": 0.9300855492204145,
+        "faceWidthBefore": 279,
+        "faceWidthTarget": 299
+      }
+    }
+  },
+  "outfitBodyMigrations": {
+    "ponytail": {
+      "pink": {
+        "legacy": [
+          "3801eff986c207164d1c45d7fe11489e414d57bb80c0c6c7b3a825379a931156"
+        ],
+        "hash": "2cf127377ac09a962393dc81e2404da6e352f8b0f7253905b81f662503f9daec"
       }
     }
   }

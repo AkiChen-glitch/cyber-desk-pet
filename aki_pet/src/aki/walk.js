@@ -6,6 +6,7 @@ function install(api){
  let motion=null,last=performance.now(),lastSent=0,sentStyle='',previous=false;
  const frames={};
  for(const style of ['short','ponytail'])frames[style]=Array.from({length:4},(_,i)=>'data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'../../assets/aki-walk',`walk_${style}_${i}.png`)).toString('base64'));
+ for(const style of ['short','ponytail'])frames[style+'-pink']=Array.from({length:4},(_,i)=>'data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'../../assets/aki-walk/pink',`walk_${style}_${i}.png`)).toString('base64'));
  if(store.data.aki.gaitVersion!==2){store.data.aki.speed=52;store.data.aki.gaitVersion=2;store.save(true);}
  ipcMain.on('aki:walk-ready',()=>{sentStyle='';lastSent=0;});
  function tick(){
@@ -21,7 +22,7 @@ function install(api){
    if(paused)motion.x=b.x;
    if(motion.active){
      if(Math.round(motion.x)!==b.x){placeWin(n,motion.x,b.y-(n.lift||0));sendArea(p.id);}
-     const style=store.data.aki.hairstyle;
+     const style=store.data.aki.hairstyle+(store.data.aki.outfit==='pink'?'-pink':'');
      if(now-lastSent>=32||!previous||style!==sentStyle){
        const message={active:true,phase:motion.phase,velocity:Math.abs(motion.velocity),stride:p.size*gait.tuning.strideRatio,flip:motion.direction<0,blend:motion.blend,turn:motion.mode==='turning'?motion.turn:0,style};
        if(sentStyle!==style){message.frames=frames[style];sentStyle=style;}

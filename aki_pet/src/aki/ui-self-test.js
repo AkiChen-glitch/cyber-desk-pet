@@ -29,7 +29,9 @@ function start({api,action,walking,open,getWindow}){
    api.openTest('Cyber-Aki','parts');await wait(350);check('legacy editor entry opens new parts page',await js('!document.getElementById("page-parts").hidden'));
    await shot('parts');
    const oldRig=structuredClone(chars.read('Cyber-Aki').rig);
-   await js('document.getElementById("add-part").click()');await wait(450);
+   const dialog=require('electron').dialog,originalOpen=dialog.showOpenDialog;
+   dialog.showOpenDialog=async()=>({canceled:false,filePaths:[path.join(__dirname,'../../assets/tray-32.png')]});
+   try{await js('document.getElementById("add-part").click()');await wait(450);}finally{dialog.showOpenDialog=originalOpen;}
    check('new accessory UI adds a prop without a character',chars.read('Cyber-Aki').rig.length===oldRig.length+1&&chars.ids().length===1);
    chars.write('Cyber-Aki',{rig:oldRig});api.pushPet(store.list()[0].id);
    await navigate('lines');await shot('lines');
